@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Unit 19 Internal Migration and Migration Models | Demography</title>
+  <meta name="description" content="Student textbook for STA6EJ304 Demography (BSc Statistics, Semester VI), Vimala College (Autonomous), Thrissur." />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Unit 19 Internal Migration and Migration Models | Demography" />
+  <meta property="og:type" content="book" />
+  <meta property="og:image" content="https://jerinstat.github.io/demography/images/cover.png" />
+  <meta property="og:description" content="Student textbook for STA6EJ304 Demography (BSc Statistics, Semester VI), Vimala College (Autonomous), Thrissur." />
+  <meta name="github-repo" content="jerinstat/demography" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Unit 19 Internal Migration and Migration Models | Demography" />
+  
+  <meta name="twitter:description" content="Student textbook for STA6EJ304 Demography (BSc Statistics, Semester VI), Vimala College (Autonomous), Thrissur." />
+  <meta name="twitter:image" content="https://jerinstat.github.io/demography/images/cover.png" />
+
+<meta name="author" content="Dr Jerin Paul, Assistant Professor, Department of Statistics, Vimala College (Autonomous), Thrissur" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="unit18.html"/>
+<link rel="next" href="unit20.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./"><strong>STA6EJ304 Demography</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Course Syllabus</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#course-outcomes"><i class="fa fa-check"></i>Course outcomes</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#detailed-syllabus"><i class="fa fa-check"></i>Detailed syllabus</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="preface.html"><a href="preface.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="preface.html"><a href="preface.html#symbols-used-in-this-book"><i class="fa fa-check"></i>Symbols used in this book</a></li>
+</ul></li>
+<li class="part"><span><b>I Module I: Sources of Demographic Data</b></span></li>
+<li class="chapter" data-level="1" data-path="unit1.html"><a href="unit1.html"><i class="fa fa-check"></i><b>1</b> Sources of Demographic Data</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="unit1.html"><a href="unit1.html#what-is-demography"><i class="fa fa-check"></i><b>1.1</b> What is demography?</a>
+<ul>
+<li class="chapter" data-level="1.1.1" data-path="unit1.html"><a href="unit1.html#uses-of-demographic-data"><i class="fa fa-check"></i><b>1.1.1</b> Uses of demographic data</a></li>
+</ul></li>
+<li class="chapter" data-level="1.2" data-path="unit1.html"><a href="unit1.html#stock-data-and-flow-data"><i class="fa fa-check"></i><b>1.2</b> Stock data and flow data</a></li>
+<li class="chapter" data-level="1.3" data-path="unit1.html"><a href="unit1.html#the-main-sources-of-demographic-data"><i class="fa fa-check"></i><b>1.3</b> The main sources of demographic data</a>
+<ul>
+<li class="chapter" data-level="1.3.1" data-path="unit1.html"><a href="unit1.html#who-collects-what-in-india"><i class="fa fa-check"></i><b>1.3.1</b> Who collects what in India</a></li>
+</ul></li>
+<li class="chapter" data-level="1.4" data-path="unit1.html"><a href="unit1.html#errors-in-demographic-data"><i class="fa fa-check"></i><b>1.4</b> Errors in demographic data</a></li>
+<li class="chapter" data-level="" data-path="unit1.html"><a href="unit1.html#practice-questions"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="unit2.html"><a href="unit2.html"><i class="fa fa-check"></i><b>2</b> Census and Registration</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="unit2.html"><a href="unit2.html#population-census"><i class="fa fa-check"></i><b>2.1</b> Population census</a>
+<ul>
+<li class="chapter" data-level="2.1.1" data-path="unit2.html"><a href="unit2.html#essential-features-of-a-census"><i class="fa fa-check"></i><b>2.1.1</b> Essential features of a census</a></li>
+<li class="chapter" data-level="2.1.2" data-path="unit2.html"><a href="unit2.html#de-facto-and-de-jure-methods"><i class="fa fa-check"></i><b>2.1.2</b> De facto and de jure methods</a></li>
+<li class="chapter" data-level="2.1.3" data-path="unit2.html"><a href="unit2.html#census-schedules-and-topics"><i class="fa fa-check"></i><b>2.1.3</b> Census schedules and topics</a></li>
+<li class="chapter" data-level="2.1.4" data-path="unit2.html"><a href="unit2.html#merits-and-limitations-of-the-census"><i class="fa fa-check"></i><b>2.1.4</b> Merits and limitations of the census</a></li>
+</ul></li>
+<li class="chapter" data-level="2.2" data-path="unit2.html"><a href="unit2.html#civil-registration"><i class="fa fa-check"></i><b>2.2</b> Civil registration</a>
+<ul>
+<li class="chapter" data-level="2.2.1" data-path="unit2.html"><a href="unit2.html#the-law-in-india"><i class="fa fa-check"></i><b>2.2.1</b> The law in India</a></li>
+<li class="chapter" data-level="2.2.2" data-path="unit2.html"><a href="unit2.html#level-of-registration"><i class="fa fa-check"></i><b>2.2.2</b> Level of registration</a></li>
+<li class="chapter" data-level="2.2.3" data-path="unit2.html"><a href="unit2.html#merits-and-defects-of-registration"><i class="fa fa-check"></i><b>2.2.3</b> Merits and defects of registration</a></li>
+</ul></li>
+<li class="chapter" data-level="2.3" data-path="unit2.html"><a href="unit2.html#sample-registration-system-srs"><i class="fa fa-check"></i><b>2.3</b> Sample Registration System (SRS)</a></li>
+<li class="chapter" data-level="2.4" data-path="unit2.html"><a href="unit2.html#census-and-registration-compared"><i class="fa fa-check"></i><b>2.4</b> Census and registration compared</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit2.html"><a href="unit2.html#worked-example-2.1"><i class="fa fa-check"></i>Worked example 2.1</a></li>
+<li class="chapter" data-level="" data-path="unit2.html"><a href="unit2.html#exercises"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit2.html"><a href="unit2.html#practice-questions-1"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="unit3.html"><a href="unit3.html"><i class="fa fa-check"></i><b>3</b> Ad-hoc Surveys and Hospital Records</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="unit3.html"><a href="unit3.html#ad-hoc-sample-surveys"><i class="fa fa-check"></i><b>3.1</b> Ad-hoc (sample) surveys</a>
+<ul>
+<li class="chapter" data-level="3.1.1" data-path="unit3.html"><a href="unit3.html#national-family-health-survey-nfhs"><i class="fa fa-check"></i><b>3.1.1</b> National Family Health Survey (NFHS)</a></li>
+<li class="chapter" data-level="3.1.2" data-path="unit3.html"><a href="unit3.html#national-sample-survey-and-plfs"><i class="fa fa-check"></i><b>3.1.2</b> National Sample Survey and PLFS</a></li>
+<li class="chapter" data-level="3.1.3" data-path="unit3.html"><a href="unit3.html#kerala-migration-survey-kms"><i class="fa fa-check"></i><b>3.1.3</b> Kerala Migration Survey (KMS)</a></li>
+</ul></li>
+<li class="chapter" data-level="3.2" data-path="unit3.html"><a href="unit3.html#hospital-records"><i class="fa fa-check"></i><b>3.2</b> Hospital records</a></li>
+<li class="chapter" data-level="3.3" data-path="unit3.html"><a href="unit3.html#how-the-sources-fit-together"><i class="fa fa-check"></i><b>3.3</b> How the sources fit together</a></li>
+<li class="chapter" data-level="" data-path="unit3.html"><a href="unit3.html#practice-questions-2"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="unit4.html"><a href="unit4.html"><i class="fa fa-check"></i><b>4</b> Demographic Profile of India from the Census</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="unit4.html"><a href="unit4.html#growth-of-indias-population-19012011"><i class="fa fa-check"></i><b>4.1</b> Growth of India’s population, 1901–2011</a></li>
+<li class="chapter" data-level="4.2" data-path="unit4.html"><a href="unit4.html#basic-census-indicators"><i class="fa fa-check"></i><b>4.2</b> Basic census indicators</a></li>
+<li class="chapter" data-level="4.3" data-path="unit4.html"><a href="unit4.html#india-and-kerala-in-census-2011"><i class="fa fa-check"></i><b>4.3</b> India and Kerala in Census 2011</a></li>
+<li class="chapter" data-level="4.4" data-path="unit4.html"><a href="unit4.html#india-and-kerala-today"><i class="fa fa-check"></i><b>4.4</b> India and Kerala today</a></li>
+<li class="chapter" data-level="4.5" data-path="unit4.html"><a href="unit4.html#census-2027"><i class="fa fa-check"></i><b>4.5</b> Census 2027</a></li>
+<li class="chapter" data-level="4.6" data-path="unit4.html"><a href="unit4.html#worked-examples"><i class="fa fa-check"></i><b>4.6</b> Worked examples</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#worked-example-4.1-decadal-growth-rate"><i class="fa fa-check"></i>Worked example 4.1 — decadal growth rate</a></li>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#worked-example-4.2-sex-ratio-and-child-sex-ratio"><i class="fa fa-check"></i>Worked example 4.2 — sex ratio and child sex ratio</a></li>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#worked-example-4.3-dependency-ratios"><i class="fa fa-check"></i>Worked example 4.3 — dependency ratios</a></li>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#worked-example-4.4-vital-index-and-natural-increase"><i class="fa fa-check"></i>Worked example 4.4 — vital index and natural increase</a></li>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#exercises-1"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#practice-questions-3"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="part"><span><b>II Module II: Life Tables</b></span></li>
+<li class="chapter" data-level="5" data-path="unit5.html"><a href="unit5.html"><i class="fa fa-check"></i><b>5</b> Complete Life Table and its Main Features</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="unit5.html"><a href="unit5.html#what-is-a-life-table"><i class="fa fa-check"></i><b>5.1</b> What is a life table?</a>
+<ul>
+<li class="chapter" data-level="5.1.1" data-path="unit5.html"><a href="unit5.html#assumptions"><i class="fa fa-check"></i><b>5.1.1</b> Assumptions</a></li>
+</ul></li>
+<li class="chapter" data-level="5.2" data-path="unit5.html"><a href="unit5.html#the-columns-of-a-complete-life-table"><i class="fa fa-check"></i><b>5.2</b> The columns of a complete life table</a>
+<ul>
+<li class="chapter" data-level="5.2.1" data-path="unit5.html"><a href="unit5.html#main-features-of-a-life-table"><i class="fa fa-check"></i><b>5.2.1</b> Main features of a life table</a></li>
+</ul></li>
+<li class="chapter" data-level="5.3" data-path="unit5.html"><a href="unit5.html#derivations"><i class="fa fa-check"></i><b>5.3</b> Derivations</a></li>
+<li class="chapter" data-level="5.4" data-path="unit5.html"><a href="unit5.html#problem-types"><i class="fa fa-check"></i><b>5.4</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#type-1-construct-a-life-table-from-q_x"><i class="fa fa-check"></i>Type 1 — Construct a life table from <span class="math inline">\(q_x\)</span></a></li>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#type-2-fill-in-a-skeleton-life-table"><i class="fa fa-check"></i>Type 2 — Fill in a skeleton life table</a></li>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#type-3-probabilities-from-a-life-table"><i class="fa fa-check"></i>Type 3 — Probabilities from a life table</a></li>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#type-4-central-death-rate-and-q_x"><i class="fa fa-check"></i>Type 4 — Central death rate and <span class="math inline">\(q_x\)</span></a></li>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#exercises-2"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#practice-questions-4"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="unit6.html"><a href="unit6.html"><i class="fa fa-check"></i><b>6</b> Uses of Life Tables; Gompertz and Makeham Curves</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="unit6.html"><a href="unit6.html#uses-of-life-tables"><i class="fa fa-check"></i><b>6.1</b> Uses of life tables</a></li>
+<li class="chapter" data-level="6.2" data-path="unit6.html"><a href="unit6.html#force-of-mortality"><i class="fa fa-check"></i><b>6.2</b> Force of mortality</a></li>
+<li class="chapter" data-level="6.3" data-path="unit6.html"><a href="unit6.html#gompertzs-law-1825"><i class="fa fa-check"></i><b>6.3</b> Gompertz’s law (1825)</a></li>
+<li class="chapter" data-level="6.4" data-path="unit6.html"><a href="unit6.html#makehams-law-1860"><i class="fa fa-check"></i><b>6.4</b> Makeham’s law (1860)</a></li>
+<li class="chapter" data-level="6.5" data-path="unit6.html"><a href="unit6.html#worked-example"><i class="fa fa-check"></i><b>6.5</b> Worked example</a></li>
+<li class="chapter" data-level="" data-path="unit6.html"><a href="unit6.html#practice-questions-5"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="unit7.html"><a href="unit7.html"><i class="fa fa-check"></i><b>7</b> National Life Tables and UN Model Life Tables</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="unit7.html"><a href="unit7.html#national-life-tables-of-india"><i class="fa fa-check"></i><b>7.1</b> National life tables of India</a></li>
+<li class="chapter" data-level="7.2" data-path="unit7.html"><a href="unit7.html#model-life-tables"><i class="fa fa-check"></i><b>7.2</b> Model life tables</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit7.html"><a href="unit7.html#review-questions"><i class="fa fa-check"></i>Review questions</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit7.html"><a href="unit7.html#practice-questions-6"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="unit8.html"><a href="unit8.html"><i class="fa fa-check"></i><b>8</b> Abridged Life Tables; Stable and Stationary Populations</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="unit8.html"><a href="unit8.html#abridged-life-tables"><i class="fa fa-check"></i><b>8.1</b> Abridged life tables</a>
+<ul>
+<li class="chapter" data-level="8.1.1" data-path="unit8.html"><a href="unit8.html#methods-of-construction"><i class="fa fa-check"></i><b>8.1.1</b> Methods of construction</a></li>
+</ul></li>
+<li class="chapter" data-level="8.2" data-path="unit8.html"><a href="unit8.html#stationary-population"><i class="fa fa-check"></i><b>8.2</b> Stationary population</a></li>
+<li class="chapter" data-level="8.3" data-path="unit8.html"><a href="unit8.html#stable-population"><i class="fa fa-check"></i><b>8.3</b> Stable population</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit8.html"><a href="unit8.html#review-questions-1"><i class="fa fa-check"></i>Review questions</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit8.html"><a href="unit8.html#practice-questions-7"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="part"><span><b>III Module III: Measurement of Mortality and Fertility</b></span></li>
+<li class="chapter" data-level="9" data-path="unit9.html"><a href="unit9.html"><i class="fa fa-check"></i><b>9</b> Crude Death Rate</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="unit9.html"><a href="unit9.html#definition"><i class="fa fa-check"></i><b>9.1</b> Definition</a>
+<ul>
+<li class="chapter" data-level="9.1.1" data-path="unit9.html"><a href="unit9.html#merits-and-demerits"><i class="fa fa-check"></i><b>9.1.1</b> Merits and demerits</a></li>
+</ul></li>
+<li class="chapter" data-level="9.2" data-path="unit9.html"><a href="unit9.html#problem-types-1"><i class="fa fa-check"></i><b>9.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit9.html"><a href="unit9.html#type-1-direct-cdr"><i class="fa fa-check"></i>Type 1 — Direct CDR</a></li>
+<li class="chapter" data-level="" data-path="unit9.html"><a href="unit9.html#type-2-reverse-problems"><i class="fa fa-check"></i>Type 2 — Reverse problems</a></li>
+<li class="chapter" data-level="" data-path="unit9.html"><a href="unit9.html#type-3-combined-cdr"><i class="fa fa-check"></i>Type 3 — Combined CDR</a></li>
+<li class="chapter" data-level="" data-path="unit9.html"><a href="unit9.html#exercises-3"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit9.html"><a href="unit9.html#practice-questions-8"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="unit10.html"><a href="unit10.html"><i class="fa fa-check"></i><b>10</b> Standardised Death Rates</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="unit10.html"><a href="unit10.html#why-standardise"><i class="fa fa-check"></i><b>10.1</b> Why standardise?</a></li>
+<li class="chapter" data-level="10.2" data-path="unit10.html"><a href="unit10.html#direct-method"><i class="fa fa-check"></i><b>10.2</b> Direct method</a></li>
+<li class="chapter" data-level="10.3" data-path="unit10.html"><a href="unit10.html#indirect-method"><i class="fa fa-check"></i><b>10.3</b> Indirect method</a></li>
+<li class="chapter" data-level="10.4" data-path="unit10.html"><a href="unit10.html#problem-types-2"><i class="fa fa-check"></i><b>10.4</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit10.html"><a href="unit10.html#type-1-direct-method"><i class="fa fa-check"></i>Type 1 — Direct method</a></li>
+<li class="chapter" data-level="" data-path="unit10.html"><a href="unit10.html#type-2-indirect-method"><i class="fa fa-check"></i>Type 2 — Indirect method</a></li>
+<li class="chapter" data-level="" data-path="unit10.html"><a href="unit10.html#exercises-4"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit10.html"><a href="unit10.html#practice-questions-9"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="unit11.html"><a href="unit11.html"><i class="fa fa-check"></i><b>11</b> Age-Specific Death Rates</a>
+<ul>
+<li class="chapter" data-level="11.1" data-path="unit11.html"><a href="unit11.html#definition-1"><i class="fa fa-check"></i><b>11.1</b> Definition</a></li>
+<li class="chapter" data-level="11.2" data-path="unit11.html"><a href="unit11.html#problem-types-3"><i class="fa fa-check"></i><b>11.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit11.html"><a href="unit11.html#type-1-computing-asdrs-with-population-in-thousands"><i class="fa fa-check"></i>Type 1 — Computing ASDRs (with population in thousands)</a></li>
+<li class="chapter" data-level="" data-path="unit11.html"><a href="unit11.html#type-2-expected-deaths"><i class="fa fa-check"></i>Type 2 — Expected deaths</a></li>
+<li class="chapter" data-level="" data-path="unit11.html"><a href="unit11.html#exercises-5"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit11.html"><a href="unit11.html#practice-questions-10"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="unit12.html"><a href="unit12.html"><i class="fa fa-check"></i><b>12</b> Infant Mortality Rate</a>
+<ul>
+<li class="chapter" data-level="12.1" data-path="unit12.html"><a href="unit12.html#infant-mortality-rate-imr"><i class="fa fa-check"></i><b>12.1</b> Infant mortality rate (IMR)</a>
+<ul>
+<li class="chapter" data-level="12.1.1" data-path="unit12.html"><a href="unit12.html#components-of-infant-mortality"><i class="fa fa-check"></i><b>12.1.1</b> Components of infant mortality</a></li>
+<li class="chapter" data-level="12.1.2" data-path="unit12.html"><a href="unit12.html#maternal-mortality"><i class="fa fa-check"></i><b>12.1.2</b> Maternal mortality</a></li>
+</ul></li>
+<li class="chapter" data-level="12.2" data-path="unit12.html"><a href="unit12.html#problem-types-4"><i class="fa fa-check"></i><b>12.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit12.html"><a href="unit12.html#imr-and-its-components"><i class="fa fa-check"></i>IMR and its components</a></li>
+<li class="chapter" data-level="" data-path="unit12.html"><a href="unit12.html#exercises-6"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit12.html"><a href="unit12.html#practice-questions-11"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="unit13.html"><a href="unit13.html"><i class="fa fa-check"></i><b>13</b> Death Rate by Cause</a>
+<ul>
+<li class="chapter" data-level="13.1" data-path="unit13.html"><a href="unit13.html#measures"><i class="fa fa-check"></i><b>13.1</b> Measures</a></li>
+<li class="chapter" data-level="13.2" data-path="unit13.html"><a href="unit13.html#medical-certification-of-cause-of-death-mccd"><i class="fa fa-check"></i><b>13.2</b> Medical Certification of Cause of Death (MCCD)</a></li>
+<li class="chapter" data-level="13.3" data-path="unit13.html"><a href="unit13.html#problem-types-5"><i class="fa fa-check"></i><b>13.3</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit13.html"><a href="unit13.html#csdr-pmr-and-cfr"><i class="fa fa-check"></i>CSDR, PMR and CFR</a></li>
+<li class="chapter" data-level="" data-path="unit13.html"><a href="unit13.html#exercises-7"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit13.html"><a href="unit13.html#practice-questions-12"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="unit14.html"><a href="unit14.html"><i class="fa fa-check"></i><b>14</b> Crude Birth Rate</a>
+<ul>
+<li class="chapter" data-level="14.1" data-path="unit14.html"><a href="unit14.html#fertility-and-fecundity"><i class="fa fa-check"></i><b>14.1</b> Fertility and fecundity</a></li>
+<li class="chapter" data-level="14.2" data-path="unit14.html"><a href="unit14.html#crude-birth-rate-cbr"><i class="fa fa-check"></i><b>14.2</b> Crude birth rate (CBR)</a></li>
+<li class="chapter" data-level="14.3" data-path="unit14.html"><a href="unit14.html#problem-types-6"><i class="fa fa-check"></i><b>14.3</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit14.html"><a href="unit14.html#type-1-direct-cbr"><i class="fa fa-check"></i>Type 1 — Direct CBR</a></li>
+<li class="chapter" data-level="" data-path="unit14.html"><a href="unit14.html#type-2-natural-increase"><i class="fa fa-check"></i>Type 2 — Natural increase</a></li>
+<li class="chapter" data-level="" data-path="unit14.html"><a href="unit14.html#type-3-reverse-problems"><i class="fa fa-check"></i>Type 3 — Reverse problems</a></li>
+<li class="chapter" data-level="" data-path="unit14.html"><a href="unit14.html#exercises-8"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit14.html"><a href="unit14.html#practice-questions-13"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="unit15.html"><a href="unit15.html"><i class="fa fa-check"></i><b>15</b> General Fertility Rate</a>
+<ul>
+<li class="chapter" data-level="15.1" data-path="unit15.html"><a href="unit15.html#definition-2"><i class="fa fa-check"></i><b>15.1</b> Definition</a></li>
+<li class="chapter" data-level="15.2" data-path="unit15.html"><a href="unit15.html#problem-types-7"><i class="fa fa-check"></i><b>15.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit15.html"><a href="unit15.html#type-1-direct-gfr"><i class="fa fa-check"></i>Type 1 — Direct GFR</a></li>
+<li class="chapter" data-level="" data-path="unit15.html"><a href="unit15.html#exercises-9"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit15.html"><a href="unit15.html#practice-questions-14"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="unit16.html"><a href="unit16.html"><i class="fa fa-check"></i><b>16</b> Age-Specific Fertility Rates</a>
+<ul>
+<li class="chapter" data-level="16.1" data-path="unit16.html"><a href="unit16.html#definition-3"><i class="fa fa-check"></i><b>16.1</b> Definition</a></li>
+<li class="chapter" data-level="16.2" data-path="unit16.html"><a href="unit16.html#problem-types-8"><i class="fa fa-check"></i><b>16.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit16.html"><a href="unit16.html#type-1-five-year-groups"><i class="fa fa-check"></i>Type 1 — Five-year groups</a></li>
+<li class="chapter" data-level="" data-path="unit16.html"><a href="unit16.html#exercises-10"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit16.html"><a href="unit16.html#practice-questions-15"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="17" data-path="unit17.html"><a href="unit17.html"><i class="fa fa-check"></i><b>17</b> Total Fertility Rate</a>
+<ul>
+<li class="chapter" data-level="17.1" data-path="unit17.html"><a href="unit17.html#definition-4"><i class="fa fa-check"></i><b>17.1</b> Definition</a></li>
+<li class="chapter" data-level="17.2" data-path="unit17.html"><a href="unit17.html#problem-types-9"><i class="fa fa-check"></i><b>17.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit17.html"><a href="unit17.html#type-1-tfr-from-asfrs"><i class="fa fa-check"></i>Type 1 — TFR from ASFRs</a></li>
+<li class="chapter" data-level="" data-path="unit17.html"><a href="unit17.html#type-2-a-complete-fertility-problem"><i class="fa fa-check"></i>Type 2 — A complete fertility problem</a></li>
+<li class="chapter" data-level="" data-path="unit17.html"><a href="unit17.html#type-3-interpretation-against-replacement"><i class="fa fa-check"></i>Type 3 — Interpretation against replacement</a></li>
+<li class="chapter" data-level="" data-path="unit17.html"><a href="unit17.html#exercises-11"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit17.html"><a href="unit17.html#practice-questions-16"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="part"><span><b>IV Module IV: Reproduction Rates and Migration</b></span></li>
+<li class="chapter" data-level="18" data-path="unit18.html"><a href="unit18.html"><i class="fa fa-check"></i><b>18</b> Gross and Net Reproduction Rates</a>
+<ul>
+<li class="chapter" data-level="18.1" data-path="unit18.html"><a href="unit18.html#why-reproduction-rates"><i class="fa fa-check"></i><b>18.1</b> Why reproduction rates?</a></li>
+<li class="chapter" data-level="18.2" data-path="unit18.html"><a href="unit18.html#gross-reproduction-rate"><i class="fa fa-check"></i><b>18.2</b> Gross reproduction rate</a></li>
+<li class="chapter" data-level="18.3" data-path="unit18.html"><a href="unit18.html#net-reproduction-rate"><i class="fa fa-check"></i><b>18.3</b> Net reproduction rate</a>
+<ul>
+<li class="chapter" data-level="18.3.1" data-path="unit18.html"><a href="unit18.html#interpretation-of-the-nrr"><i class="fa fa-check"></i><b>18.3.1</b> Interpretation of the NRR</a></li>
+</ul></li>
+<li class="chapter" data-level="18.4" data-path="unit18.html"><a href="unit18.html#problem-types-10"><i class="fa fa-check"></i><b>18.4</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit18.html"><a href="unit18.html#type-1-grr-from-total-asfrs-and-the-sex-ratio-at-birth"><i class="fa fa-check"></i>Type 1 — GRR from total ASFRs and the sex ratio at birth</a></li>
+<li class="chapter" data-level="" data-path="unit18.html"><a href="unit18.html#type-2-grr-and-nrr-from-female-asfrs-and-survival"><i class="fa fa-check"></i>Type 2 — GRR and NRR from female ASFRs and survival</a></li>
+<li class="chapter" data-level="" data-path="unit18.html"><a href="unit18.html#type-3-a-complete-reproduction-problem"><i class="fa fa-check"></i>Type 3 — A complete reproduction problem</a></li>
+<li class="chapter" data-level="" data-path="unit18.html"><a href="unit18.html#exercises-12"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit18.html"><a href="unit18.html#practice-questions-17"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="unit19.html"><a href="unit19.html"><i class="fa fa-check"></i><b>19</b> Internal Migration and Migration Models</a>
+<ul>
+<li class="chapter" data-level="19.1" data-path="unit19.html"><a href="unit19.html#concepts"><i class="fa fa-check"></i><b>19.1</b> Concepts</a>
+<ul>
+<li class="chapter" data-level="19.1.1" data-path="unit19.html"><a href="unit19.html#streams-and-causes-in-india"><i class="fa fa-check"></i><b>19.1.1</b> Streams and causes in India</a></li>
+<li class="chapter" data-level="19.1.2" data-path="unit19.html"><a href="unit19.html#sources-of-migration-data-in-india"><i class="fa fa-check"></i><b>19.1.2</b> Sources of migration data in India</a></li>
+</ul></li>
+<li class="chapter" data-level="19.2" data-path="unit19.html"><a href="unit19.html#measures-of-migration"><i class="fa fa-check"></i><b>19.2</b> Measures of migration</a></li>
+<li class="chapter" data-level="19.3" data-path="unit19.html"><a href="unit19.html#migration-models"><i class="fa fa-check"></i><b>19.3</b> Migration models</a></li>
+<li class="chapter" data-level="19.4" data-path="unit19.html"><a href="unit19.html#problem-types-11"><i class="fa fa-check"></i><b>19.4</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit19.html"><a href="unit19.html#type-1-migration-rates-and-mei"><i class="fa fa-check"></i>Type 1 — Migration rates and MEI</a></li>
+<li class="chapter" data-level="" data-path="unit19.html"><a href="unit19.html#type-2-place-of-birth-matrix"><i class="fa fa-check"></i>Type 2 — Place-of-birth matrix</a></li>
+<li class="chapter" data-level="" data-path="unit19.html"><a href="unit19.html#type-3-gravity-model"><i class="fa fa-check"></i>Type 3 — Gravity model</a></li>
+<li class="chapter" data-level="" data-path="unit19.html"><a href="unit19.html#exercises-13"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit19.html"><a href="unit19.html#practice-questions-18"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="unit20.html"><a href="unit20.html"><i class="fa fa-check"></i><b>20</b> International Migration</a>
+<ul>
+<li class="chapter" data-level="20.1" data-path="unit20.html"><a href="unit20.html#concepts-1"><i class="fa fa-check"></i><b>20.1</b> Concepts</a>
+<ul>
+<li class="chapter" data-level="20.1.1" data-path="unit20.html"><a href="unit20.html#types"><i class="fa fa-check"></i><b>20.1.1</b> Types</a></li>
+<li class="chapter" data-level="20.1.2" data-path="unit20.html"><a href="unit20.html#causes-pushpull"><i class="fa fa-check"></i><b>20.1.2</b> Causes (push–pull)</a></li>
+<li class="chapter" data-level="20.1.3" data-path="unit20.html"><a href="unit20.html#consequences"><i class="fa fa-check"></i><b>20.1.3</b> Consequences</a></li>
+<li class="chapter" data-level="20.1.4" data-path="unit20.html"><a href="unit20.html#sources-of-data-in-india"><i class="fa fa-check"></i><b>20.1.4</b> Sources of data in India</a></li>
+</ul></li>
+<li class="chapter" data-level="20.2" data-path="unit20.html"><a href="unit20.html#measures-1"><i class="fa fa-check"></i><b>20.2</b> Measures</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit20.html"><a href="unit20.html#worked-example-20.1"><i class="fa fa-check"></i>Worked example 20.1</a></li>
+<li class="chapter" data-level="" data-path="unit20.html"><a href="unit20.html#worked-example-20.2"><i class="fa fa-check"></i>Worked example 20.2</a></li>
+<li class="chapter" data-level="" data-path="unit20.html"><a href="unit20.html#exercises-14"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit20.html"><a href="unit20.html#practice-questions-19"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="21" data-path="unit21.html"><a href="unit21.html"><i class="fa fa-check"></i><b>21</b> Net Migration; Intercensal and Postcensal Estimates</a>
+<ul>
+<li class="chapter" data-level="21.1" data-path="unit21.html"><a href="unit21.html#the-balancing-equation"><i class="fa fa-check"></i><b>21.1</b> The balancing equation</a></li>
+<li class="chapter" data-level="21.2" data-path="unit21.html"><a href="unit21.html#survival-ratio-methods"><i class="fa fa-check"></i><b>21.2</b> Survival ratio methods</a></li>
+<li class="chapter" data-level="21.3" data-path="unit21.html"><a href="unit21.html#intercensal-and-postcensal-estimates"><i class="fa fa-check"></i><b>21.3</b> Intercensal and postcensal estimates</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit21.html"><a href="unit21.html#review-questions-2"><i class="fa fa-check"></i>Review questions</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit21.html"><a href="unit21.html#practice-questions-20"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="22" data-path="unit22.html"><a href="unit22.html"><i class="fa fa-check"></i><b>22</b> Decennial Population Census in India</a>
+<ul>
+<li class="chapter" data-level="22.1" data-path="unit22.html"><a href="unit22.html#history"><i class="fa fa-check"></i><b>22.1</b> History</a></li>
+<li class="chapter" data-level="22.2" data-path="unit22.html"><a href="unit22.html#legal-basis-and-organisation"><i class="fa fa-check"></i><b>22.2</b> Legal basis and organisation</a></li>
+<li class="chapter" data-level="22.3" data-path="unit22.html"><a href="unit22.html#method"><i class="fa fa-check"></i><b>22.3</b> Method</a></li>
+<li class="chapter" data-level="22.4" data-path="unit22.html"><a href="unit22.html#data-products"><i class="fa fa-check"></i><b>22.4</b> Data products</a></li>
+<li class="chapter" data-level="22.5" data-path="unit22.html"><a href="unit22.html#uses-of-census-data"><i class="fa fa-check"></i><b>22.5</b> Uses of census data</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit22.html"><a href="unit22.html#review-questions-3"><i class="fa fa-check"></i>Review questions</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit22.html"><a href="unit22.html#practice-questions-21"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="part"><span><b>V Module V: Open-ended Practical Module</b></span></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><i class="fa fa-check"></i>Hands-on Lab: Mortality and Fertility Measures in Excel and R</a>
+<ul>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-1-crude-and-age-specific-death-rates"><i class="fa fa-check"></i>Lab 1: Crude and age-specific death rates</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-2-direct-and-indirect-standardisation"><i class="fa fa-check"></i>Lab 2: Direct and indirect standardisation</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-3-infant-and-maternal-mortality"><i class="fa fa-check"></i>Lab 3: Infant and maternal mortality</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-4-cbr-gfr-asfr-and-tfr"><i class="fa fa-check"></i>Lab 4: CBR, GFR, ASFR and TFR</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-5-grr-and-nrr"><i class="fa fa-check"></i>Lab 5: GRR and NRR</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-6-constructing-a-life-table"><i class="fa fa-check"></i>Lab 6: Constructing a life table</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#mini-project"><i class="fa fa-check"></i>Mini-project</a></li>
+</ul></li>
+<li class="appendix"><span><b>Appendices</b></span></li>
+<li class="chapter" data-level="A" data-path="formulae.html"><a href="formulae.html"><i class="fa fa-check"></i><b>A</b> List of Formulae</a>
+<ul>
+<li class="chapter" data-level="" data-path="formulae.html"><a href="formulae.html#module-i"><i class="fa fa-check"></i>Module I</a></li>
+<li class="chapter" data-level="" data-path="formulae.html"><a href="formulae.html#module-ii-life-tables"><i class="fa fa-check"></i>Module II — Life tables</a></li>
+<li class="chapter" data-level="" data-path="formulae.html"><a href="formulae.html#module-iii-mortality-and-fertility"><i class="fa fa-check"></i>Module III — Mortality and fertility</a></li>
+<li class="chapter" data-level="" data-path="formulae.html"><a href="formulae.html#module-iv-reproduction-and-migration"><i class="fa fa-check"></i>Module IV — Reproduction and migration</a></li>
+</ul></li>
+<li class="chapter" data-level="B" data-path="abbreviations.html"><a href="abbreviations.html"><i class="fa fa-check"></i><b>B</b> List of Abbreviations</a></li>
+<li class="chapter" data-level="C" data-path="indicators.html"><a href="indicators.html"><i class="fa fa-check"></i><b>C</b> Indian and Kerala Indicators at a Glance</a></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a>
+<ul>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html#textbooks"><i class="fa fa-check"></i>Textbooks</a></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html#official-reports-and-data-sources"><i class="fa fa-check"></i>Official reports and data sources</a></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html#further-reading"><i class="fa fa-check"></i>Further reading</a></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://jerinstat.github.io" target="blank">Dr Jerin Paul · Vimala College</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Demography</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="unit19" class="section level1 hasAnchor" number="19">
+<h1><span class="header-section-number">Unit 19</span> Internal Migration and Migration Models<a href="unit19.html#unit19" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<div class="objectives">
+<ul>
+<li>define migration and its types;</li>
+<li>describe the streams of internal migration in India and the sources of migration data;</li>
+<li>compute migration rates and the migration effectiveness index;</li>
+<li>analyse a place-of-birth matrix;</li>
+<li>explain Ravenstein’s laws, Lee’s push–pull model, Todaro’s model and the gravity model.</li>
+</ul>
+</div>
+<div id="concepts" class="section level2 hasAnchor" number="19.1">
+<h2><span class="header-section-number">19.1</span> Concepts<a href="unit19.html#concepts" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>Migration</strong> is the movement of people from one geographical unit to another involving a <strong>change of usual residence</strong>. Daily commuting, tourism and seasonal visits are not migration.</p>
+<ul>
+<li><strong>Internal migration</strong> — within a country (between villages, districts or States). <strong>International migration</strong> — across national boundaries (Unit 20).</li>
+<li><strong>In-migration</strong> — movement <strong>into</strong> an area from elsewhere in the country; <strong>out-migration</strong> — movement <strong>out of</strong> it. (For international moves the words are immigration and emigration.)</li>
+<li><strong>Gross migration (turnover)</strong> = in-migrants + out-migrants; <strong>net migration</strong> = in-migrants − out-migrants.</li>
+<li><strong>Migration stream</strong> — the body of migrants moving between a common origin and destination in a period; the movement in the opposite direction is the <strong>counter-stream</strong>.</li>
+<li><strong>Lifetime migrant</strong> — a person enumerated at a place other than the <strong>place of birth (POB)</strong>. <strong>Migrant by last residence</strong> — a person whose <strong>place of last residence (POLR)</strong> differs from the place of enumeration.</li>
+</ul>
+<div id="streams-and-causes-in-india" class="section level3 hasAnchor" number="19.1.1">
+<h3><span class="header-section-number">19.1.1</span> Streams and causes in India<a href="unit19.html#streams-and-causes-in-india" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The four streams are <strong>rural→rural, rural→urban, urban→rural and urban→urban</strong>. Rural→rural is the largest stream and is dominated by <strong>women moving on marriage</strong>; marriage is the most common reason for female migration. Men migrate mainly for <strong>work and employment</strong>; rural→urban migration of men is the main source of urban growth. Other reasons are education, business, moving with the household, and displacement.</p>
+</div>
+<div id="sources-of-migration-data-in-india" class="section level3 hasAnchor" number="19.1.2">
+<h3><span class="header-section-number">19.1.2</span> Sources of migration data in India<a href="unit19.html#sources-of-migration-data-in-india" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<ol style="list-style-type: decimal">
+<li><strong>Census</strong> — questions on place of birth and place of last residence, duration of residence and reason for migration (the <strong>D-series</strong> migration tables).</li>
+<li><strong>National Sample Survey</strong> — special rounds on migration (64th round, 2007–08) and the <strong>PLFS 2020–21</strong>.</li>
+<li><strong>Kerala Migration Survey</strong> — for emigration and return migration from Kerala.</li>
+</ol>
+</div>
+</div>
+<div id="measures-of-migration" class="section level2 hasAnchor" number="19.2">
+<h2><span class="header-section-number">19.2</span> Measures of migration<a href="unit19.html#measures-of-migration" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>With in-migrants <span class="math inline">\(I\)</span>, out-migrants <span class="math inline">\(O\)</span> and mid-year population <span class="math inline">\(P\)</span> in a year:</p>
+<div class="formula">
+<p><span class="math display">\[\text{In-migration rate} = \frac{I}{P}\times 1000,\qquad \text{Out-migration rate} = \frac{O}{P}\times1000\]</span>
+<span class="math display">\[\text{Net migration rate} = \frac{I-O}{P}\times1000,\qquad \text{Gross migration rate} = \frac{I+O}{P}\times1000\]</span>
+<span class="math display">\[\text{Migration effectiveness index (MEI)} = \frac{I-O}{I+O}\times100\]</span>
+<strong>Gravity model:</strong> <span class="math inline">\(M_{ij} = k\,\dfrac{P_i\,P_j}{d_{ij}^{\,b}}\)</span> (Zipf: <span class="math inline">\(b=1\)</span>; the “inverse-square” form uses <span class="math inline">\(b = 2\)</span>).</p>
+</div>
+<p>The <strong>MEI</strong> lies between −100 and +100. A value near ±100 means migration is almost one-way and very effective in redistributing population; a value near 0 means in- and out-flows nearly cancel.</p>
+</div>
+<div id="migration-models" class="section level2 hasAnchor" number="19.3">
+<h2><span class="header-section-number">19.3</span> Migration models<a href="unit19.html#migration-models" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>Ravenstein’s laws of migration (1885–89).</strong> From British census data Ravenstein stated that:</p>
+<ol style="list-style-type: decimal">
+<li>most migrants move only a <strong>short distance</strong>;</li>
+<li>migration proceeds <strong>step by step</strong>;</li>
+<li>long-distance migrants go mainly to <strong>great centres of commerce and industry</strong>;</li>
+<li>each stream produces a <strong>counter-stream</strong>;</li>
+<li><strong>town dwellers</strong> migrate less than rural people;</li>
+<li><strong>women</strong> migrate more than men over short distances;</li>
+<li>the <strong>economic motive</strong> is the main cause of migration;</li>
+<li>migration increases with the development of <strong>transport and industry</strong>.</li>
+</ol>
+<p><strong>Lee’s push–pull model (1966).</strong> Every migration decision depends on four groups of factors:</p>
+<ol style="list-style-type: decimal">
+<li>factors at the <strong>origin</strong> (push factors such as poverty, unemployment, low wages, conflict; and some pull factors that hold people back);</li>
+<li>factors at the <strong>destination</strong> (pull factors such as jobs, higher wages, education, amenities);</li>
+<li><strong>intervening obstacles</strong> — distance, cost, laws, language;</li>
+<li><strong>personal factors</strong> — age, education, family, personality.</li>
+</ol>
+<p>Lee also said that migration is selective (young adults, the better educated move more), and that streams create counter-streams.</p>
+<p><strong>Todaro’s model (1969).</strong> Rural–urban migration depends on the <strong>expected</strong> urban income, not the actual wage:</p>
+<p><span class="math display">\[\text{expected urban income} = \text{urban wage}\times\text{probability of getting an urban job}.\]</span></p>
+<p>People continue to migrate as long as the expected urban income exceeds the rural income — even when there is <strong>high urban unemployment</strong>. This explains the growth of the urban informal sector and slums in developing countries like India.</p>
+<p><strong>Gravity model (Zipf, 1946).</strong> Migration between two places is directly proportional to the product of their populations and inversely proportional to the distance between them, as in the box above.</p>
+</div>
+<div id="problem-types-11" class="section level2 hasAnchor" number="19.4">
+<h2><span class="header-section-number">19.4</span> Problem types<a href="unit19.html#problem-types-11" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div id="type-1-migration-rates-and-mei" class="section level3 unnumbered hasAnchor">
+<h3>Type 1 — Migration rates and MEI<a href="unit19.html#type-1-migration-rates-and-mei" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Worked example 19.1.</strong> A region of 2,00,000 had 6,000 in-migrants and 2,000 out-migrants in a year. Find the rates and MEI.</p>
+<p><em>Solution.</em> In-rate <span class="math inline">\(= 30\)</span>, out-rate <span class="math inline">\(= 10\)</span>, gross rate <span class="math inline">\(= 40\)</span>, net rate <span class="math inline">\(= +20\)</span> per 1,000. MEI <span class="math inline">\(= (6{,}000-2{,}000)/(6{,}000+2{,}000)\times100 = 50\)</span>: half of all the movement results in a net gain.</p>
+</div>
+<div id="type-2-place-of-birth-matrix" class="section level3 unnumbered hasAnchor">
+<h3>Type 2 — Place-of-birth matrix<a href="unit19.html#type-2-place-of-birth-matrix" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Worked example 19.2.</strong> The table shows persons by place of birth (rows) and place of enumeration (columns). Find lifetime in-, out- and net migrants for each region.</p>
+<table>
+<thead>
+<tr class="header">
+<th align="left">Born in \ Enumerated in</th>
+<th align="right">A</th>
+<th align="right">B</th>
+<th align="right">C</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">A</td>
+<td align="right">8,00,000</td>
+<td align="right">50,000</td>
+<td align="right">30,000</td>
+</tr>
+<tr class="even">
+<td align="left">B</td>
+<td align="right">20,000</td>
+<td align="right">6,00,000</td>
+<td align="right">40,000</td>
+</tr>
+<tr class="odd">
+<td align="left">C</td>
+<td align="right">10,000</td>
+<td align="right">60,000</td>
+<td align="right">5,00,000</td>
+</tr>
+</tbody>
+</table>
+<p><em>Solution.</em> In-migrants = column total minus the diagonal; out-migrants = row total minus the diagonal.</p>
+<table>
+<thead>
+<tr class="header">
+<th align="left">Region</th>
+<th align="right">In-migrants</th>
+<th align="right">Out-migrants</th>
+<th align="right">Net</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">A</td>
+<td align="right">30,000</td>
+<td align="right">80,000</td>
+<td align="right">−50,000</td>
+</tr>
+<tr class="even">
+<td align="left">B</td>
+<td align="right">1,10,000</td>
+<td align="right">60,000</td>
+<td align="right">+50,000</td>
+</tr>
+<tr class="odd">
+<td align="left">C</td>
+<td align="right">70,000</td>
+<td align="right">70,000</td>
+<td align="right">0</td>
+</tr>
+</tbody>
+</table>
+<p>Net lifetime migration sums to zero for the whole country. B gains, A loses, C has equal in- and out-flows.</p>
+</div>
+<div id="type-3-gravity-model" class="section level3 unnumbered hasAnchor">
+<h3>Type 3 — Gravity model<a href="unit19.html#type-3-gravity-model" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Worked example 19.3.</strong> City A (5 lakh) is 100 km from B (4 lakh) and 200 km from C (3 lakh). With <span class="math inline">\(M = k P_iP_j/d^2\)</span> and <span class="math inline">\(k = 0.0001\)</span>, find <span class="math inline">\(M_{AB}\)</span>, <span class="math inline">\(M_{AC}\)</span> and their ratio.</p>
+<p><em>Solution.</em> <span class="math inline">\(M_{AB} = 0.0001\times5{,}00{,}000\times4{,}00{,}000/100^2 = 2{,}000\)</span>. <span class="math inline">\(M_{AC} = 0.0001\times5{,}00{,}000\times3{,}00{,}000/200^2 = 375\)</span>. Ratio <span class="math inline">\(= 5.33\)</span>: doubling the distance cuts migration to a quarter, partly offset by C’s smaller size.</p>
+</div>
+<div id="exercises-13" class="section level3 unnumbered hasAnchor">
+<h3>Exercises<a href="unit19.html#exercises-13" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<ol style="list-style-type: decimal">
+<li>A district of 5 lakh had 12,000 in-migrants and 18,000 out-migrants. Find the net rate, gross rate and MEI. <strong>[Ans: −12; 60; −20]</strong></li>
+<li>Net migration rate is +15 and gross rate 45 per 1,000, <span class="math inline">\(P = 2\)</span> lakh. Find <span class="math inline">\(I\)</span>, <span class="math inline">\(O\)</span> and MEI. <strong>[Ans: 6,000; 3,000; 33.3]</strong></li>
+<li>Using Zipf’s form (<span class="math inline">\(b=1\)</span>) with <span class="math inline">\(k = 0.001\)</span>, find the migration between towns of 2 lakh and 1.5 lakh that are 300 km apart. <strong>[Ans: 1,00,000]</strong></li>
+<li>Explain why rural–urban migration continues in spite of urban unemployment.</li>
+</ol>
+</div>
+</div>
+<div id="practice-questions-18" class="section level2 unnumbered hasAnchor">
+<h2>Practice questions<a href="unit19.html#practice-questions-18" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>Short answer</strong></p>
+<ol style="list-style-type: decimal">
+<li><p>Define migration.</p>
+<p><em>Answer.</em> Migration is the movement of people from one geographical unit to another involving a change of usual residence. Daily commuting, tourism and seasonal visits are not migration. It is internal within a country and international across national boundaries.</p></li>
+<li><p>Distinguish between in-migration and out-migration.</p>
+<p><em>Answer.</em> In-migration is the movement into an area from elsewhere in the country; out-migration is the movement out of an area to elsewhere in the country. For movements across national boundaries the terms immigration and emigration are used.</p></li>
+<li><p>Define the net migration rate and the gross migration rate.</p>
+<p><em>Answer.</em> Net migration rate = (I - O)/P × 1000, and gross migration rate (turnover) = (I + O)/P × 1000, where I and O are in-migrants and out-migrants in the year and P is the mid-year population.</p></li>
+<li><p>Define the migration effectiveness index.</p>
+<p><em>Answer.</em> MEI = (I - O)/(I + O) × 100, where I and O are in- and out-migrants. It lies between -100 and +100; a value near +-100 means migration is almost one-way, near 0 means in- and out-flows nearly cancel.</p></li>
+<li><p>Distinguish between a lifetime migrant and a migrant by last residence.</p>
+<p><em>Answer.</em> A lifetime migrant is a person enumerated at a place other than the place of birth. A migrant by last residence is a person whose place of last residence differs from the place of enumeration.</p></li>
+</ol>
+<p><strong>Short essay</strong></p>
+<ol start="6" style="list-style-type: decimal">
+<li><p>State Ravenstein’s laws of migration.</p>
+<p><em>Answer.</em> From British census data, Ravenstein (1885-89) stated that: (1) most migrants move only a short distance; (2) migration proceeds step by step; (3) long-distance migrants go mainly to great centres of commerce and industry; (4) each stream produces a counter-stream; (5) town dwellers migrate less than rural people; (6) women migrate more than men over short distances; (7) the economic motive is the main cause of migration; (8) migration increases with the development of transport and industry.</p></li>
+<li><p>Explain Lee’s push-pull model of migration.</p>
+<p><em>Answer.</em> Lee (1966) said every migration decision depends on four groups of factors: (1) factors at the origin, the push factors such as poverty, unemployment, low wages and conflict, and some factors that hold people back; (2) factors at the destination, the pull factors such as jobs, higher wages, education and amenities; (3) intervening obstacles such as distance, cost, laws and language; (4) personal factors such as age, education, family and personality. Lee also said that migration is selective, young adults and the better educated moving more, and that streams create counter-streams.</p></li>
+<li><p>Describe Todaro’s model of rural-urban migration.</p>
+<p><em>Answer.</em> Todaro (1969) said that rural-urban migration depends on the expected urban income, not the actual urban wage. Expected urban income = urban wage x probability of getting an urban job. People continue to migrate as long as the expected urban income exceeds the rural income, even when there is high urban unemployment. The model explains why migration to cities continues in spite of unemployment, and the growth of the urban informal sector and slums in developing countries such as India.</p></li>
+<li><p>Describe the streams of internal migration in India and their causes.</p>
+<p><em>Answer.</em> The four streams are rural to rural, rural to urban, urban to rural and urban to urban. Rural to rural is the largest stream and is dominated by women moving on marriage; marriage is the most common reason for female migration. Men migrate mainly for work and employment; rural to urban migration of men is the main source of urban growth. Other causes are education, business, moving with the household, and displacement. A migration stream between an origin and a destination is usually accompanied by a counter-stream in the opposite direction.</p></li>
+<li><p>Describe the sources of internal migration data in India.</p>
+<p><em>Answer.</em> (1) Census: questions on place of birth and place of last residence, duration of residence and reason for migration; the results are published as the D-series migration tables. From place of birth we get lifetime migrants; from place of last residence we get migrants by last residence. (2) National Sample Survey: special rounds on migration, such as the 64th round (2007-08). (3) Periodic Labour Force Survey 2020-21, which also collected migration data. Limitations: the census gives migration only once in ten years, and sample surveys give estimates only for large areas.</p></li>
+<li><p>Explain the push and pull factors of migration with examples.</p>
+<p><em>Answer.</em> Push factors are conditions at the place of origin that force people to leave: poverty, unemployment, low wages, lack of land, lack of schools and hospitals, droughts and floods, and conflict. Pull factors are conditions at the destination that attract people: jobs, higher wages, better education and health facilities, amenities of city life, and the presence of relatives and friends. Intervening obstacles such as distance, cost of travel and language reduce migration. Migration takes place when the pull of the destination and the push of the origin together are strong enough to overcome these obstacles, as in rural to urban migration in India.</p></li>
+<li><p>A region of 2,00,000 had 6,000 in-migrants and 2,000 out-migrants in a year. Find the in-migration, out-migration, net and gross migration rates and the migration effectiveness index.</p>
+<p><em>Answer.</em> In-migration rate = 6,000/2,00,000 × 1000 = 30 per 1,000. Out-migration rate = 2,000/2,00,000 × 1000 = 10. Net migration rate = (6,000 − 2,000)/2,00,000 × 1000 = +20. Gross migration rate = (6,000 + 2,000)/2,00,000 × 1000 = 40. MEI = (6,000 − 2,000)/(6,000 + 2,000) × 100 = 50: half of all movement results in a net gain.</p></li>
+<li><p>A district of 5 lakh had 12,000 in-migrants and 18,000 out-migrants in a year. Find the in-migration, out-migration, net and gross migration rates and the migration effectiveness index.</p>
+<p><em>Answer.</em> In-migration rate = 12,000/5,00,000 × 1000 = 24 per 1,000. Out-migration rate = 18,000/5,00,000 × 1000 = 36. Net migration rate = (12,000 − 18,000)/5,00,000 × 1000 = -12. Gross migration rate = 30,000/5,00,000 × 1000 = 60. MEI = (12,000 − 18,000)/30,000 × 100 = -20. The district loses population through migration.</p></li>
+<li><p>Persons by place of birth (rows) and place of enumeration (columns): born in A: 8,00,000 in A, 50,000 in B, 30,000 in C; born in B: 20,000 in A, 6,00,000 in B, 40,000 in C; born in C: 10,000 in A, 60,000 in B, 5,00,000 in C. Find the lifetime in-migrants, out-migrants and net migrants of each region.</p>
+<p><em>Answer.</em> In-migrants = column total minus diagonal; out-migrants = row total minus diagonal. A: in = 20,000 + 10,000 = 30,000; out = 50,000 + 30,000 = 80,000; net = -50,000. B: in = 50,000 + 60,000 = 1,10,000; out = 20,000 + 40,000 = 60,000; net = +50,000. C: in = 30,000 + 40,000 = 70,000; out = 10,000 + 60,000 = 70,000; net = 0. Net lifetime migration sums to zero for the whole country.</p></li>
+<li><p>Persons by place of birth (rows) and place of enumeration (columns): born in P: 5,00,000 in P, 40,000 in Q, 20,000 in R; born in Q: 30,000 in P, 4,00,000 in Q, 50,000 in R; born in R: 10,000 in P, 20,000 in Q, 3,00,000 in R. Find the lifetime in-migrants, out-migrants and net migrants of each region.</p>
+<p><em>Answer.</em> In-migrants = column total minus diagonal; out-migrants = row total minus diagonal. P: in = 30,000 + 10,000 = 40,000; out = 40,000 + 20,000 = 60,000; net = -20,000. Q: in = 40,000 + 20,000 = 60,000; out = 30,000 + 50,000 = 80,000; net = -20,000. R: in = 20,000 + 50,000 = 70,000; out = 10,000 + 20,000 = 30,000; net = +40,000. The net figures add to zero.</p></li>
+<li><p>City A (population 5 lakh) is 100 km from city B (4 lakh) and 200 km from city C (3 lakh). Using the gravity model M = k.<span class="math inline">\(P_{i}\)</span>.<span class="math inline">\(P_{j}\)</span>/<span class="math inline">\(d^{2}\)</span> with k = 0.0001, find the migration between A and B and between A and C, and their ratio.</p>
+<p><em>Answer.</em> M(AB) = 0.0001 × 5,00,000 × 4,00,000/<span class="math inline">\(100^{2}\)</span> = 0.0001 × 2 × <span class="math inline">\(10^{11}\)</span>/10,000 = 2,000. M(AC) = 0.0001 × 5,00,000 × 3,00,000/<span class="math inline">\(200^{2}\)</span> = 0.0001 × 1.5 × <span class="math inline">\(10^{11}\)</span>/40,000 = 375. Ratio M(AB)/M(AC) = 2,000/375 = 5.33. Doubling the distance cuts migration to a quarter, and C is also smaller than B.</p></li>
+<li><p>Two towns have populations 2 lakh and 1.5 lakh and are 300 km apart. Using Zipf’s gravity model M = k.<span class="math inline">\(P_{i}\)</span>.<span class="math inline">\(P_{j}\)</span>/d with k = 0.0001, find the expected migration between them. What happens if the distance were 150 km?</p>
+<p><em>Answer.</em> M = 0.0001 × 2,00,000 × 1,50,000/300 = 0.0001 × 3 × <span class="math inline">\(10^{10}\)</span>/300 = 3 × <span class="math inline">\(10^{6}\)</span>/300 = 10,000. If the distance were 150 km, M = 3 × <span class="math inline">\(10^{6}\)</span>/150 = 20,000. In Zipf’s form (b = 1), halving the distance doubles the migration.</p></li>
+</ol>
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="unit18.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="unit20.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": false,
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": null,
+    "text": null
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["STA6EJ304_Demography.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "section"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>

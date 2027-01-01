@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Unit 10 Standardised Death Rates | Demography</title>
+  <meta name="description" content="Student textbook for STA6EJ304 Demography (BSc Statistics, Semester VI), Vimala College (Autonomous), Thrissur." />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Unit 10 Standardised Death Rates | Demography" />
+  <meta property="og:type" content="book" />
+  <meta property="og:image" content="https://jerinstat.github.io/demography/images/cover.png" />
+  <meta property="og:description" content="Student textbook for STA6EJ304 Demography (BSc Statistics, Semester VI), Vimala College (Autonomous), Thrissur." />
+  <meta name="github-repo" content="jerinstat/demography" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Unit 10 Standardised Death Rates | Demography" />
+  
+  <meta name="twitter:description" content="Student textbook for STA6EJ304 Demography (BSc Statistics, Semester VI), Vimala College (Autonomous), Thrissur." />
+  <meta name="twitter:image" content="https://jerinstat.github.io/demography/images/cover.png" />
+
+<meta name="author" content="Dr Jerin Paul, Assistant Professor, Department of Statistics, Vimala College (Autonomous), Thrissur" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="unit9.html"/>
+<link rel="next" href="unit11.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./"><strong>STA6EJ304 Demography</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Course Syllabus</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#course-outcomes"><i class="fa fa-check"></i>Course outcomes</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#detailed-syllabus"><i class="fa fa-check"></i>Detailed syllabus</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="preface.html"><a href="preface.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="preface.html"><a href="preface.html#symbols-used-in-this-book"><i class="fa fa-check"></i>Symbols used in this book</a></li>
+</ul></li>
+<li class="part"><span><b>I Module I: Sources of Demographic Data</b></span></li>
+<li class="chapter" data-level="1" data-path="unit1.html"><a href="unit1.html"><i class="fa fa-check"></i><b>1</b> Sources of Demographic Data</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="unit1.html"><a href="unit1.html#what-is-demography"><i class="fa fa-check"></i><b>1.1</b> What is demography?</a>
+<ul>
+<li class="chapter" data-level="1.1.1" data-path="unit1.html"><a href="unit1.html#uses-of-demographic-data"><i class="fa fa-check"></i><b>1.1.1</b> Uses of demographic data</a></li>
+</ul></li>
+<li class="chapter" data-level="1.2" data-path="unit1.html"><a href="unit1.html#stock-data-and-flow-data"><i class="fa fa-check"></i><b>1.2</b> Stock data and flow data</a></li>
+<li class="chapter" data-level="1.3" data-path="unit1.html"><a href="unit1.html#the-main-sources-of-demographic-data"><i class="fa fa-check"></i><b>1.3</b> The main sources of demographic data</a>
+<ul>
+<li class="chapter" data-level="1.3.1" data-path="unit1.html"><a href="unit1.html#who-collects-what-in-india"><i class="fa fa-check"></i><b>1.3.1</b> Who collects what in India</a></li>
+</ul></li>
+<li class="chapter" data-level="1.4" data-path="unit1.html"><a href="unit1.html#errors-in-demographic-data"><i class="fa fa-check"></i><b>1.4</b> Errors in demographic data</a></li>
+<li class="chapter" data-level="" data-path="unit1.html"><a href="unit1.html#practice-questions"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="unit2.html"><a href="unit2.html"><i class="fa fa-check"></i><b>2</b> Census and Registration</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="unit2.html"><a href="unit2.html#population-census"><i class="fa fa-check"></i><b>2.1</b> Population census</a>
+<ul>
+<li class="chapter" data-level="2.1.1" data-path="unit2.html"><a href="unit2.html#essential-features-of-a-census"><i class="fa fa-check"></i><b>2.1.1</b> Essential features of a census</a></li>
+<li class="chapter" data-level="2.1.2" data-path="unit2.html"><a href="unit2.html#de-facto-and-de-jure-methods"><i class="fa fa-check"></i><b>2.1.2</b> De facto and de jure methods</a></li>
+<li class="chapter" data-level="2.1.3" data-path="unit2.html"><a href="unit2.html#census-schedules-and-topics"><i class="fa fa-check"></i><b>2.1.3</b> Census schedules and topics</a></li>
+<li class="chapter" data-level="2.1.4" data-path="unit2.html"><a href="unit2.html#merits-and-limitations-of-the-census"><i class="fa fa-check"></i><b>2.1.4</b> Merits and limitations of the census</a></li>
+</ul></li>
+<li class="chapter" data-level="2.2" data-path="unit2.html"><a href="unit2.html#civil-registration"><i class="fa fa-check"></i><b>2.2</b> Civil registration</a>
+<ul>
+<li class="chapter" data-level="2.2.1" data-path="unit2.html"><a href="unit2.html#the-law-in-india"><i class="fa fa-check"></i><b>2.2.1</b> The law in India</a></li>
+<li class="chapter" data-level="2.2.2" data-path="unit2.html"><a href="unit2.html#level-of-registration"><i class="fa fa-check"></i><b>2.2.2</b> Level of registration</a></li>
+<li class="chapter" data-level="2.2.3" data-path="unit2.html"><a href="unit2.html#merits-and-defects-of-registration"><i class="fa fa-check"></i><b>2.2.3</b> Merits and defects of registration</a></li>
+</ul></li>
+<li class="chapter" data-level="2.3" data-path="unit2.html"><a href="unit2.html#sample-registration-system-srs"><i class="fa fa-check"></i><b>2.3</b> Sample Registration System (SRS)</a></li>
+<li class="chapter" data-level="2.4" data-path="unit2.html"><a href="unit2.html#census-and-registration-compared"><i class="fa fa-check"></i><b>2.4</b> Census and registration compared</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit2.html"><a href="unit2.html#worked-example-2.1"><i class="fa fa-check"></i>Worked example 2.1</a></li>
+<li class="chapter" data-level="" data-path="unit2.html"><a href="unit2.html#exercises"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit2.html"><a href="unit2.html#practice-questions-1"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="unit3.html"><a href="unit3.html"><i class="fa fa-check"></i><b>3</b> Ad-hoc Surveys and Hospital Records</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="unit3.html"><a href="unit3.html#ad-hoc-sample-surveys"><i class="fa fa-check"></i><b>3.1</b> Ad-hoc (sample) surveys</a>
+<ul>
+<li class="chapter" data-level="3.1.1" data-path="unit3.html"><a href="unit3.html#national-family-health-survey-nfhs"><i class="fa fa-check"></i><b>3.1.1</b> National Family Health Survey (NFHS)</a></li>
+<li class="chapter" data-level="3.1.2" data-path="unit3.html"><a href="unit3.html#national-sample-survey-and-plfs"><i class="fa fa-check"></i><b>3.1.2</b> National Sample Survey and PLFS</a></li>
+<li class="chapter" data-level="3.1.3" data-path="unit3.html"><a href="unit3.html#kerala-migration-survey-kms"><i class="fa fa-check"></i><b>3.1.3</b> Kerala Migration Survey (KMS)</a></li>
+</ul></li>
+<li class="chapter" data-level="3.2" data-path="unit3.html"><a href="unit3.html#hospital-records"><i class="fa fa-check"></i><b>3.2</b> Hospital records</a></li>
+<li class="chapter" data-level="3.3" data-path="unit3.html"><a href="unit3.html#how-the-sources-fit-together"><i class="fa fa-check"></i><b>3.3</b> How the sources fit together</a></li>
+<li class="chapter" data-level="" data-path="unit3.html"><a href="unit3.html#practice-questions-2"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="unit4.html"><a href="unit4.html"><i class="fa fa-check"></i><b>4</b> Demographic Profile of India from the Census</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="unit4.html"><a href="unit4.html#growth-of-indias-population-19012011"><i class="fa fa-check"></i><b>4.1</b> Growth of India’s population, 1901–2011</a></li>
+<li class="chapter" data-level="4.2" data-path="unit4.html"><a href="unit4.html#basic-census-indicators"><i class="fa fa-check"></i><b>4.2</b> Basic census indicators</a></li>
+<li class="chapter" data-level="4.3" data-path="unit4.html"><a href="unit4.html#india-and-kerala-in-census-2011"><i class="fa fa-check"></i><b>4.3</b> India and Kerala in Census 2011</a></li>
+<li class="chapter" data-level="4.4" data-path="unit4.html"><a href="unit4.html#india-and-kerala-today"><i class="fa fa-check"></i><b>4.4</b> India and Kerala today</a></li>
+<li class="chapter" data-level="4.5" data-path="unit4.html"><a href="unit4.html#census-2027"><i class="fa fa-check"></i><b>4.5</b> Census 2027</a></li>
+<li class="chapter" data-level="4.6" data-path="unit4.html"><a href="unit4.html#worked-examples"><i class="fa fa-check"></i><b>4.6</b> Worked examples</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#worked-example-4.1-decadal-growth-rate"><i class="fa fa-check"></i>Worked example 4.1 — decadal growth rate</a></li>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#worked-example-4.2-sex-ratio-and-child-sex-ratio"><i class="fa fa-check"></i>Worked example 4.2 — sex ratio and child sex ratio</a></li>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#worked-example-4.3-dependency-ratios"><i class="fa fa-check"></i>Worked example 4.3 — dependency ratios</a></li>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#worked-example-4.4-vital-index-and-natural-increase"><i class="fa fa-check"></i>Worked example 4.4 — vital index and natural increase</a></li>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#exercises-1"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit4.html"><a href="unit4.html#practice-questions-3"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="part"><span><b>II Module II: Life Tables</b></span></li>
+<li class="chapter" data-level="5" data-path="unit5.html"><a href="unit5.html"><i class="fa fa-check"></i><b>5</b> Complete Life Table and its Main Features</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="unit5.html"><a href="unit5.html#what-is-a-life-table"><i class="fa fa-check"></i><b>5.1</b> What is a life table?</a>
+<ul>
+<li class="chapter" data-level="5.1.1" data-path="unit5.html"><a href="unit5.html#assumptions"><i class="fa fa-check"></i><b>5.1.1</b> Assumptions</a></li>
+</ul></li>
+<li class="chapter" data-level="5.2" data-path="unit5.html"><a href="unit5.html#the-columns-of-a-complete-life-table"><i class="fa fa-check"></i><b>5.2</b> The columns of a complete life table</a>
+<ul>
+<li class="chapter" data-level="5.2.1" data-path="unit5.html"><a href="unit5.html#main-features-of-a-life-table"><i class="fa fa-check"></i><b>5.2.1</b> Main features of a life table</a></li>
+</ul></li>
+<li class="chapter" data-level="5.3" data-path="unit5.html"><a href="unit5.html#derivations"><i class="fa fa-check"></i><b>5.3</b> Derivations</a></li>
+<li class="chapter" data-level="5.4" data-path="unit5.html"><a href="unit5.html#problem-types"><i class="fa fa-check"></i><b>5.4</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#type-1-construct-a-life-table-from-q_x"><i class="fa fa-check"></i>Type 1 — Construct a life table from <span class="math inline">\(q_x\)</span></a></li>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#type-2-fill-in-a-skeleton-life-table"><i class="fa fa-check"></i>Type 2 — Fill in a skeleton life table</a></li>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#type-3-probabilities-from-a-life-table"><i class="fa fa-check"></i>Type 3 — Probabilities from a life table</a></li>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#type-4-central-death-rate-and-q_x"><i class="fa fa-check"></i>Type 4 — Central death rate and <span class="math inline">\(q_x\)</span></a></li>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#exercises-2"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit5.html"><a href="unit5.html#practice-questions-4"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="unit6.html"><a href="unit6.html"><i class="fa fa-check"></i><b>6</b> Uses of Life Tables; Gompertz and Makeham Curves</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="unit6.html"><a href="unit6.html#uses-of-life-tables"><i class="fa fa-check"></i><b>6.1</b> Uses of life tables</a></li>
+<li class="chapter" data-level="6.2" data-path="unit6.html"><a href="unit6.html#force-of-mortality"><i class="fa fa-check"></i><b>6.2</b> Force of mortality</a></li>
+<li class="chapter" data-level="6.3" data-path="unit6.html"><a href="unit6.html#gompertzs-law-1825"><i class="fa fa-check"></i><b>6.3</b> Gompertz’s law (1825)</a></li>
+<li class="chapter" data-level="6.4" data-path="unit6.html"><a href="unit6.html#makehams-law-1860"><i class="fa fa-check"></i><b>6.4</b> Makeham’s law (1860)</a></li>
+<li class="chapter" data-level="6.5" data-path="unit6.html"><a href="unit6.html#worked-example"><i class="fa fa-check"></i><b>6.5</b> Worked example</a></li>
+<li class="chapter" data-level="" data-path="unit6.html"><a href="unit6.html#practice-questions-5"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="unit7.html"><a href="unit7.html"><i class="fa fa-check"></i><b>7</b> National Life Tables and UN Model Life Tables</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="unit7.html"><a href="unit7.html#national-life-tables-of-india"><i class="fa fa-check"></i><b>7.1</b> National life tables of India</a></li>
+<li class="chapter" data-level="7.2" data-path="unit7.html"><a href="unit7.html#model-life-tables"><i class="fa fa-check"></i><b>7.2</b> Model life tables</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit7.html"><a href="unit7.html#review-questions"><i class="fa fa-check"></i>Review questions</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit7.html"><a href="unit7.html#practice-questions-6"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="unit8.html"><a href="unit8.html"><i class="fa fa-check"></i><b>8</b> Abridged Life Tables; Stable and Stationary Populations</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="unit8.html"><a href="unit8.html#abridged-life-tables"><i class="fa fa-check"></i><b>8.1</b> Abridged life tables</a>
+<ul>
+<li class="chapter" data-level="8.1.1" data-path="unit8.html"><a href="unit8.html#methods-of-construction"><i class="fa fa-check"></i><b>8.1.1</b> Methods of construction</a></li>
+</ul></li>
+<li class="chapter" data-level="8.2" data-path="unit8.html"><a href="unit8.html#stationary-population"><i class="fa fa-check"></i><b>8.2</b> Stationary population</a></li>
+<li class="chapter" data-level="8.3" data-path="unit8.html"><a href="unit8.html#stable-population"><i class="fa fa-check"></i><b>8.3</b> Stable population</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit8.html"><a href="unit8.html#review-questions-1"><i class="fa fa-check"></i>Review questions</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit8.html"><a href="unit8.html#practice-questions-7"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="part"><span><b>III Module III: Measurement of Mortality and Fertility</b></span></li>
+<li class="chapter" data-level="9" data-path="unit9.html"><a href="unit9.html"><i class="fa fa-check"></i><b>9</b> Crude Death Rate</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="unit9.html"><a href="unit9.html#definition"><i class="fa fa-check"></i><b>9.1</b> Definition</a>
+<ul>
+<li class="chapter" data-level="9.1.1" data-path="unit9.html"><a href="unit9.html#merits-and-demerits"><i class="fa fa-check"></i><b>9.1.1</b> Merits and demerits</a></li>
+</ul></li>
+<li class="chapter" data-level="9.2" data-path="unit9.html"><a href="unit9.html#problem-types-1"><i class="fa fa-check"></i><b>9.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit9.html"><a href="unit9.html#type-1-direct-cdr"><i class="fa fa-check"></i>Type 1 — Direct CDR</a></li>
+<li class="chapter" data-level="" data-path="unit9.html"><a href="unit9.html#type-2-reverse-problems"><i class="fa fa-check"></i>Type 2 — Reverse problems</a></li>
+<li class="chapter" data-level="" data-path="unit9.html"><a href="unit9.html#type-3-combined-cdr"><i class="fa fa-check"></i>Type 3 — Combined CDR</a></li>
+<li class="chapter" data-level="" data-path="unit9.html"><a href="unit9.html#exercises-3"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit9.html"><a href="unit9.html#practice-questions-8"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="unit10.html"><a href="unit10.html"><i class="fa fa-check"></i><b>10</b> Standardised Death Rates</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="unit10.html"><a href="unit10.html#why-standardise"><i class="fa fa-check"></i><b>10.1</b> Why standardise?</a></li>
+<li class="chapter" data-level="10.2" data-path="unit10.html"><a href="unit10.html#direct-method"><i class="fa fa-check"></i><b>10.2</b> Direct method</a></li>
+<li class="chapter" data-level="10.3" data-path="unit10.html"><a href="unit10.html#indirect-method"><i class="fa fa-check"></i><b>10.3</b> Indirect method</a></li>
+<li class="chapter" data-level="10.4" data-path="unit10.html"><a href="unit10.html#problem-types-2"><i class="fa fa-check"></i><b>10.4</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit10.html"><a href="unit10.html#type-1-direct-method"><i class="fa fa-check"></i>Type 1 — Direct method</a></li>
+<li class="chapter" data-level="" data-path="unit10.html"><a href="unit10.html#type-2-indirect-method"><i class="fa fa-check"></i>Type 2 — Indirect method</a></li>
+<li class="chapter" data-level="" data-path="unit10.html"><a href="unit10.html#exercises-4"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit10.html"><a href="unit10.html#practice-questions-9"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="unit11.html"><a href="unit11.html"><i class="fa fa-check"></i><b>11</b> Age-Specific Death Rates</a>
+<ul>
+<li class="chapter" data-level="11.1" data-path="unit11.html"><a href="unit11.html#definition-1"><i class="fa fa-check"></i><b>11.1</b> Definition</a></li>
+<li class="chapter" data-level="11.2" data-path="unit11.html"><a href="unit11.html#problem-types-3"><i class="fa fa-check"></i><b>11.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit11.html"><a href="unit11.html#type-1-computing-asdrs-with-population-in-thousands"><i class="fa fa-check"></i>Type 1 — Computing ASDRs (with population in thousands)</a></li>
+<li class="chapter" data-level="" data-path="unit11.html"><a href="unit11.html#type-2-expected-deaths"><i class="fa fa-check"></i>Type 2 — Expected deaths</a></li>
+<li class="chapter" data-level="" data-path="unit11.html"><a href="unit11.html#exercises-5"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit11.html"><a href="unit11.html#practice-questions-10"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="unit12.html"><a href="unit12.html"><i class="fa fa-check"></i><b>12</b> Infant Mortality Rate</a>
+<ul>
+<li class="chapter" data-level="12.1" data-path="unit12.html"><a href="unit12.html#infant-mortality-rate-imr"><i class="fa fa-check"></i><b>12.1</b> Infant mortality rate (IMR)</a>
+<ul>
+<li class="chapter" data-level="12.1.1" data-path="unit12.html"><a href="unit12.html#components-of-infant-mortality"><i class="fa fa-check"></i><b>12.1.1</b> Components of infant mortality</a></li>
+<li class="chapter" data-level="12.1.2" data-path="unit12.html"><a href="unit12.html#maternal-mortality"><i class="fa fa-check"></i><b>12.1.2</b> Maternal mortality</a></li>
+</ul></li>
+<li class="chapter" data-level="12.2" data-path="unit12.html"><a href="unit12.html#problem-types-4"><i class="fa fa-check"></i><b>12.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit12.html"><a href="unit12.html#imr-and-its-components"><i class="fa fa-check"></i>IMR and its components</a></li>
+<li class="chapter" data-level="" data-path="unit12.html"><a href="unit12.html#exercises-6"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit12.html"><a href="unit12.html#practice-questions-11"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="unit13.html"><a href="unit13.html"><i class="fa fa-check"></i><b>13</b> Death Rate by Cause</a>
+<ul>
+<li class="chapter" data-level="13.1" data-path="unit13.html"><a href="unit13.html#measures"><i class="fa fa-check"></i><b>13.1</b> Measures</a></li>
+<li class="chapter" data-level="13.2" data-path="unit13.html"><a href="unit13.html#medical-certification-of-cause-of-death-mccd"><i class="fa fa-check"></i><b>13.2</b> Medical Certification of Cause of Death (MCCD)</a></li>
+<li class="chapter" data-level="13.3" data-path="unit13.html"><a href="unit13.html#problem-types-5"><i class="fa fa-check"></i><b>13.3</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit13.html"><a href="unit13.html#csdr-pmr-and-cfr"><i class="fa fa-check"></i>CSDR, PMR and CFR</a></li>
+<li class="chapter" data-level="" data-path="unit13.html"><a href="unit13.html#exercises-7"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit13.html"><a href="unit13.html#practice-questions-12"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="unit14.html"><a href="unit14.html"><i class="fa fa-check"></i><b>14</b> Crude Birth Rate</a>
+<ul>
+<li class="chapter" data-level="14.1" data-path="unit14.html"><a href="unit14.html#fertility-and-fecundity"><i class="fa fa-check"></i><b>14.1</b> Fertility and fecundity</a></li>
+<li class="chapter" data-level="14.2" data-path="unit14.html"><a href="unit14.html#crude-birth-rate-cbr"><i class="fa fa-check"></i><b>14.2</b> Crude birth rate (CBR)</a></li>
+<li class="chapter" data-level="14.3" data-path="unit14.html"><a href="unit14.html#problem-types-6"><i class="fa fa-check"></i><b>14.3</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit14.html"><a href="unit14.html#type-1-direct-cbr"><i class="fa fa-check"></i>Type 1 — Direct CBR</a></li>
+<li class="chapter" data-level="" data-path="unit14.html"><a href="unit14.html#type-2-natural-increase"><i class="fa fa-check"></i>Type 2 — Natural increase</a></li>
+<li class="chapter" data-level="" data-path="unit14.html"><a href="unit14.html#type-3-reverse-problems"><i class="fa fa-check"></i>Type 3 — Reverse problems</a></li>
+<li class="chapter" data-level="" data-path="unit14.html"><a href="unit14.html#exercises-8"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit14.html"><a href="unit14.html#practice-questions-13"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="unit15.html"><a href="unit15.html"><i class="fa fa-check"></i><b>15</b> General Fertility Rate</a>
+<ul>
+<li class="chapter" data-level="15.1" data-path="unit15.html"><a href="unit15.html#definition-2"><i class="fa fa-check"></i><b>15.1</b> Definition</a></li>
+<li class="chapter" data-level="15.2" data-path="unit15.html"><a href="unit15.html#problem-types-7"><i class="fa fa-check"></i><b>15.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit15.html"><a href="unit15.html#type-1-direct-gfr"><i class="fa fa-check"></i>Type 1 — Direct GFR</a></li>
+<li class="chapter" data-level="" data-path="unit15.html"><a href="unit15.html#exercises-9"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit15.html"><a href="unit15.html#practice-questions-14"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="unit16.html"><a href="unit16.html"><i class="fa fa-check"></i><b>16</b> Age-Specific Fertility Rates</a>
+<ul>
+<li class="chapter" data-level="16.1" data-path="unit16.html"><a href="unit16.html#definition-3"><i class="fa fa-check"></i><b>16.1</b> Definition</a></li>
+<li class="chapter" data-level="16.2" data-path="unit16.html"><a href="unit16.html#problem-types-8"><i class="fa fa-check"></i><b>16.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit16.html"><a href="unit16.html#type-1-five-year-groups"><i class="fa fa-check"></i>Type 1 — Five-year groups</a></li>
+<li class="chapter" data-level="" data-path="unit16.html"><a href="unit16.html#exercises-10"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit16.html"><a href="unit16.html#practice-questions-15"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="17" data-path="unit17.html"><a href="unit17.html"><i class="fa fa-check"></i><b>17</b> Total Fertility Rate</a>
+<ul>
+<li class="chapter" data-level="17.1" data-path="unit17.html"><a href="unit17.html#definition-4"><i class="fa fa-check"></i><b>17.1</b> Definition</a></li>
+<li class="chapter" data-level="17.2" data-path="unit17.html"><a href="unit17.html#problem-types-9"><i class="fa fa-check"></i><b>17.2</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit17.html"><a href="unit17.html#type-1-tfr-from-asfrs"><i class="fa fa-check"></i>Type 1 — TFR from ASFRs</a></li>
+<li class="chapter" data-level="" data-path="unit17.html"><a href="unit17.html#type-2-a-complete-fertility-problem"><i class="fa fa-check"></i>Type 2 — A complete fertility problem</a></li>
+<li class="chapter" data-level="" data-path="unit17.html"><a href="unit17.html#type-3-interpretation-against-replacement"><i class="fa fa-check"></i>Type 3 — Interpretation against replacement</a></li>
+<li class="chapter" data-level="" data-path="unit17.html"><a href="unit17.html#exercises-11"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit17.html"><a href="unit17.html#practice-questions-16"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="part"><span><b>IV Module IV: Reproduction Rates and Migration</b></span></li>
+<li class="chapter" data-level="18" data-path="unit18.html"><a href="unit18.html"><i class="fa fa-check"></i><b>18</b> Gross and Net Reproduction Rates</a>
+<ul>
+<li class="chapter" data-level="18.1" data-path="unit18.html"><a href="unit18.html#why-reproduction-rates"><i class="fa fa-check"></i><b>18.1</b> Why reproduction rates?</a></li>
+<li class="chapter" data-level="18.2" data-path="unit18.html"><a href="unit18.html#gross-reproduction-rate"><i class="fa fa-check"></i><b>18.2</b> Gross reproduction rate</a></li>
+<li class="chapter" data-level="18.3" data-path="unit18.html"><a href="unit18.html#net-reproduction-rate"><i class="fa fa-check"></i><b>18.3</b> Net reproduction rate</a>
+<ul>
+<li class="chapter" data-level="18.3.1" data-path="unit18.html"><a href="unit18.html#interpretation-of-the-nrr"><i class="fa fa-check"></i><b>18.3.1</b> Interpretation of the NRR</a></li>
+</ul></li>
+<li class="chapter" data-level="18.4" data-path="unit18.html"><a href="unit18.html#problem-types-10"><i class="fa fa-check"></i><b>18.4</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit18.html"><a href="unit18.html#type-1-grr-from-total-asfrs-and-the-sex-ratio-at-birth"><i class="fa fa-check"></i>Type 1 — GRR from total ASFRs and the sex ratio at birth</a></li>
+<li class="chapter" data-level="" data-path="unit18.html"><a href="unit18.html#type-2-grr-and-nrr-from-female-asfrs-and-survival"><i class="fa fa-check"></i>Type 2 — GRR and NRR from female ASFRs and survival</a></li>
+<li class="chapter" data-level="" data-path="unit18.html"><a href="unit18.html#type-3-a-complete-reproduction-problem"><i class="fa fa-check"></i>Type 3 — A complete reproduction problem</a></li>
+<li class="chapter" data-level="" data-path="unit18.html"><a href="unit18.html#exercises-12"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit18.html"><a href="unit18.html#practice-questions-17"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="unit19.html"><a href="unit19.html"><i class="fa fa-check"></i><b>19</b> Internal Migration and Migration Models</a>
+<ul>
+<li class="chapter" data-level="19.1" data-path="unit19.html"><a href="unit19.html#concepts"><i class="fa fa-check"></i><b>19.1</b> Concepts</a>
+<ul>
+<li class="chapter" data-level="19.1.1" data-path="unit19.html"><a href="unit19.html#streams-and-causes-in-india"><i class="fa fa-check"></i><b>19.1.1</b> Streams and causes in India</a></li>
+<li class="chapter" data-level="19.1.2" data-path="unit19.html"><a href="unit19.html#sources-of-migration-data-in-india"><i class="fa fa-check"></i><b>19.1.2</b> Sources of migration data in India</a></li>
+</ul></li>
+<li class="chapter" data-level="19.2" data-path="unit19.html"><a href="unit19.html#measures-of-migration"><i class="fa fa-check"></i><b>19.2</b> Measures of migration</a></li>
+<li class="chapter" data-level="19.3" data-path="unit19.html"><a href="unit19.html#migration-models"><i class="fa fa-check"></i><b>19.3</b> Migration models</a></li>
+<li class="chapter" data-level="19.4" data-path="unit19.html"><a href="unit19.html#problem-types-11"><i class="fa fa-check"></i><b>19.4</b> Problem types</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit19.html"><a href="unit19.html#type-1-migration-rates-and-mei"><i class="fa fa-check"></i>Type 1 — Migration rates and MEI</a></li>
+<li class="chapter" data-level="" data-path="unit19.html"><a href="unit19.html#type-2-place-of-birth-matrix"><i class="fa fa-check"></i>Type 2 — Place-of-birth matrix</a></li>
+<li class="chapter" data-level="" data-path="unit19.html"><a href="unit19.html#type-3-gravity-model"><i class="fa fa-check"></i>Type 3 — Gravity model</a></li>
+<li class="chapter" data-level="" data-path="unit19.html"><a href="unit19.html#exercises-13"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit19.html"><a href="unit19.html#practice-questions-18"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="unit20.html"><a href="unit20.html"><i class="fa fa-check"></i><b>20</b> International Migration</a>
+<ul>
+<li class="chapter" data-level="20.1" data-path="unit20.html"><a href="unit20.html#concepts-1"><i class="fa fa-check"></i><b>20.1</b> Concepts</a>
+<ul>
+<li class="chapter" data-level="20.1.1" data-path="unit20.html"><a href="unit20.html#types"><i class="fa fa-check"></i><b>20.1.1</b> Types</a></li>
+<li class="chapter" data-level="20.1.2" data-path="unit20.html"><a href="unit20.html#causes-pushpull"><i class="fa fa-check"></i><b>20.1.2</b> Causes (push–pull)</a></li>
+<li class="chapter" data-level="20.1.3" data-path="unit20.html"><a href="unit20.html#consequences"><i class="fa fa-check"></i><b>20.1.3</b> Consequences</a></li>
+<li class="chapter" data-level="20.1.4" data-path="unit20.html"><a href="unit20.html#sources-of-data-in-india"><i class="fa fa-check"></i><b>20.1.4</b> Sources of data in India</a></li>
+</ul></li>
+<li class="chapter" data-level="20.2" data-path="unit20.html"><a href="unit20.html#measures-1"><i class="fa fa-check"></i><b>20.2</b> Measures</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit20.html"><a href="unit20.html#worked-example-20.1"><i class="fa fa-check"></i>Worked example 20.1</a></li>
+<li class="chapter" data-level="" data-path="unit20.html"><a href="unit20.html#worked-example-20.2"><i class="fa fa-check"></i>Worked example 20.2</a></li>
+<li class="chapter" data-level="" data-path="unit20.html"><a href="unit20.html#exercises-14"><i class="fa fa-check"></i>Exercises</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit20.html"><a href="unit20.html#practice-questions-19"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="21" data-path="unit21.html"><a href="unit21.html"><i class="fa fa-check"></i><b>21</b> Net Migration; Intercensal and Postcensal Estimates</a>
+<ul>
+<li class="chapter" data-level="21.1" data-path="unit21.html"><a href="unit21.html#the-balancing-equation"><i class="fa fa-check"></i><b>21.1</b> The balancing equation</a></li>
+<li class="chapter" data-level="21.2" data-path="unit21.html"><a href="unit21.html#survival-ratio-methods"><i class="fa fa-check"></i><b>21.2</b> Survival ratio methods</a></li>
+<li class="chapter" data-level="21.3" data-path="unit21.html"><a href="unit21.html#intercensal-and-postcensal-estimates"><i class="fa fa-check"></i><b>21.3</b> Intercensal and postcensal estimates</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit21.html"><a href="unit21.html#review-questions-2"><i class="fa fa-check"></i>Review questions</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit21.html"><a href="unit21.html#practice-questions-20"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="chapter" data-level="22" data-path="unit22.html"><a href="unit22.html"><i class="fa fa-check"></i><b>22</b> Decennial Population Census in India</a>
+<ul>
+<li class="chapter" data-level="22.1" data-path="unit22.html"><a href="unit22.html#history"><i class="fa fa-check"></i><b>22.1</b> History</a></li>
+<li class="chapter" data-level="22.2" data-path="unit22.html"><a href="unit22.html#legal-basis-and-organisation"><i class="fa fa-check"></i><b>22.2</b> Legal basis and organisation</a></li>
+<li class="chapter" data-level="22.3" data-path="unit22.html"><a href="unit22.html#method"><i class="fa fa-check"></i><b>22.3</b> Method</a></li>
+<li class="chapter" data-level="22.4" data-path="unit22.html"><a href="unit22.html#data-products"><i class="fa fa-check"></i><b>22.4</b> Data products</a></li>
+<li class="chapter" data-level="22.5" data-path="unit22.html"><a href="unit22.html#uses-of-census-data"><i class="fa fa-check"></i><b>22.5</b> Uses of census data</a>
+<ul>
+<li class="chapter" data-level="" data-path="unit22.html"><a href="unit22.html#review-questions-3"><i class="fa fa-check"></i>Review questions</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unit22.html"><a href="unit22.html#practice-questions-21"><i class="fa fa-check"></i>Practice questions</a></li>
+</ul></li>
+<li class="part"><span><b>V Module V: Open-ended Practical Module</b></span></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><i class="fa fa-check"></i>Hands-on Lab: Mortality and Fertility Measures in Excel and R</a>
+<ul>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-1-crude-and-age-specific-death-rates"><i class="fa fa-check"></i>Lab 1: Crude and age-specific death rates</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-2-direct-and-indirect-standardisation"><i class="fa fa-check"></i>Lab 2: Direct and indirect standardisation</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-3-infant-and-maternal-mortality"><i class="fa fa-check"></i>Lab 3: Infant and maternal mortality</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-4-cbr-gfr-asfr-and-tfr"><i class="fa fa-check"></i>Lab 4: CBR, GFR, ASFR and TFR</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-5-grr-and-nrr"><i class="fa fa-check"></i>Lab 5: GRR and NRR</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#lab-6-constructing-a-life-table"><i class="fa fa-check"></i>Lab 6: Constructing a life table</a></li>
+<li class="chapter" data-level="" data-path="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html"><a href="hands-on-lab-mortality-and-fertility-measures-in-excel-and-r.html#mini-project"><i class="fa fa-check"></i>Mini-project</a></li>
+</ul></li>
+<li class="appendix"><span><b>Appendices</b></span></li>
+<li class="chapter" data-level="A" data-path="formulae.html"><a href="formulae.html"><i class="fa fa-check"></i><b>A</b> List of Formulae</a>
+<ul>
+<li class="chapter" data-level="" data-path="formulae.html"><a href="formulae.html#module-i"><i class="fa fa-check"></i>Module I</a></li>
+<li class="chapter" data-level="" data-path="formulae.html"><a href="formulae.html#module-ii-life-tables"><i class="fa fa-check"></i>Module II — Life tables</a></li>
+<li class="chapter" data-level="" data-path="formulae.html"><a href="formulae.html#module-iii-mortality-and-fertility"><i class="fa fa-check"></i>Module III — Mortality and fertility</a></li>
+<li class="chapter" data-level="" data-path="formulae.html"><a href="formulae.html#module-iv-reproduction-and-migration"><i class="fa fa-check"></i>Module IV — Reproduction and migration</a></li>
+</ul></li>
+<li class="chapter" data-level="B" data-path="abbreviations.html"><a href="abbreviations.html"><i class="fa fa-check"></i><b>B</b> List of Abbreviations</a></li>
+<li class="chapter" data-level="C" data-path="indicators.html"><a href="indicators.html"><i class="fa fa-check"></i><b>C</b> Indian and Kerala Indicators at a Glance</a></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a>
+<ul>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html#textbooks"><i class="fa fa-check"></i>Textbooks</a></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html#official-reports-and-data-sources"><i class="fa fa-check"></i>Official reports and data sources</a></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html#further-reading"><i class="fa fa-check"></i>Further reading</a></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://jerinstat.github.io" target="blank">Dr Jerin Paul · Vimala College</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Demography</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="unit10" class="section level1 hasAnchor" number="10">
+<h1><span class="header-section-number">Unit 10</span> Standardised Death Rates<a href="unit10.html#unit10" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<div class="videos">
+<ul>
+<li><strong>Video 13: Standardised Death Rates</strong> (4 min) — <a href="https://drive.google.com/file/d/1IqEcLwp2wVDO46Be0JWialZ8lLjyq2Ef/view">Watch video</a> · <a href="https://drive.google.com/file/d/1Fqe7746OrwU9Hbz_qcutUdBelbfFvEOn/view">Slides</a></li>
+<li><strong>Video 14A: Direct Standardisation Problems</strong> (5 min) — <a href="https://drive.google.com/file/d/1z185ekibQ8EquWVVhGLhZJ07RMm8NktC/view">Watch video</a> · <a href="https://drive.google.com/file/d/1Poh3-cFar6qVqrPTXZtB6OtiKBOlfpA7/view">Slides</a></li>
+<li><strong>Video 14B: Indirect Standardisation Problems</strong> (6 min) — <a href="https://drive.google.com/file/d/1K0Y7L3O_rPDrbS_G-vKQQ-3FNt6U1Jtt/view">Watch video</a> · <a href="https://drive.google.com/file/d/1HEdYcGXOtTrWWZdYPHdWUGDctvAd-CKd/view">Slides</a></li>
+</ul>
+</div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1IqEcLwp2wVDO46Be0JWialZ8lLjyq2Ef/preview" allow="autoplay" allowfullscreen title="Video 13"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1z185ekibQ8EquWVVhGLhZJ07RMm8NktC/preview" allow="autoplay" allowfullscreen title="Video 14A"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1K0Y7L3O_rPDrbS_G-vKQQ-3FNt6U1Jtt/preview" allow="autoplay" allowfullscreen title="Video 14B"></iframe></div>
+<div class="objectives">
+<ul>
+<li>explain why standardisation is needed;</li>
+<li>compute the direct standardised death rate;</li>
+<li>compute the standardised mortality ratio and the indirect standardised death rate;</li>
+<li>decide which of two places is healthier.</li>
+</ul>
+</div>
+<div id="why-standardise" class="section level2 hasAnchor" number="10.1">
+<h2><span class="header-section-number">10.1</span> Why standardise?<a href="unit10.html#why-standardise" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The CDR <span class="math inline">\(= \sum w_x m_x\)</span> mixes the death rates <span class="math inline">\(m_x\)</span> with the age weights <span class="math inline">\(w_x\)</span>. A <strong>standardised death rate (SDR)</strong> applies the death rates of each population to <strong>one common (standard) age distribution</strong>, or applies <strong>one standard set of death rates</strong> to each population. The age effect is then removed and the rates can be compared.</p>
+<p>The <strong>standard population</strong> may be the population of the country or State, the two populations combined, or a world standard. The SDR value depends on the standard chosen, but the <strong>ranking</strong> of the populations is usually not affected.</p>
+</div>
+<div id="direct-method" class="section level2 hasAnchor" number="10.2">
+<h2><span class="header-section-number">10.2</span> Direct method<a href="unit10.html#direct-method" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Apply the ASDRs <span class="math inline">\(m_x\)</span> of the local population to the standard population <span class="math inline">\(P_x^s\)</span>:</p>
+<p><span class="math display">\[\text{Direct SDR} = \frac{\sum P_x^s\,m_x}{\sum P_x^s}\times1000 .\]</span></p>
+<p>It is the CDR the local population <strong>would have</strong> if it had the standard age structure. It needs the <strong>ASDRs</strong> of the local population.</p>
+</div>
+<div id="indirect-method" class="section level2 hasAnchor" number="10.3">
+<h2><span class="header-section-number">10.3</span> Indirect method<a href="unit10.html#indirect-method" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>When local ASDRs are not reliable or not known (small towns, few deaths), but the local <strong>age distribution</strong> <span class="math inline">\(P_x\)</span> and the <strong>total deaths</strong> <span class="math inline">\(D\)</span> are known, apply the <strong>standard</strong> death rates <span class="math inline">\(m_x^s\)</span> to the local population:</p>
+<p><span class="math display">\[\text{Expected deaths } E = \sum P_x\,m_x^s, \qquad \textbf{SMR} = \frac{\text{observed deaths } D}{\text{expected deaths } E},\]</span></p>
+<p><span class="math display">\[\text{Indirect SDR} = \text{SMR}\times \text{CDR of the standard population}.\]</span></p>
+<p>Equivalently, Indirect SDR <span class="math inline">\(= C\times\text{CDR}_{\text{local}}\)</span>, where the <strong>adjusting factor</strong> <span class="math inline">\(C = \dfrac{\text{CDR}_{\text{standard}}}{\text{index death rate}}\)</span> and the index death rate <span class="math inline">\(= \sum P_x m_x^s / \sum P_x\)</span>.</p>
+<p>An SMR above 1 (or 100 %) means more deaths than expected from the standard; below 1 means fewer.</p>
+<div class="formula">
+<p><span class="math display">\[\text{Direct SDR} = \frac{\sum P_x^s m_x}{\sum P_x^s}\times 1000 \qquad\qquad \text{SMR} = \frac{D}{\sum P_x m_x^s}\]</span>
+<span class="math display">\[\text{Indirect SDR} = \text{SMR}\times\text{CDR}_s = \frac{\text{CDR}_s}{\sum P_x m_x^s/\sum P_x}\times\text{CDR}_{\text{local}}\]</span></p>
+</div>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left"></th>
+<th align="left">Direct method</th>
+<th align="left">Indirect method</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Needs</td>
+<td align="left">Local ASDRs + standard population</td>
+<td align="left">Local age distribution + total deaths + standard ASDRs</td>
+</tr>
+<tr class="even">
+<td align="left">Use</td>
+<td align="left">Large populations with good data</td>
+<td align="left">Small populations, or ASDRs unknown</td>
+</tr>
+<tr class="odd">
+<td align="left">Result</td>
+<td align="left">SDR</td>
+<td align="left">SMR and SDR</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="problem-types-2" class="section level2 hasAnchor" number="10.4">
+<h2><span class="header-section-number">10.4</span> Problem types<a href="unit10.html#problem-types-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div id="type-1-direct-method" class="section level3 unnumbered hasAnchor">
+<h3>Type 1 — Direct method<a href="unit10.html#type-1-direct-method" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Worked example 10.1.</strong> Find the direct SDRs of towns A and B.</p>
+<table>
+<thead>
+<tr class="header">
+<th align="left">Age</th>
+<th align="right">ASDR A</th>
+<th align="right">ASDR B</th>
+<th align="right">Standard pop. <span class="math inline">\(P^s\)</span></th>
+<th align="right"><span class="math inline">\(P^s m^A\)</span></th>
+<th align="right"><span class="math inline">\(P^s m^B\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">0–14</td>
+<td align="right">12.0</td>
+<td align="right">15.0</td>
+<td align="right">30,000</td>
+<td align="right">360</td>
+<td align="right">450</td>
+</tr>
+<tr class="even">
+<td align="left">15–49</td>
+<td align="right">2.0</td>
+<td align="right">2.5</td>
+<td align="right">50,000</td>
+<td align="right">100</td>
+<td align="right">125</td>
+</tr>
+<tr class="odd">
+<td align="left">50–64</td>
+<td align="right">8.0</td>
+<td align="right">10.0</td>
+<td align="right">15,000</td>
+<td align="right">120</td>
+<td align="right">150</td>
+</tr>
+<tr class="even">
+<td align="left">65+</td>
+<td align="right">40.0</td>
+<td align="right">45.0</td>
+<td align="right">5,000</td>
+<td align="right">200</td>
+<td align="right">225</td>
+</tr>
+<tr class="odd">
+<td align="left">Total</td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right">1,00,000</td>
+<td align="right">780</td>
+<td align="right">950</td>
+</tr>
+</tbody>
+</table>
+<p>(The products are expected deaths: <span class="math inline">\(P^s m/1000\)</span>.)</p>
+<p><em>Solution.</em> SDR(A) <span class="math inline">\(= 780/1{,}00{,}000\times1000 = 7.80\)</span>; SDR(B) <span class="math inline">\(= 9.50\)</span>. Town A is healthier: its death rate is lower at every age.</p>
+</div>
+<div id="type-2-indirect-method" class="section level3 unnumbered hasAnchor">
+<h3>Type 2 — Indirect method<a href="unit10.html#type-2-indirect-method" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p><strong>Worked example 10.2.</strong> Town X has population 2,00,000 and 1,580 deaths. The standard population has CDR 10.0 per 1,000. Find the SMR and the indirect SDR.</p>
+<table>
+<colgroup>
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Age</th>
+<th align="right">Town X pop. <span class="math inline">\(P_x\)</span></th>
+<th align="right">Standard ASDR <span class="math inline">\(m^s\)</span></th>
+<th align="right">Expected deaths <span class="math inline">\(P_x m^s/1000\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">0–4</td>
+<td align="right">20,000</td>
+<td align="right">14.0</td>
+<td align="right">280</td>
+</tr>
+<tr class="even">
+<td align="left">5–14</td>
+<td align="right">40,000</td>
+<td align="right">1.2</td>
+<td align="right">48</td>
+</tr>
+<tr class="odd">
+<td align="left">15–49</td>
+<td align="right">1,00,000</td>
+<td align="right">3.0</td>
+<td align="right">300</td>
+</tr>
+<tr class="even">
+<td align="left">50+</td>
+<td align="right">40,000</td>
+<td align="right">20.0</td>
+<td align="right">800</td>
+</tr>
+<tr class="odd">
+<td align="left">Total</td>
+<td align="right">2,00,000</td>
+<td align="right"></td>
+<td align="right">1,428</td>
+</tr>
+</tbody>
+</table>
+<p><em>Solution.</em> SMR <span class="math inline">\(= 1{,}580/1{,}428 = 1.1064\)</span> (110.6 %). Indirect SDR <span class="math inline">\(= 1.1064\times10.0 = 11.06\)</span> per 1,000. Town X has about 11 % more deaths than expected at standard rates. (Its crude rate is <span class="math inline">\(1{,}580/2{,}00{,}000\times1000 = 7.9\)</span>.)</p>
+</div>
+<div id="exercises-4" class="section level3 unnumbered hasAnchor">
+<h3>Exercises<a href="unit10.html#exercises-4" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<ol style="list-style-type: decimal">
+<li>ASDRs (per 1,000) of a town: 0–14: 6, 15–59: 3, 60+: 30. Standard population: 25,000, 60,000, 15,000. Find the direct SDR. <strong>[Ans: 7.80]</strong></li>
+<li>A town has 900 deaths; applying standard rates to its population gives 1,000 expected deaths; the standard CDR is 8.0. Find the SMR and indirect SDR. <strong>[Ans: 0.90; 7.20]</strong></li>
+<li>Distinguish between the direct and indirect methods of standardisation.</li>
+</ol>
+</div>
+</div>
+<div id="practice-questions-9" class="section level2 unnumbered hasAnchor">
+<h2>Practice questions<a href="unit10.html#practice-questions-9" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><strong>Short answer</strong></p>
+<ol style="list-style-type: decimal">
+<li><p>Define the direct standardised death rate.</p>
+<p><em>Answer.</em> The direct standardised death rate is obtained by applying the age-specific death rates of the local population to a standard population: Direct SDR = (sum of <span class="math inline">\(P_s\)</span>.<span class="math inline">\(m_x\)</span> / sum of <span class="math inline">\(P_s\)</span>) × 1000, where <span class="math inline">\(P_s\)</span> is the standard population in each age group.</p></li>
+<li><p>Define the standardised mortality ratio.</p>
+<p><em>Answer.</em> The standardised mortality ratio is SMR = observed deaths / expected deaths, where expected deaths = sum of <span class="math inline">\(P_x\)</span>.<span class="math inline">\(m_s\)</span>, obtained by applying standard age-specific death rates to the local population. An SMR above 1 means more deaths than expected.</p></li>
+<li><p>Define the indirect standardised death rate.</p>
+<p><em>Answer.</em> The indirect standardised death rate = SMR x CDR of the standard population, where SMR = observed deaths / expected deaths and the expected deaths are found by applying standard age-specific rates to the local population.</p></li>
+<li><p>What is a standard population in standardisation of death rates?</p>
+<p><em>Answer.</em> A standard population is a common population used so that death rates of different areas can be compared free of age effects. It may be the population of the country or State, the combined populations being compared, or a world standard.</p></li>
+</ol>
+<p><strong>Long essay</strong></p>
+<ol start="5" style="list-style-type: decimal">
+<li><p>Find the direct standardised death rates of towns A and B. Age-specific death rates (per 1,000) of A are 12, 2, 8, 40 and of B are 15, 2.5, 10, 45 for the age groups 0-14, 15-49, 50-64 and 65+. The standard population is 30,000, 50,000, 15,000 and 5,000. Which town is healthier?</p>
+<p><em>Answer.</em> Direct SDR = sum(<span class="math inline">\(P_s\)</span>.<span class="math inline">\(m_x\)</span>)/sum(<span class="math inline">\(P_s\)</span>) × 1000, where <span class="math inline">\(P_s\)</span> is the standard population and <span class="math inline">\(m_x\)</span> the local ASDR.</p>
+<p>Expected deaths in the standard population at A’s rates (<span class="math inline">\(P_s\)</span> × <span class="math inline">\(m_x\)</span>/1000): 0-14: 30,000 × 12/1000 = 360; 15-49: 50,000 × 2/1000 = 100; 50-64: 15,000 × 8/1000 = 120; 65+: 5,000 × 40/1000 = 200. Total = 780.</p>
+<p>At B’s rates: 0-14: 30,000 × 15/1000 = 450; 15-49: 50,000 × 2.5/1000 = 125; 50-64: 15,000 × 10/1000 = 150; 65+: 5,000 × 45/1000 = 225. Total = 950.</p>
+<p>Total standard population = 1,00,000.</p>
+<p>SDR(A) = 780/1,00,000 × 1000 = 7.80 per 1,000. SDR(B) = 950/1,00,000 × 1000 = 9.50 per 1,000.</p>
+<p>Town A is healthier: its standardised death rate is lower, and its death rate is lower in every age group. Standardisation applies both towns’ rates to the same age structure, so the comparison is free of the effect of their own age composition.</p></li>
+<li><p>Town X has a population of 2,00,000 and recorded 1,580 deaths. Its population by age is 20,000 (0-4), 40,000 (5-14), 1,00,000 (15-49) and 40,000 (50+). The standard age-specific death rates (per 1,000) are 14.0, 1.2, 3.0 and 20.0, and the standard CDR is 10.0. Find the expected deaths, the SMR and the indirect standardised death rate.</p>
+<p><em>Answer.</em> Indirect method: expected deaths E = sum(<span class="math inline">\(P_x\)</span>.<span class="math inline">\(m_s\)</span>)/1000, SMR = observed deaths/E, indirect SDR = SMR x CDR of the standard.</p>
+<p>Expected deaths: 0-4: 20,000 × 14.0/1000 = 280; 5-14: 40,000 × 1.2/1000 = 48; 15-49: 1,00,000 × 3.0/1000 = 300; 50+: 40,000 × 20.0/1000 = 800. Total E = 1,428.</p>
+<p>SMR = 1,580/1,428 = 1.1064 (110.6 %).</p>
+<p>Indirect SDR = 1.1064 × 10.0 = 11.06 per 1,000.</p>
+<p>Town X has about 11 % more deaths than expected if the standard death rates applied to its population. (Its crude rate is 1,580/2,00,000 × 1000 = 7.9, lower only because of its age structure.) The indirect method is used when the local age-specific death rates are not known or are unreliable, but the local age distribution and total deaths are known.</p></li>
+<li><p>Population (’000) and deaths of Town X by age (0-4, 5-14, 15-49, 50+) are 20, 240; 40, 40; 100, 300; 40, 1,000. The standard population (’000) is 30, 50, 100, 20 and the standard ASDRs (per 1,000) are 14.0, 1.2, 3.0, 20.0. Find (a) the direct SDR of X and (b) the indirect SDR of X.</p>
+<p><em>Answer.</em> ASDRs of X (deaths/population in ’000): 12.0, 1.0, 3.0, 25.0.</p>
+<ol style="list-style-type: lower-alpha">
+<li><p>Direct SDR = sum(<span class="math inline">\(P_s\)</span>.<span class="math inline">\(m_x\)</span>)/sum(<span class="math inline">\(P_s\)</span>). Products: 30 × 12 = 360; 50 × 1 = 50; 100 × 3 = 300; 20 × 25 = 500; total = 1,210. Sum of <span class="math inline">\(P_s\)</span> = 200. Direct SDR = 1,210/200 = 6.05 per 1,000.</p></li>
+<li><p>CDR of the standard = sum(<span class="math inline">\(P_s\)</span>.<span class="math inline">\(m_s\)</span>)/sum(<span class="math inline">\(P_s\)</span>) = (30 × 14 + 50 × 1.2 + 100 × 3 + 20 × 20)/200 = (420 + 60 + 300 + 400)/200 = 1,180/200 = 5.90.</p></li>
+</ol>
+<p>Expected deaths in X at standard rates = 20 × 14 + 40 × 1.2 + 100 × 3 + 40 × 20 = 280 + 48 + 300 + 800 = 1,428. Observed deaths = 240 + 40 + 300 + 1,000 = 1,580.</p>
+<p>SMR = 1,580/1,428 = 1.1064. Indirect SDR = SMR x standard CDR = 1.1064 × 5.90 = 6.53 per 1,000.</p>
+<p>Both methods give standardised rates close to 6 per 1,000; they differ because they use different weights (the direct method uses the standard population, the indirect method the local population).</p></li>
+<li><p>Age-specific death rates (per 1,000) of towns A and B for the age groups 0-14, 15-44, 45-64 and 65+ are: A: 5, 2, 10, 50; B: 6, 1.5, 12, 45. The standard population is 25,000, 45,000, 20,000 and 10,000. Find the direct standardised death rates and compare the towns.</p>
+<p><em>Answer.</em> Direct SDR = sum(<span class="math inline">\(P_s\)</span>.<span class="math inline">\(m_x\)</span>)/sum(<span class="math inline">\(P_s\)</span>) × 1000.</p>
+<p>Town A, expected deaths (<span class="math inline">\(P_s\)</span> × <span class="math inline">\(m_x\)</span>/1000): 25,000 × 5/1000 = 125; 45,000 × 2/1000 = 90; 20,000 × 10/1000 = 200; 10,000 × 50/1000 = 500. Total = 915.</p>
+<p>Town B: 25,000 × 6/1000 = 150; 45,000 × 1.5/1000 = 67.5; 20,000 × 12/1000 = 240; 10,000 × 45/1000 = 450. Total = 907.5.</p>
+<p>Standard population total = 1,00,000.</p>
+<p>SDR(A) = 915/1,00,000 × 1000 = 9.15 per 1,000. SDR(B) = 907.5/1,00,000 × 1000 = 9.075 per 1,000.</p>
+<p>Town B has a slightly lower standardised death rate, so on the whole its mortality is a little lower. A has lower death rates at ages 15-44 but higher rates at 65+, where the standard population has a large weight. The direct method needs the local age-specific death rates and a standard population.</p></li>
+</ol>
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="unit9.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="unit11.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": false,
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": null,
+    "text": null
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["STA6EJ304_Demography.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "section"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>
