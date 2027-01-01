@@ -1,0 +1,167 @@
+# (PART) Module V: Open-ended Practical Module {-}
+
+# Hands-on Lab: Mortality and Fertility Measures in Excel and R {-}
+
+This module turns the formulas of Modules II–IV into short computer exercises. Each lab gives the **data**, the **Excel steps**, the equivalent **R code**, and the **expected result**, so that you can check your work. Data are taken from the worked examples, so you already know the answers.
+
+**Getting started**
+
+* **Excel:** enter the data starting in cell A1 with headings in row 1. Type each formula in the first data row and copy it down by dragging the fill handle. Use `$` to fix a cell (for example `$B$6`).
+* **R:** install R and RStudio, or use **Posit Cloud** in a browser. Open a new script, type the code, select it and press **Ctrl + Enter**. Lines starting with `#` are comments.
+
+::: {.note data-latex=""}
+For the practical record, write for each lab: aim, data, procedure (Excel formulas or R code), output table, and a two-line interpretation.
+:::
+
+## Lab 1: Crude and age-specific death rates {-}
+
+**Aim.** To compute ASDRs and the CDR, and verify that CDR $=\sum w_x m_x$ (Worked example 9.2).
+
+**Excel**
+
+| Cell | Entry | Copy to |
+|:--|:--|:--|
+| A1:F1 | Age, Pop, Deaths, ASDR, Weight, w*m | |
+| A2:C5 | the data: 0–4, 40000, 480; 5–14, 80000, 80; 15–49, 160000, 480; 50+, 40000, 1160 | |
+| B6, C6 | `=SUM(B2:B5)`, `=SUM(C2:C5)` | |
+| D2 | `=C2/B2*1000` | D3:D5 |
+| D6 (CDR) | `=C6/B6*1000` | |
+| E2 | `=B2/$B$6` | E3:E5 |
+| F2 | `=E2*D2` | F3:F5 |
+| F6 | `=SUM(F2:F5)` | |
+
+**R**
+
+```r
+pop    <- c(40000, 80000, 160000, 40000)
+deaths <- c(480, 80, 480, 1160)
+asdr   <- deaths / pop * 1000
+cdr    <- sum(deaths) / sum(pop) * 1000
+w      <- pop / sum(pop)
+data.frame(age = c("0-4", "5-14", "15-49", "50+"), asdr, w)
+cat("CDR =", cdr, "  sum(w*m) =", sum(w * asdr), "\n")
+```
+
+**Expected result.** ASDRs 12, 1, 3, 29; CDR = 6.875 = $\sum w_x m_x$.
+
+## Lab 2: Direct and indirect standardisation {-}
+
+**Aim.** To compute direct SDRs of two towns (Worked example 10.1) and the SMR and indirect SDR of a town (Worked example 10.2).
+
+**Excel (direct).** Enter ASDR A in B2:B5, ASDR B in C2:C5 and the standard population in D2:D5. In E2 type `=D2*B2/1000` and in F2 `=D2*C2/1000`, copy down, and total in row 6. Then SDR A `=E6/D6*1000`, SDR B `=F6/D6*1000`.
+
+**Excel (indirect).** Enter Town X population in B2:B5 and standard ASDRs in C2:C5. In D2 `=B2*C2/1000`, copy down, total in D6 (expected deaths). SMR `=1580/D6`; indirect SDR `=SMR*10`.
+
+**R**
+
+```r
+# Direct method
+mA <- c(12, 2, 8, 40); mB <- c(15, 2.5, 10, 45)
+Ps <- c(30000, 50000, 15000, 5000)
+sdrA <- sum(Ps * mA) / sum(Ps); sdrB <- sum(Ps * mB) / sum(Ps)
+cat("Direct SDR: A =", sdrA, " B =", sdrB, "\n")
+
+# Indirect method
+Px  <- c(20000, 40000, 100000, 40000)   # Town X
+ms  <- c(14, 1.2, 3, 20)                # standard ASDR per 1000
+E   <- sum(Px * ms / 1000)              # expected deaths
+SMR <- 1580 / E
+cat("Expected =", E, " SMR =", round(SMR, 4),
+    " Indirect SDR =", round(SMR * 10, 2), "\n")
+```
+
+**Expected result.** Direct SDR: A = 7.80, B = 9.50. Expected deaths 1,428; SMR 1.1064; indirect SDR 11.06.
+
+## Lab 3: Infant and maternal mortality {-}
+
+**Aim.** To compute IMR, NMR, PNMR, SBR, PMR and MMR (Worked example 12.2).
+
+**Excel.** Enter in B1:B7: live births 16000, stillbirths 160, deaths <7 days 200, deaths <28 days 280, deaths 28 days–1 year 120, maternal deaths 24. Then: IMR `=(B4+B5)/B1*1000`, NMR `=B4/B1*1000`, PNMR `=B5/B1*1000`, SBR `=B2/(B1+B2)*1000`, PMR `=(B2+B3)/(B1+B2)*1000`, MMR `=B6/B1*100000`.
+
+**R**
+
+```r
+B <- 16000; S <- 160; d7 <- 200; d28 <- 280; dpn <- 120; mat <- 24
+rates <- c(IMR  = (d28 + dpn) / B * 1000,
+           NMR  = d28 / B * 1000,
+           PNMR = dpn / B * 1000,
+           SBR  = S / (B + S) * 1000,
+           PMR  = (S + d7) / (B + S) * 1000,
+           MMR  = mat / B * 1e5)
+round(rates, 2)
+```
+
+**Expected result.** IMR 25.0, NMR 17.5, PNMR 7.5, SBR 9.90, PMR 22.28, MMR 150.
+
+## Lab 4: CBR, GFR, ASFR and TFR {-}
+
+**Aim.** To compute all fertility measures from one data set (Worked example 17.3) and draw the fertility curve.
+
+**Excel.** Ages in A2:A8, women in B2:B8, births in C2:C8. ASFR in D2: `=C2/B2*1000`, copy down. Totals: B9 `=SUM(B2:B8)`, C9 `=SUM(C2:C8)`, D9 `=SUM(D2:D8)`. CBR `=C9/600000*1000`; GFR `=C9/B9*1000`; TFR `=5*D9/1000`. Select A2:A8 and D2:D8 and insert a **line chart** for the fertility curve.
+
+**R**
+
+```r
+age    <- c("15-19","20-24","25-29","30-34","35-39","40-44","45-49")
+women  <- c(30000, 28000, 26000, 24000, 20000, 12000, 10000)
+births <- c(900, 4200, 3900, 2400, 1000, 240, 10)
+P <- 600000
+asfr <- births / women * 1000
+cbr  <- sum(births) / P * 1000
+gfr  <- sum(births) / sum(women) * 1000
+tfr  <- 5 * sum(asfr) / 1000
+print(data.frame(age, asfr))
+cat("CBR =", round(cbr, 2), " GFR =", round(gfr, 2), " TFR =", tfr, "\n")
+plot(1:7, asfr, type = "b", xaxt = "n", xlab = "Age of mother",
+     ylab = "ASFR per 1000", main = "Fertility curve")
+axis(1, at = 1:7, labels = age)
+```
+
+**Expected result.** ASFRs 30, 150, 150, 100, 50, 20, 1; CBR 21.08; GFR 84.33; TFR 2.505. The curve peaks at 20–29.
+
+## Lab 5: GRR and NRR {-}
+
+**Aim.** To compute TFR, GRR and NRR (Worked example 18.3).
+
+**Excel.** Women in B2:B8, births in C2:C8, survival $\pi_x$ in D2:D8; put $k$ = `=4566/9375` in G1. ASFR in E2 `=C2/B2*1000`; female ASFR in F2 `=$G$1*E2`; product in G2 `=F2*D2`; copy down and total. TFR `=5*E9/1000`, GRR `=5*F9/1000`, NRR `=5*G9/1000`.
+
+**R**
+
+```r
+women  <- c(25000, 22000, 20000, 18000, 16000, 12000, 12000)
+births <- c(750, 3300, 3000, 1800, 800, 180, 24)
+pix    <- c(0.95, 0.94, 0.93, 0.92, 0.90, 0.88, 0.85)
+k      <- 4566 / 9375
+f      <- births / women * 1000
+ff     <- k * f
+c(TFR = 5 * sum(f) / 1000,
+  GRR = 5 * sum(ff) / 1000,
+  NRR = 5 * sum(ff * pix) / 1000)
+```
+
+**Expected result.** TFR 2.485, GRR 1.210, NRR 1.122.
+
+## Lab 6: Constructing a life table {-}
+
+**Aim.** To construct a life table from $q_x$ (Worked example 5.1).
+
+**Excel.** Ages 0–5 in A2:A7, $q_x$ in B2:B6. C2 = 100000; C3 `=C2*(1-B2)` copied to C7 ($l_x$). D2 `=C2-C3` ($d_x$), E2 `=(C2+C3)/2` ($L_x$), copied to row 6. F7 = 5000000; F6 `=E6+F7`, copied **upwards** to F2 ($T_x$). G2 `=F2/C2` copied to G7 ($e_x^{0}$).
+
+**R**
+
+```r
+qx <- c(0.040, 0.010, 0.006, 0.004, 0.002)
+lx <- 100000 * cumprod(c(1, 1 - qx))      # l0 ... l5
+dx <- -diff(lx)
+Lx <- (head(lx, -1) + tail(lx, -1)) / 2
+Tx <- c(rev(cumsum(rev(Lx))) + 5e6, 5e6)  # T0 ... T5
+ex <- Tx / lx
+data.frame(x = 0:5, lx = round(lx, 1), dx = c(round(dx, 1), NA),
+           Lx = c(round(Lx, 1), NA), Tx = round(Tx, 1), ex = round(ex, 2))
+```
+
+**Expected result.** $e_0^{0} = 54.77$, $e_1^{0} = 56.03$, …, $e_5^{0} = 53.25$.
+
+## Mini-project {-}
+
+Take the SRS 2024 figures for India and any three States (Appendix C). Using Excel or R, (a) compute the rate of natural increase and the doubling time of each, (b) draw a bar chart of the TFRs with a reference line at 2.1, and (c) write half a page interpreting the results.

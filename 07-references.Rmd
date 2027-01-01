@@ -1,0 +1,26 @@
+# References {-}
+
+## Textbooks {-}
+
+1. Gupta, S. C. and Kapoor, V. K. *Fundamentals of Applied Statistics*. Sultan Chand and Sons, New Delhi. (Chapter on Vital Statistics.)
+2. Benjamin, B. *Health and Vital Statistics*. George Allen and Unwin, London.
+3. Sinha, V. C. and Zacharia, E. *Elements of Demography*. Allied Publishers, New Delhi.
+
+## Official reports and data sources {-}
+
+4. Office of the Registrar General and Census Commissioner, India. *Census of India 2011: Primary Census Abstract* and *Provisional Population Totals*. <https://censusindia.gov.in>
+5. Office of the Registrar General, India. *Sample Registration System Statistical Report 2024*. Ministry of Home Affairs, New Delhi.
+6. Office of the Registrar General, India. *Vital Statistics of India based on the Civil Registration System 2024*. Ministry of Home Affairs, New Delhi.
+7. Office of the Registrar General, India. *Special Bulletin on Maternal Mortality in India 2018–20*. Sample Registration System.
+8. Office of the Registrar General, India. *SRS Abridged Life Tables 2016–2020*.
+9. International Institute for Population Sciences and Ministry of Health and Family Welfare. *National Family Health Survey (NFHS-6), 2023–24: India and State Fact Sheets*. IIPS, Mumbai.
+10. Government of Kerala and International Institute of Migration and Development. *Kerala Migration Survey 2023*. Thiruvananthapuram.
+11. Ministry of Law and Justice. *The Registration of Births and Deaths (Amendment) Act, 2023*. Gazette of India.
+12. United Nations. *Principles and Recommendations for Population and Housing Censuses*, Revision 3. Department of Economic and Social Affairs, New York.
+
+## Further reading {-}
+
+13. Coale, A. J. and Demeny, P. *Regional Model Life Tables and Stable Populations*. Academic Press, New York.
+14. United Nations. *Model Life Tables for Developing Countries*. Population Studies No. 77, New York, 1982.
+15. Lee, E. S. "A Theory of Migration". *Demography*, 3(1), 1966, 47–57.
+16. Todaro, M. P. "A Model of Labor Migration and Urban Unemployment in Less Developed Countries". *American Economic Review*, 59(1), 1969, 138–148.

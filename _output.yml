@@ -1,0 +1,22 @@
+bookdown::gitbook:
+  css: style.css
+  split_by: chapter
+  config:
+    toc:
+      collapse: section
+      before: |
+        <li><a href="./"><strong>STA6EJ304 Demography</strong></a></li>
+      after: |
+        <li><a href="https://jerinstat.github.io" target="blank">Dr Jerin Paul · Vimala College</a></li>
+    download: ["pdf"]
+    sharing: no
+    fontsettings:
+      theme: white
+      family: sans
+      size: 2
+bookdown::pdf_book:
+  latex_engine: xelatex
+  toc_depth: 1
+  includes:
+    in_header: preamble.tex
+  keep_tex: false

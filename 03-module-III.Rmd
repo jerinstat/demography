@@ -1,0 +1,960 @@
+# (PART) Module III: Measurement of Mortality and Fertility {-}
+
+# Crude Death Rate {#unit9}
+
+::: {.videos data-latex=""}
+* **Video 12: Crude and Age-Specific Death Rates** (7 min) — [Watch video](https://drive.google.com/file/d/1j77kp-w8rrhBSQCjEoslseVA8YPzy7Ch/view) · [Slides](https://drive.google.com/file/d/1QOMYzLcmRq6ZVzmslgTunVYWSLwVAfME/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1j77kp-w8rrhBSQCjEoslseVA8YPzy7Ch/preview" allow="autoplay" allowfullscreen title="Video 12"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* define and compute the crude death rate (CDR);
+* show that the CDR is a weighted average of age-specific death rates;
+* solve reverse and combined-population problems.
+:::
+
+## Definition
+
+The **crude death rate** is the number of deaths in a year per 1,000 of the mid-year population:
+
+$$\text{CDR} = \frac{D}{P}\times 1000,$$
+
+where $D$ = total deaths during the calendar year and $P$ = mid-year (30 June) population of the area. The mid-year population is used as an estimate of the average population exposed to the risk of death during the year.
+
+**CDR as a weighted average.** If the population is divided into age groups with population $P_x$, deaths $D_x$ and age-specific death rate $m_x = D_x/P_x$, then
+
+$$\text{CDR} = \frac{\sum D_x}{\sum P_x}\times1000 = \frac{\sum P_x m_x}{\sum P_x}\times 1000 = \sum w_x m_x \times 1000, \qquad w_x = \frac{P_x}{P}.$$
+
+So the CDR depends on **two** things: the death rates $m_x$ **and** the age composition $w_x$. Sex-specific CDRs are defined in the same way for males and females.
+
+::: {.formula data-latex=""}
+$$\text{CDR} = \frac{D}{P}\times 1000 = \sum w_x\,m_x \times 1000 \qquad \text{Combined CDR of areas: } \frac{\sum P_i\,\text{CDR}_i}{\sum P_i}$$
+:::
+
+### Merits and demerits
+
+| Merits | Demerits |
+|:--|:--|
+| Simple to understand and compute | Ignores age and sex composition |
+| Needs only total deaths and total population | Misleading for comparing places with different age structures |
+| Gives the actual rate at which the population is being depleted | Not a probability: the denominator is mid-year population, not those at risk at the start |
+| Used to find the natural growth rate (CBR − CDR) | Hides differences between age groups |
+
+::: {.india data-latex=""}
+**SRS 2024:** CDR India **6.4** (rural 6.8, urban 5.6); Kerala **7.3**; Bihar **5.9**; Delhi **4.5**; Chhattisgarh **8.4** (the highest). Kerala's CDR is high because its population is old, not because its health is poor.
+:::
+
+## Problem types
+
+### Type 1 — Direct CDR {-}
+
+**Worked example 9.1.** A city with mid-year population 13,00,000 recorded 9,100 deaths. Find the CDR.
+
+*Solution.* $\text{CDR} = 9{,}100/13{,}00{,}000\times1000 = 7.0$ per 1,000.
+
+**Worked example 9.2.** From the data below, find the ASDRs and the CDR, and verify that CDR $=\sum w_x m_x$.
+
+| Age | Population $P_x$ | Deaths $D_x$ | $m_x$ (per 1,000) | $w_x = P_x/P$ | $w_x m_x$ |
+|:--|--:|--:|--:|--:|--:|
+| 0–4 | 40,000 | 480 | 12.0 | 0.125 | 1.500 |
+| 5–14 | 80,000 | 80 | 1.0 | 0.250 | 0.250 |
+| 15–49 | 1,60,000 | 480 | 3.0 | 0.500 | 1.500 |
+| 50+ | 40,000 | 1,160 | 29.0 | 0.125 | 3.625 |
+| Total | 3,20,000 | 2,200 | | 1.000 | **6.875** |
+
+*Solution.* CDR $= 2{,}200/3{,}20{,}000\times 1000 = 6.875$ per 1,000, which equals $\sum w_x m_x = 6.875$. ✔
+
+### Type 2 — Reverse problems {-}
+
+**Worked example 9.3.** (a) A town of 2,50,000 has CDR 8.4. How many deaths occurred? (b) A district recorded 12,600 deaths and its CDR is 7.0. Find its population.
+
+*Solution.* (a) $D = 8.4\times 2{,}50{,}000/1000 = 2{,}100$. (b) $P = 12{,}600\times 1000/7.0 = 18{,}00{,}000$.
+
+### Type 3 — Combined CDR {-}
+
+**Worked example 9.4.** Region A (population 6 lakh) has CDR 7.2; region B (4 lakh) has CDR 5.4. Find the CDR of the two regions together.
+
+*Solution.* $\dfrac{6\times7.2 + 4\times5.4}{10} = \dfrac{43.2+21.6}{10} = 6.48$ per 1,000. (Not the simple average 6.3.)
+
+### Exercises {-}
+
+1. A population of 4,80,000 had 3,360 deaths. Find the CDR. **[Ans: 7.0]**
+2. Find the number of deaths in a State of 3.5 crore with CDR 7.3. **[Ans: 2,55,500]**
+3. Three districts have populations 10, 15 and 25 lakh and CDRs 8, 6 and 7. Find the combined CDR. **[Ans: 6.9]**
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define the crude death rate.
+
+    *Answer.* The crude death rate is the number of deaths in a year per 1,000 of the mid-year population: CDR = (D/P) × 1000, where D is the total deaths during the calendar year and P the mid-year population.
+
+2. Why is the mid-year population used in the crude death rate?
+
+    *Answer.* The population changes during the year through births, deaths and migration. The mid-year (30 June) population is used as an estimate of the average population exposed to the risk of death during the year.
+
+**Short essay**
+
+3. State the merits and demerits of the crude death rate.
+
+    *Answer.* The crude death rate is CDR = D/P × 1000. Merits: (1) simple to understand and compute; (2) needs only total deaths and total population; (3) gives the actual rate at which the population is being depleted; (4) used to find the natural growth rate. Demerits: (1) ignores the age and sex composition of the population; (2) misleading when comparing places with different age structures; (3) it is not a probability, as the denominator is the mid-year population; (4) it hides differences between age groups.
+
+
+# Standardised Death Rates {#unit10}
+
+::: {.videos data-latex=""}
+* **Video 13: Standardised Death Rates** (4 min) — [Watch video](https://drive.google.com/file/d/1IqEcLwp2wVDO46Be0JWialZ8lLjyq2Ef/view) · [Slides](https://drive.google.com/file/d/1Fqe7746OrwU9Hbz_qcutUdBelbfFvEOn/view)
+* **Video 14A: Direct Standardisation Problems** (5 min) — [Watch video](https://drive.google.com/file/d/1z185ekibQ8EquWVVhGLhZJ07RMm8NktC/view) · [Slides](https://drive.google.com/file/d/1Poh3-cFar6qVqrPTXZtB6OtiKBOlfpA7/view)
+* **Video 14B: Indirect Standardisation Problems** (6 min) — [Watch video](https://drive.google.com/file/d/1K0Y7L3O_rPDrbS_G-vKQQ-3FNt6U1Jtt/view) · [Slides](https://drive.google.com/file/d/1HEdYcGXOtTrWWZdYPHdWUGDctvAd-CKd/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1IqEcLwp2wVDO46Be0JWialZ8lLjyq2Ef/preview" allow="autoplay" allowfullscreen title="Video 13"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1z185ekibQ8EquWVVhGLhZJ07RMm8NktC/preview" allow="autoplay" allowfullscreen title="Video 14A"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1K0Y7L3O_rPDrbS_G-vKQQ-3FNt6U1Jtt/preview" allow="autoplay" allowfullscreen title="Video 14B"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* explain why standardisation is needed;
+* compute the direct standardised death rate;
+* compute the standardised mortality ratio and the indirect standardised death rate;
+* decide which of two places is healthier.
+:::
+
+## Why standardise?
+
+The CDR $= \sum w_x m_x$ mixes the death rates $m_x$ with the age weights $w_x$. A **standardised death rate (SDR)** applies the death rates of each population to **one common (standard) age distribution**, or applies **one standard set of death rates** to each population. The age effect is then removed and the rates can be compared.
+
+The **standard population** may be the population of the country or State, the two populations combined, or a world standard. The SDR value depends on the standard chosen, but the **ranking** of the populations is usually not affected.
+
+## Direct method
+
+Apply the ASDRs $m_x$ of the local population to the standard population $P_x^s$:
+
+$$\text{Direct SDR} = \frac{\sum P_x^s\,m_x}{\sum P_x^s}\times1000 .$$
+
+It is the CDR the local population **would have** if it had the standard age structure. It needs the **ASDRs** of the local population.
+
+## Indirect method
+
+When local ASDRs are not reliable or not known (small towns, few deaths), but the local **age distribution** $P_x$ and the **total deaths** $D$ are known, apply the **standard** death rates $m_x^s$ to the local population:
+
+$$\text{Expected deaths } E = \sum P_x\,m_x^s, \qquad \textbf{SMR} = \frac{\text{observed deaths } D}{\text{expected deaths } E},$$
+
+$$\text{Indirect SDR} = \text{SMR}\times \text{CDR of the standard population}.$$
+
+Equivalently, Indirect SDR $= C\times\text{CDR}_{\text{local}}$, where the **adjusting factor** $C = \dfrac{\text{CDR}_{\text{standard}}}{\text{index death rate}}$ and the index death rate $= \sum P_x m_x^s / \sum P_x$.
+
+An SMR above 1 (or 100 %) means more deaths than expected from the standard; below 1 means fewer.
+
+::: {.formula data-latex=""}
+$$\text{Direct SDR} = \frac{\sum P_x^s m_x}{\sum P_x^s}\times 1000 \qquad\qquad \text{SMR} = \frac{D}{\sum P_x m_x^s}$$
+$$\text{Indirect SDR} = \text{SMR}\times\text{CDR}_s = \frac{\text{CDR}_s}{\sum P_x m_x^s/\sum P_x}\times\text{CDR}_{\text{local}}$$
+:::
+
+| | Direct method | Indirect method |
+|:--|:--|:--|
+| Needs | Local ASDRs + standard population | Local age distribution + total deaths + standard ASDRs |
+| Use | Large populations with good data | Small populations, or ASDRs unknown |
+| Result | SDR | SMR and SDR |
+
+## Problem types
+
+### Type 1 — Direct method {-}
+
+**Worked example 10.1.** Find the direct SDRs of towns A and B.
+
+| Age | ASDR A | ASDR B | Standard pop. $P^s$ | $P^s m^A$ | $P^s m^B$ |
+|:--|--:|--:|--:|--:|--:|
+| 0–14 | 12.0 | 15.0 | 30,000 | 360 | 450 |
+| 15–49 | 2.0 | 2.5 | 50,000 | 100 | 125 |
+| 50–64 | 8.0 | 10.0 | 15,000 | 120 | 150 |
+| 65+ | 40.0 | 45.0 | 5,000 | 200 | 225 |
+| Total | | | 1,00,000 | 780 | 950 |
+
+(The products are expected deaths: $P^s m/1000$.)
+
+*Solution.* SDR(A) $= 780/1{,}00{,}000\times1000 = 7.80$; SDR(B) $= 9.50$. Town A is healthier: its death rate is lower at every age.
+
+### Type 2 — Indirect method {-}
+
+**Worked example 10.2.** Town X has population 2,00,000 and 1,580 deaths. The standard population has CDR 10.0 per 1,000. Find the SMR and the indirect SDR.
+
+| Age | Town X pop. $P_x$ | Standard ASDR $m^s$ | Expected deaths $P_x m^s/1000$ |
+|:--|--:|--:|--:|
+| 0–4 | 20,000 | 14.0 | 280 |
+| 5–14 | 40,000 | 1.2 | 48 |
+| 15–49 | 1,00,000 | 3.0 | 300 |
+| 50+ | 40,000 | 20.0 | 800 |
+| Total | 2,00,000 | | 1,428 |
+
+*Solution.* SMR $= 1{,}580/1{,}428 = 1.1064$ (110.6 %). Indirect SDR $= 1.1064\times10.0 = 11.06$ per 1,000. Town X has about 11 % more deaths than expected at standard rates. (Its crude rate is $1{,}580/2{,}00{,}000\times1000 = 7.9$.)
+
+### Exercises {-}
+
+1. ASDRs (per 1,000) of a town: 0–14: 6, 15–59: 3, 60+: 30. Standard population: 25,000, 60,000, 15,000. Find the direct SDR. **[Ans: 7.80]**
+2. A town has 900 deaths; applying standard rates to its population gives 1,000 expected deaths; the standard CDR is 8.0. Find the SMR and indirect SDR. **[Ans: 0.90; 7.20]**
+3. Distinguish between the direct and indirect methods of standardisation.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define the direct standardised death rate.
+
+    *Answer.* The direct standardised death rate is obtained by applying the age-specific death rates of the local population to a standard population: Direct SDR = (sum of $P_s$.$m_x$ / sum of $P_s$) × 1000, where $P_s$ is the standard population in each age group.
+
+2. Define the standardised mortality ratio.
+
+    *Answer.* The standardised mortality ratio is SMR = observed deaths / expected deaths, where expected deaths = sum of $P_x$.$m_s$, obtained by applying standard age-specific death rates to the local population. An SMR above 1 means more deaths than expected.
+
+3. Define the indirect standardised death rate.
+
+    *Answer.* The indirect standardised death rate = SMR x CDR of the standard population, where SMR = observed deaths / expected deaths and the expected deaths are found by applying standard age-specific rates to the local population.
+
+4. What is a standard population in standardisation of death rates?
+
+    *Answer.* A standard population is a common population used so that death rates of different areas can be compared free of age effects. It may be the population of the country or State, the combined populations being compared, or a world standard.
+
+**Long essay**
+
+5. Find the direct standardised death rates of towns A and B. Age-specific death rates (per 1,000) of A are 12, 2, 8, 40 and of B are 15, 2.5, 10, 45 for the age groups 0-14, 15-49, 50-64 and 65+. The standard population is 30,000, 50,000, 15,000 and 5,000. Which town is healthier?
+
+    *Answer.* Direct SDR = sum($P_s$.$m_x$)/sum($P_s$) × 1000, where $P_s$ is the standard population and $m_x$ the local ASDR.
+
+    Expected deaths in the standard population at A's rates ($P_s$ × $m_x$/1000): 0-14: 30,000 × 12/1000 = 360; 15-49: 50,000 × 2/1000 = 100; 50-64: 15,000 × 8/1000 = 120; 65+: 5,000 × 40/1000 = 200. Total = 780.
+
+    At B's rates: 0-14: 30,000 × 15/1000 = 450; 15-49: 50,000 × 2.5/1000 = 125; 50-64: 15,000 × 10/1000 = 150; 65+: 5,000 × 45/1000 = 225. Total = 950.
+
+    Total standard population = 1,00,000.
+
+    SDR(A) = 780/1,00,000 × 1000 = 7.80 per 1,000. SDR(B) = 950/1,00,000 × 1000 = 9.50 per 1,000.
+
+    Town A is healthier: its standardised death rate is lower, and its death rate is lower in every age group. Standardisation applies both towns' rates to the same age structure, so the comparison is free of the effect of their own age composition.
+
+6. Town X has a population of 2,00,000 and recorded 1,580 deaths. Its population by age is 20,000 (0-4), 40,000 (5-14), 1,00,000 (15-49) and 40,000 (50+). The standard age-specific death rates (per 1,000) are 14.0, 1.2, 3.0 and 20.0, and the standard CDR is 10.0. Find the expected deaths, the SMR and the indirect standardised death rate.
+
+    *Answer.* Indirect method: expected deaths E = sum($P_x$.$m_s$)/1000, SMR = observed deaths/E, indirect SDR = SMR x CDR of the standard.
+
+    Expected deaths: 0-4: 20,000 × 14.0/1000 = 280; 5-14: 40,000 × 1.2/1000 = 48; 15-49: 1,00,000 × 3.0/1000 = 300; 50+: 40,000 × 20.0/1000 = 800. Total E = 1,428.
+
+    SMR = 1,580/1,428 = 1.1064 (110.6 %).
+
+    Indirect SDR = 1.1064 × 10.0 = 11.06 per 1,000.
+
+    Town X has about 11 % more deaths than expected if the standard death rates applied to its population. (Its crude rate is 1,580/2,00,000 × 1000 = 7.9, lower only because of its age structure.) The indirect method is used when the local age-specific death rates are not known or are unreliable, but the local age distribution and total deaths are known.
+
+7. Population ('000) and deaths of Town X by age (0-4, 5-14, 15-49, 50+) are 20, 240; 40, 40; 100, 300; 40, 1,000. The standard population ('000) is 30, 50, 100, 20 and the standard ASDRs (per 1,000) are 14.0, 1.2, 3.0, 20.0. Find (a) the direct SDR of X and (b) the indirect SDR of X.
+
+    *Answer.* ASDRs of X (deaths/population in '000): 12.0, 1.0, 3.0, 25.0.
+
+    (a) Direct SDR = sum($P_s$.$m_x$)/sum($P_s$). Products: 30 × 12 = 360; 50 × 1 = 50; 100 × 3 = 300; 20 × 25 = 500; total = 1,210. Sum of $P_s$ = 200. Direct SDR = 1,210/200 = 6.05 per 1,000.
+
+    (b) CDR of the standard = sum($P_s$.$m_s$)/sum($P_s$) = (30 × 14 + 50 × 1.2 + 100 × 3 + 20 × 20)/200 = (420 + 60 + 300 + 400)/200 = 1,180/200 = 5.90.
+
+    Expected deaths in X at standard rates = 20 × 14 + 40 × 1.2 + 100 × 3 + 40 × 20 = 280 + 48 + 300 + 800 = 1,428. Observed deaths = 240 + 40 + 300 + 1,000 = 1,580.
+
+    SMR = 1,580/1,428 = 1.1064. Indirect SDR = SMR x standard CDR = 1.1064 × 5.90 = 6.53 per 1,000.
+
+    Both methods give standardised rates close to 6 per 1,000; they differ because they use different weights (the direct method uses the standard population, the indirect method the local population).
+
+8. Age-specific death rates (per 1,000) of towns A and B for the age groups 0-14, 15-44, 45-64 and 65+ are: A: 5, 2, 10, 50; B: 6, 1.5, 12, 45. The standard population is 25,000, 45,000, 20,000 and 10,000. Find the direct standardised death rates and compare the towns.
+
+    *Answer.* Direct SDR = sum($P_s$.$m_x$)/sum($P_s$) × 1000.
+
+    Town A, expected deaths ($P_s$ × $m_x$/1000): 25,000 × 5/1000 = 125; 45,000 × 2/1000 = 90; 20,000 × 10/1000 = 200; 10,000 × 50/1000 = 500. Total = 915.
+
+    Town B: 25,000 × 6/1000 = 150; 45,000 × 1.5/1000 = 67.5; 20,000 × 12/1000 = 240; 10,000 × 45/1000 = 450. Total = 907.5.
+
+    Standard population total = 1,00,000.
+
+    SDR(A) = 915/1,00,000 × 1000 = 9.15 per 1,000. SDR(B) = 907.5/1,00,000 × 1000 = 9.075 per 1,000.
+
+    Town B has a slightly lower standardised death rate, so on the whole its mortality is a little lower. A has lower death rates at ages 15-44 but higher rates at 65+, where the standard population has a large weight. The direct method needs the local age-specific death rates and a standard population.
+
+
+# Age-Specific Death Rates {#unit11}
+
+::: {.videos data-latex=""}
+* **Video 12: Crude and Age-Specific Death Rates** (7 min) — [Watch video](https://drive.google.com/file/d/1j77kp-w8rrhBSQCjEoslseVA8YPzy7Ch/view) · [Slides](https://drive.google.com/file/d/1QOMYzLcmRq6ZVzmslgTunVYWSLwVAfME/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1j77kp-w8rrhBSQCjEoslseVA8YPzy7Ch/preview" allow="autoplay" allowfullscreen title="Video 12"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* compute age-specific and sex-age-specific death rates;
+* compare populations using ASDRs;
+* estimate expected deaths from ASDRs.
+:::
+
+## Definition
+
+The **age-specific death rate** for the age group $x$ to $x+n$ is
+
+$${}_nm_x = \frac{{}_nD_x}{{}_nP_x}\times1000,$$
+
+where ${}_nD_x$ = deaths in the year among persons aged $x$ to $x+n$, and ${}_nP_x$ = mid-year population in that age group. **Sex-age-specific** rates are computed separately for males and females.
+
+**The age pattern.** ASDRs are high in infancy, lowest at ages 5–14, rise slowly through adult ages and rapidly after 50 — the J-shaped (or U-shaped) curve. Male rates are usually higher than female rates at almost every age.
+
+| Merits | Demerits |
+|:--|:--|
+| Free from the effect of age composition | Many figures; no single summary |
+| Basis of life tables and standardisation | Need deaths and population by age, which may be poorly reported |
+| Show where mortality is high, for health planning | Small numbers in some groups give unstable rates |
+
+::: {.formula data-latex=""}
+$${}_nm_x = \frac{{}_nD_x}{{}_nP_x}\times 1000 \qquad \text{Expected deaths} = \frac{{}_nm_x \times {}_nP_x}{1000} \qquad \text{CDR} = \frac{\sum P_x m_x}{\sum P_x}$$
+:::
+
+## Problem types
+
+### Type 1 — Computing ASDRs (with population in thousands) {-}
+
+**Worked example 11.1.** Find the male and female ASDRs.
+
+| Age | Males ('000) | Male deaths | Females ('000) | Female deaths |
+|:--|--:|--:|--:|--:|
+| 0–4 | 12 | 180 | 11 | 143 |
+| 5–19 | 30 | 45 | 29 | 29 |
+| 20–49 | 45 | 135 | 44 | 88 |
+| 50+ | 13 | 390 | 16 | 384 |
+
+*Solution.* Since population is in thousands, ASDR per 1,000 $=$ deaths ÷ population in '000.
+
+| Age | Male ASDR | Female ASDR |
+|:--|--:|--:|
+| 0–4 | 15.0 | 13.0 |
+| 5–19 | 1.5 | 1.0 |
+| 20–49 | 3.0 | 2.0 |
+| 50+ | 30.0 | 24.0 |
+
+Male CDR $= 750/100 = 7.5$; female CDR $= 644/100 = 6.44$. Male rates are higher at every age.
+
+### Type 2 — Expected deaths {-}
+
+**Worked example 11.3.** A company employs 2,00,000 workers: 80,000 aged 20–34, 70,000 aged 35–49 and 50,000 aged 50–59. The ASDRs (per 1,000) are 1.5, 3.0 and 9.5. How many deaths are expected in a year?
+
+*Solution.* $80\times1.5 + 70\times3.0 + 50\times9.5 = 120 + 210 + 475 = 805$ deaths (population in '000 × rate per 1,000).
+
+### Exercises {-}
+
+1. A village has 6,000 persons aged 60+ and 210 deaths among them. Find the ASDR. **[Ans: 35.0]**
+2. Find the ASDRs and the CDR: 0–14: 30,000 persons, 120 deaths; 15–59: 60,000, 120; 60+: 10,000, 300. **[Ans: 4, 2, 30; CDR 5.4]**
+3. In Exercise 2 verify that the CDR equals $\sum w_x m_x$.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define the age-specific death rate.
+
+    *Answer.* The age-specific death rate for ages x to x+n is ${}_nm_x$ = (${}_nD_x$ / ${}_nP_x$) × 1000, where ${}_nD_x$ is the number of deaths in the year among persons aged x to x+n and ${}_nP_x$ is the mid-year population in that age group.
+
+**Short essay**
+
+2. State the merits and demerits of age-specific death rates.
+
+    *Answer.* Age-specific death rates are ${}_nm_x$ = ${}_nD_x$/${}_nP_x$ × 1000. Merits: (1) they are free from the effect of the age composition of the population; (2) they are the basis of life tables and of standardisation; (3) they show in which age groups mortality is high, which helps health planning. Demerits: (1) they give many figures and no single summary index; (2) they need deaths and population by age, which may be poorly reported; (3) small numbers in some age groups give unstable rates. The age pattern is high in infancy, lowest at 5-14, and rises sharply after 50.
+
+3. Population and deaths by age are: 0-4: 40,000, 480; 5-14: 80,000, 80; 15-49: 1,60,000, 480; 50+: 40,000, 1,160. Find the age-specific death rates and the crude death rate.
+
+    *Answer.* ASDR = deaths/population × 1000. 0-4: 480/40,000 × 1000 = 12.0; 5-14: 80/80,000 × 1000 = 1.0; 15-49: 480/1,60,000 × 1000 = 3.0; 50+: 1,160/40,000 × 1000 = 29.0. Total population = 3,20,000; total deaths = 2,200. CDR = 2,200/3,20,000 × 1000 = 6.875 per 1,000. Mortality is highest in the 50+ group and lowest at ages 5-14.
+
+4. Find the male and female age-specific death rates and crude death rates. Males ('000) and deaths: 0-4: 12, 180; 5-19: 30, 45; 20-49: 45, 135; 50+: 13, 390. Females ('000) and deaths: 0-4: 11, 143; 5-19: 29, 29; 20-49: 44, 88; 50+: 16, 384.
+
+    *Answer.* With population in thousands, ASDR per 1,000 = deaths/population('000). Males: 0-4: 180/12 = 15.0; 5-19: 45/30 = 1.5; 20-49: 135/45 = 3.0; 50+: 390/13 = 30.0. Females: 0-4: 143/11 = 13.0; 5-19: 29/29 = 1.0; 20-49: 88/44 = 2.0; 50+: 384/16 = 24.0. Male CDR = 750/100 = 7.5; female CDR = 644/100 = 6.44 per 1,000. Male rates are higher at every age.
+
+5. A company employs 2,00,000 workers: 80,000 aged 20-34, 70,000 aged 35-49 and 50,000 aged 50-59. The ASDRs (per 1,000) are 1.5, 3.0 and 9.5. Find the expected number of deaths in a year and the crude death rate of the workers.
+
+    *Answer.* Expected deaths = population x ASDR/1000. 20-34: 80,000 × 1.5/1000 = 120; 35-49: 70,000 × 3.0/1000 = 210; 50-59: 50,000 × 9.5/1000 = 475. Total expected deaths = 805. Crude death rate = 805/2,00,000 × 1000 = 4.025 per 1,000. Most deaths are expected in the oldest group.
+
+
+# Infant Mortality Rate {#unit12}
+
+::: {.videos data-latex=""}
+* **Video 15: Infant and Maternal Mortality** (6 min) — [Watch video](https://drive.google.com/file/d/1SlquU75YPiFyA9daiacd-5s_kCS61ZOW/view) · [Slides](https://drive.google.com/file/d/1-dZ3RHnf-kAqROoa_4DLsQB4JsZjGie0/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1SlquU75YPiFyA9daiacd-5s_kCS61ZOW/preview" allow="autoplay" allowfullscreen title="Video 15"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* define the infant mortality rate;
+* compute neonatal, post-neonatal, perinatal, stillbirth and under-five rates;
+* compute the maternal mortality ratio and rate;
+* use current SRS figures for India and Kerala.
+:::
+
+## Infant mortality rate (IMR)
+
+$$\text{IMR} = \frac{\text{deaths of infants under one year of age during the year}}{\text{live births during the year}}\times1000 .$$
+
+The denominator is **live births**, not the mid-year population of infants. So IMR is an approximation to the **probability** $q_0$ of dying before the first birthday, whereas the age-specific death rate at age 0 is
+
+$$m_0 = \frac{\text{infant deaths}}{\text{mid-year population aged } 0}\times 1000 .$$
+
+The IMR is regarded as the **most sensitive index** of the health, nutrition and living standards of a population.
+
+### Components of infant mortality
+
+* **Neonatal mortality rate (NMR)** — deaths under 28 days per 1,000 live births. Mostly due to **endogenous** causes: prematurity, low birth weight, birth injury, congenital defects.
+* **Post-neonatal mortality rate (PNMR)** — deaths from 28 days to under one year per 1,000 live births. Mostly **exogenous**: infections, diarrhoea, pneumonia, malnutrition. IMR = NMR + PNMR.
+* **Stillbirth rate (SBR)** — stillbirths (foetal deaths of 28 weeks or more) per 1,000 **total births** (live births + stillbirths).
+* **Perinatal mortality rate (PMR)** — stillbirths **plus** deaths in the first 7 days, per 1,000 total births.
+* **Under-five mortality rate (U5MR)** — deaths of children under 5 years per 1,000 live births.
+
+### Maternal mortality
+
+A **maternal death** is the death of a woman while pregnant or within 42 days of the end of pregnancy, from causes related to pregnancy.
+
+$$\text{Maternal mortality ratio (MMR)} = \frac{\text{maternal deaths}}{\text{live births}}\times 1{,}00{,}000$$
+$$\text{Maternal mortality rate} = \frac{\text{maternal deaths}}{\text{women aged 15–49}}\times 1{,}00{,}000$$
+
+::: {.formula data-latex=""}
+$$\text{IMR} = \frac{D_0}{B}\times1000,\qquad \text{NMR} = \frac{D_{<28\text{ days}}}{B}\times1000,$$
+$$\text{PNMR} = \frac{D_{28\text{ days}-1\text{ yr}}}{B}\times1000,\qquad \text{IMR}=\text{NMR}+\text{PNMR}$$
+$$\text{SBR} = \frac{S}{B+S}\times1000,\qquad \text{PMR} = \frac{S + D_{<7\text{ days}}}{B+S}\times1000,\qquad \text{MMR} = \frac{\text{maternal deaths}}{B}\times10^5$$
+:::
+
+::: {.india data-latex=""}
+**SRS 2024:** IMR India **24** (rural 27, urban 17), Kerala **8**; NMR India **18**, Kerala **6**; U5MR India **28**, Kerala **9**. **MMR** (SRS special bulletin 2018–20): India **97**, Kerala **19** per 1,00,000 live births. The Sustainable Development Goal 3.2 targets for 2030 are NMR $\le 12$ and U5MR $\le 25$.
+:::
+
+## Problem types
+
+### IMR and its components {-}
+
+**Worked example 12.2.** In a district: live births 16,000; stillbirths 160; deaths under 7 days 200; deaths under 28 days 280; deaths from 28 days to 1 year 120; maternal deaths 24. Find IMR, NMR, PNMR, SBR, PMR and MMR.
+
+*Solution.*
+
+* IMR $= (280+120)/16{,}000\times1000 = 25.0$; NMR $= 280/16{,}000\times1000 = 17.5$; PNMR $= 7.5$.
+* Total births $= 16{,}160$. SBR $= 160/16{,}160\times1000 = 9.90$; PMR $= (160+200)/16{,}160\times1000 = 22.28$.
+* MMR $= 24/16{,}000\times1{,}00{,}000 = 150$ per lakh live births.
+
+### Exercises {-}
+
+1. A State had 4,50,000 live births and 3,600 infant deaths. Find the IMR. **[Ans: 8.0]**
+2. With 20,000 live births, 240 stillbirths and 180 deaths under 7 days, find SBR and PMR. **[Ans: 11.86; 20.75]**
+3. A State recorded 76 maternal deaths and 4,00,000 live births. Find the MMR. **[Ans: 19]**
+4. Why is IMR called the most sensitive index of a community's health?
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define the infant mortality rate.
+
+    *Answer.* The infant mortality rate is the number of deaths of infants under one year of age during the year per 1,000 live births during the year: IMR = (D0 / B) × 1000.
+
+2. Define the neonatal and post-neonatal mortality rates.
+
+    *Answer.* Neonatal mortality rate = deaths under 28 days per 1,000 live births. Post-neonatal mortality rate = deaths from 28 days to under one year per 1,000 live births. Their sum is the infant mortality rate.
+
+3. Define the stillbirth rate and the perinatal mortality rate.
+
+    *Answer.* Stillbirth rate = stillbirths / (live births + stillbirths) × 1000. Perinatal mortality rate = (stillbirths + deaths in the first 7 days) / (live births + stillbirths) × 1000.
+
+4. Define the maternal mortality ratio.
+
+    *Answer.* The maternal mortality ratio is the number of maternal deaths per 1,00,000 live births. A maternal death is the death of a woman while pregnant or within 42 days of the end of pregnancy from causes related to pregnancy. India's MMR (2018-20) was 97.
+
+**Short essay**
+
+5. Why is the infant mortality rate regarded as the most sensitive index of health? Explain the causes of neonatal and post-neonatal deaths.
+
+    *Answer.* The IMR reflects the health, nutrition and living standards of a community, the care of mothers, immunisation, sanitation and access to health services, so it responds quickly to improvements or neglect. Neonatal deaths (under 28 days) are mostly due to endogenous causes: prematurity, low birth weight, birth injury and congenital defects. Post-neonatal deaths (28 days to one year) are mostly due to exogenous causes: infections, diarrhoea, pneumonia and malnutrition. SRS 2024: India's IMR 24 (rural 27, urban 17), Kerala 8; NMR India 18, Kerala 6.
+
+6. In a district: live births 16,000; stillbirths 160; deaths under 7 days 200; deaths under 28 days 280; deaths from 28 days to 1 year 120; maternal deaths 24. Find the IMR, NMR, PNMR, SBR, PMR and MMR.
+
+    *Answer.* IMR = (280 + 120)/16,000 × 1000 = 25.0. NMR = 280/16,000 × 1000 = 17.5. PNMR = 120/16,000 × 1000 = 7.5 (IMR = NMR + PNMR). Total births = 16,000 + 160 = 16,160. SBR = 160/16,160 × 1000 = 9.90. PMR = (160 + 200)/16,160 × 1000 = 22.28. MMR = 24/16,000 × 1,00,000 = 150 per lakh live births.
+
+7. In a district: live births 20,000; stillbirths 240; deaths under 7 days 180; deaths under 28 days 260; deaths from 28 days to 1 year 140; maternal deaths 30. Find the IMR, NMR, PNMR, SBR, PMR and MMR.
+
+    *Answer.* IMR = (260 + 140)/20,000 × 1000 = 20.0. NMR = 260/20,000 × 1000 = 13.0. PNMR = 140/20,000 × 1000 = 7.0. Total births = 20,000 + 240 = 20,240. SBR = 240/20,240 × 1000 = 11.86. PMR = (240 + 180)/20,240 × 1000 = 20.75. MMR = 30/20,000 × 1,00,000 = 150 per lakh live births.
+
+
+# Death Rate by Cause {#unit13}
+
+::: {.videos data-latex=""}
+* **Video 16: Death Rates by Cause** (6 min) — [Watch video](https://drive.google.com/file/d/1qEKgveA2vFdQPhsILUNgOgjaM_JAAtfn/view) · [Slides](https://drive.google.com/file/d/1F7cnuCV3vqM68vKMJ2K-sy_jl7V1jbUk/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1qEKgveA2vFdQPhsILUNgOgjaM_JAAtfn/preview" allow="autoplay" allowfullscreen title="Video 16"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* compute cause-specific death rates, proportional mortality and case fatality rates;
+* explain the Medical Certification of Cause of Death.
+:::
+
+## Measures
+
+**Cause-specific death rate (CSDR).** Deaths from a cause $i$ per 1,00,000 mid-year population:
+
+$$\text{CSDR}_i = \frac{D_i}{P}\times 1{,}00{,}000 .$$
+
+**Proportional mortality ratio (PMR).** The percentage of all deaths due to cause $i$:
+
+$$\text{PMR}_i = \frac{D_i}{D}\times 100 .$$
+
+It shows the **relative importance** of a cause, not the risk. A high PMR for heart disease may only mean that other causes are low.
+
+**Case fatality rate (CFR).** The percentage of persons with a disease who die of it:
+
+$$\text{CFR} = \frac{\text{deaths from the disease}}{\text{number of cases of the disease}}\times 100 .$$
+
+It measures the **severity** (killing power) of a disease. The CSDR measures the risk to the whole population; the CFR measures the risk to those who already have the disease.
+
+::: {.formula data-latex=""}
+$$\text{CSDR}_i = \frac{D_i}{P}\times10^5,\qquad \text{PMR}_i = \frac{D_i}{D}\times100,$$
+$$\text{CFR} = \frac{D_i}{\text{cases}}\times 100,\qquad \sum_i \text{CSDR}_i = \text{CDR}\times 100$$
+:::
+
+## Medical Certification of Cause of Death (MCCD)
+
+Under the RBD Act, the doctor who attended the deceased in a hospital fills a certificate (Form 4 for institutional deaths) giving the immediate, antecedent and **underlying cause**, coded by the WHO **ICD-10**. The Registrar General publishes an annual MCCD report. Its limitation is coverage: only **medically certified** deaths, mostly in hospitals, are included — a minority of all deaths in many States (Kerala's coverage is much higher than the national average). For deaths outside hospitals, the SRS uses **verbal autopsy** (interviews with relatives) to find the probable cause.
+
+## Problem types
+
+### CSDR, PMR and CFR {-}
+
+**Worked example 13.1.** A district of 5,00,000 recorded 4,000 deaths: cardiovascular 1,200; tuberculosis 200 (out of 2,000 cases); cancer 600 (out of 3,000 cases); accidents 400; others 1,600. Find the CDR, the CSDRs, the PMRs and the CFRs.
+
+*Solution.*
+
+| Cause | Deaths | CSDR (per lakh) | PMR (%) | CFR (%) |
+|:--|--:|--:|--:|--:|
+| Cardiovascular | 1,200 | 240 | 30.0 | — |
+| Tuberculosis | 200 | 40 | 5.0 | 200/2,000 = 10.0 |
+| Cancer | 600 | 120 | 15.0 | 600/3,000 = 20.0 |
+| Accidents | 400 | 80 | 10.0 | — |
+| Others | 1,600 | 320 | 40.0 | — |
+| Total | 4,000 | 800 | 100 | |
+
+CDR $= 4{,}000/5{,}00{,}000\times1000 = 8.0$ per 1,000 $= 800$ per lakh, the sum of the CSDRs.
+
+### Exercises {-}
+
+1. In a city of 12 lakh, 360 deaths were due to road accidents out of 9,600 deaths. Find the CSDR and PMR of road accidents. **[Ans: 30 per lakh; 3.75 %]**
+2. Out of 640 cases of a disease, 48 died. Find the CFR. **[Ans: 7.5 %]**
+3. Distinguish between CSDR and CFR.
+4. Explain why cause-of-death data in India are incomplete.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define the cause-specific death rate.
+
+    *Answer.* The cause-specific death rate for cause i is the number of deaths from that cause per 1,00,000 mid-year population: CSDR = ($D_{i}$ / P) × 1,00,000.
+
+2. Define the case fatality rate.
+
+    *Answer.* The case fatality rate is the percentage of persons with a disease who die of it: CFR = (deaths from the disease / number of cases of the disease) × 100. It measures the severity of a disease.
+
+3. Define the proportional mortality ratio.
+
+    *Answer.* The proportional mortality ratio is the percentage of all deaths due to a particular cause: PMR = ($D_{i}$ / D) × 100. It shows the relative importance of a cause, not the risk of dying from it.
+
+**Short essay**
+
+4. Explain the Medical Certification of Cause of Death.
+
+    *Answer.* Under the RBD Act, the doctor who attended the deceased in a hospital certifies the cause of death on a standard form. The certificate records the immediate cause, the antecedent causes and the underlying cause, the disease that started the chain of events leading to death. Causes are coded by the WHO International Classification of Diseases (ICD-10), and the underlying cause is used for statistics. The Registrar General publishes an annual MCCD report. Limitation: only medically certified deaths, mostly in hospitals, are covered, a minority of all deaths in many States. For deaths outside hospitals the SRS uses verbal autopsy.
+
+5. A district of 5,00,000 recorded 4,000 deaths: cardiovascular 1,200; tuberculosis 200 (out of 2,000 cases); cancer 600 (out of 3,000 cases); accidents 400; others 1,600. Find the CDR, the cause-specific death rates, the proportional mortality ratios and the case fatality rates.
+
+    *Answer.* CDR = 4,000/5,00,000 × 1000 = 8.0 per 1,000. CSDR (per lakh) = deaths/5,00,000 × 1,00,000: cardiovascular 240, TB 40, cancer 120, accidents 80, others 320 (total 800). PMR (%) = deaths/4,000 × 100: cardiovascular 30.0, TB 5.0, cancer 15.0, accidents 10.0, others 40.0. CFR: TB = 200/2,000 × 100 = 10 %; cancer = 600/3,000 × 100 = 20 %.
+
+6. A city of 12 lakh recorded 9,600 deaths: heart disease 2,880; cancer 1,440 (out of 4,800 cases); tuberculosis 240 (out of 3,000 cases); road accidents 360. Find the CDR, the cause-specific death rates and proportional mortality ratios of the four causes, and the case fatality rates of cancer and TB.
+
+    *Answer.* CDR = 9,600/12,00,000 × 1000 = 8.0 per 1,000. CSDR per lakh = deaths/12,00,000 × 1,00,000: heart 240, cancer 120, TB 20, road accidents 30. PMR (%) = deaths/9,600 × 100: heart 30.0, cancer 15.0, TB 2.5, road accidents 3.75. CFR: cancer = 1,440/4,800 × 100 = 30 %; TB = 240/3,000 × 100 = 8 %.
+
+
+# Crude Birth Rate {#unit14}
+
+::: {.videos data-latex=""}
+* **Video 17: Crude Birth Rate and General Fertility Rate** (6 min) — [Watch video](https://drive.google.com/file/d/1bAS3QnQUXwmLt8ehubkM4-y77K-O2Eg_/view) · [Slides](https://drive.google.com/file/d/1tpyndbnSI0EqcAmhV_CJIKTVBwukFQZh/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1bAS3QnQUXwmLt8ehubkM4-y77K-O2Eg_/preview" allow="autoplay" allowfullscreen title="Video 17"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* distinguish fertility from fecundity;
+* compute the crude birth rate and the rate of natural increase;
+* solve simple reverse problems.
+:::
+
+## Fertility and fecundity
+
+* **Fertility** is the **actual** reproductive performance — the number of children actually born. It is measured from birth statistics.
+* **Fecundity** is the **physiological capacity** to bear children. A woman may be fecund but have no children (low fertility). Fecundity cannot be measured directly.
+
+Only **live births** are counted in fertility measures.
+
+## Crude birth rate (CBR)
+
+$$\text{CBR} = \frac{B}{P}\times1000,$$
+
+where $B$ = live births during the year and $P$ = mid-year population.
+
+**Rate of natural increase (RNI)** — the growth rate without migration:
+
+$$\text{RNI} = \text{CBR} - \text{CDR} \text{ (per 1,000)}, \qquad \text{growth rate } (\%) = \frac{\text{CBR}-\text{CDR}}{10}.$$
+
+| Merits of CBR | Demerits |
+|:--|:--|
+| Simple; needs only total births and population | Denominator includes men, children and old women who cannot give birth |
+| Directly gives the contribution of births to growth | Affected by age and sex composition |
+| Available for every State from SRS | Not suitable for comparing fertility of different populations |
+
+::: {.formula data-latex=""}
+$$\text{CBR} = \frac{B}{P}\times1000,\qquad \text{RNI} = \text{CBR}-\text{CDR}$$
+:::
+
+::: {.india data-latex=""}
+**SRS 2024:** CBR India **18.3** (rural 20.2, urban 14.7); Bihar **26.8** (highest); Uttar Pradesh **23.5**; Kerala **11.1**; Tamil Nadu **11.6**. India's natural growth rate is $18.3 - 6.4 = 11.9$ per 1,000, about 1.19 % a year.
+:::
+
+## Problem types
+
+### Type 1 — Direct CBR {-}
+
+**Worked example 14.1.** A district with population 12 lakh had 21,600 live births. Find the CBR.
+
+*Solution.* CBR $= 21{,}600/12{,}00{,}000\times1000 = 18.0$ per 1,000.
+
+### Type 2 — Natural increase {-}
+
+**Worked example 14.2.** A population of 5,00,000 had 8,500 births and 3,500 deaths. Find CBR, CDR and RNI.
+
+*Solution.* CBR $= 17.0$, CDR $= 7.0$, RNI $= 10.0$ per 1,000 $= 1.0\%$ a year.
+
+### Type 3 — Reverse problems {-}
+
+**Worked example 14.3.** A State of 3.4 crore has CBR 11.1. How many births are expected? If the CDR is 7.3, what is the net addition by natural increase?
+
+*Solution.* Births $= 11.1\times 3{,}40{,}00{,}000/1000 = 3{,}77{,}400$; deaths $= 2{,}48{,}200$; natural increase $= 1{,}29{,}200$ $(= 3.8\times 34{,}000)$.
+
+### Exercises {-}
+
+1. A town of 2,40,000 had 3,600 births. Find the CBR. **[Ans: 15.0]**
+2. Two regions have populations 8 and 12 lakh and CBRs 20 and 15. Find the combined CBR. **[Ans: 17.0]**
+3. If CBR = 26.8 and CDR = 5.9, find the RNI and the growth rate in per cent. **[Ans: 20.9 per 1,000; 2.09 %]**
+4. Distinguish between fertility and fecundity.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Distinguish between fertility and fecundity.
+
+    *Answer.* Fertility is the actual reproductive performance, the number of children actually born; it is measured from birth statistics. Fecundity is the physiological capacity to bear children; it cannot be measured directly.
+
+2. Define the crude birth rate.
+
+    *Answer.* The crude birth rate is the number of live births in a year per 1,000 of the mid-year population: CBR = (B / P) × 1000.
+
+3. Define the rate of natural increase.
+
+    *Answer.* The rate of natural increase is the growth rate of a population without migration: RNI = CBR - CDR per 1,000 population. For example, India's RNI in SRS 2024 was 18.3 − 6.4 = 11.9 per 1,000.
+
+**Short essay**
+
+4. State the merits and demerits of the crude birth rate.
+
+    *Answer.* The crude birth rate is CBR = B/P × 1000. Merits: (1) it is simple and needs only total births and total population; (2) it directly gives the contribution of births to population growth; (3) it is available for every State from the SRS. Demerits: (1) the denominator includes men, children and old women who cannot give birth; (2) it is affected by the age and sex composition of the population; (3) it is not suitable for comparing the fertility of different populations. SRS 2024: CBR India 18.3, Bihar 26.8, Kerala 11.1.
+
+5. Region A has a population of 8 lakh with 16,000 live births, and region B has 12 lakh with 18,000 live births. Find the CBR of each region and of the two regions together.
+
+    *Answer.* CBR(A) = 16,000/8,00,000 × 1000 = 20.0. CBR(B) = 18,000/12,00,000 × 1000 = 15.0. Combined: births = 34,000, population = 20,00,000, CBR = 34,000/20,00,000 × 1000 = 17.0 per 1,000. This equals the population-weighted average (8 × 20 + 12 × 15)/20 = 17.0, not the simple average 17.5.
+
+
+# General Fertility Rate {#unit15}
+
+::: {.videos data-latex=""}
+* **Video 17: Crude Birth Rate and General Fertility Rate** (6 min) — [Watch video](https://drive.google.com/file/d/1bAS3QnQUXwmLt8ehubkM4-y77K-O2Eg_/view) · [Slides](https://drive.google.com/file/d/1tpyndbnSI0EqcAmhV_CJIKTVBwukFQZh/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1bAS3QnQUXwmLt8ehubkM4-y77K-O2Eg_/preview" allow="autoplay" allowfullscreen title="Video 17"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* compute the general fertility rate (GFR);
+* relate the CBR and the GFR;
+:::
+
+## Definition
+
+The **general fertility rate** relates births to the women who can bear them — women in the **reproductive ages 15–49**:
+
+$$\text{GFR} = \frac{B}{{}_{35}W_{15}}\times1000 = \frac{B}{\sum_{x=15}^{49} W_x}\times 1000,$$
+
+where $W$ = mid-year number of women aged 15–49. Some authors use 15–44.
+
+**Relation with CBR.** Since $\text{CBR} = B/P\times1000$,
+
+$$\text{CBR} = \text{GFR}\times\frac{W}{P}.$$
+
+So the CBR is the GFR multiplied by the proportion of women of reproductive age in the population.
+
+| Merits | Demerits |
+|:--|:--|
+| Better than CBR: denominator is women at risk | Ignores the age distribution **within** 15–49 |
+| Needs only the number of women 15–49 | All women 15–49 are treated as equally fertile |
+| Easy to compute | Not a complete measure; ASFRs are better |
+
+::: {.formula data-latex=""}
+$$\text{GFR} = \frac{B}{W_{15-49}}\times1000,\qquad \text{CBR} = \text{GFR}\times\frac{W_{15-49}}{P}$$
+:::
+
+## Problem types
+
+### Type 1 — Direct GFR {-}
+
+**Worked example 15.1.** A town has population 6,00,000, of whom 1,50,000 are women aged 15–49. There were 12,650 live births. Find the CBR and GFR and verify the relation.
+
+*Solution.* CBR $= 12{,}650/6{,}00{,}000\times1000 = 21.08$. GFR $= 12{,}650/1{,}50{,}000\times1000 = 84.33$. Check: $84.33\times 1{,}50{,}000/6{,}00{,}000 = 84.33\times0.25 = 21.08$. ✔
+
+### Exercises {-}
+
+1. Find the GFR if 9,000 births occurred among 1,20,000 women aged 15–49. **[Ans: 75.0]**
+2. Two towns have the same GFR but different CBRs. Explain how this is possible.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define the general fertility rate.
+
+    *Answer.* The general fertility rate is the number of live births in a year per 1,000 women of reproductive age (15-49): GFR = (B / $W_{15}$-49) × 1000.
+
+**Short essay**
+
+2. State the merits and demerits of the general fertility rate.
+
+    *Answer.* The general fertility rate is GFR = B/W(15-49) × 1000. Merits: (1) it is better than the CBR because its denominator is women at risk of childbearing; (2) it needs only the number of women aged 15-49; (3) it is easy to compute. Demerits: (1) it ignores the age distribution within 15-49; (2) all women aged 15-49 are treated as equally fertile; (3) it is not a complete measure, ASFRs being better. SRS data show that GFR varies less than CBR between regions with different age structures.
+
+3. A town has population 6,00,000, of whom 1,50,000 are women aged 15-49. There were 12,650 live births. Find the CBR and GFR and verify that CBR = GFR x W/P.
+
+    *Answer.* CBR = 12,650/6,00,000 × 1000 = 21.08 per 1,000. GFR = 12,650/1,50,000 × 1000 = 84.33 per 1,000 women aged 15-49. W/P = 1,50,000/6,00,000 = 0.25. GFR x W/P = 84.33 × 0.25 = 21.08 = CBR. Verified.
+
+4. A town of 2,40,000 has 60,000 women aged 15-49, and 3,600 live births occurred during the year. Find the CBR and GFR, and verify the relation between them.
+
+    *Answer.* CBR = 3,600/2,40,000 × 1000 = 15.0 per 1,000. GFR = 3,600/60,000 × 1000 = 60.0 per 1,000 women aged 15-49. W/P = 60,000/2,40,000 = 0.25, and GFR x W/P = 60 × 0.25 = 15.0 = CBR. Verified.
+
+
+# Age-Specific Fertility Rates {#unit16}
+
+::: {.videos data-latex=""}
+* **Video 18: Age-Specific and Total Fertility Rates** (8 min) — [Watch video](https://drive.google.com/file/d/1IzRbI5QUa0XqmyJDku6yvMItNvKbpfJd/view) · [Slides](https://drive.google.com/file/d/1cj71kfCZi8lyJE5QFIEH7p47_uGnBEzv/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1IzRbI5QUa0XqmyJDku6yvMItNvKbpfJd/preview" allow="autoplay" allowfullscreen title="Video 18"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* compute age-specific fertility (birth) rates;
+* describe the age pattern of fertility.
+:::
+
+## Definition
+
+The **age-specific fertility rate (ASFR)**, also called the age-specific birth rate, for women aged $x$ to $x+n$:
+
+$$i_x = {}_nf_x = \frac{{}_nB_x}{{}_nW_x}\times 1000,$$
+
+where ${}_nB_x$ = live births to women aged $x$ to $x+n$ and ${}_nW_x$ = mid-year number of such women. Usually seven five-year groups 15–19, …, 45–49 are used.
+
+**GFR as a weighted average.** $\text{GFR} = \dfrac{\sum W_x f_x}{\sum W_x}$.
+
+**The fertility curve.** ASFRs are low at 15–19, rise to a **peak at 20–29**, then fall steadily to almost zero at 45–49. Populations with early marriage have an early, high peak (often 20–24); urban and educated populations have a later, lower peak (25–29 or 30–34).
+
+| Merits | Demerits |
+|:--|:--|
+| Removes the effect of age distribution of women | Seven figures; no single index |
+| Shows the age pattern of childbearing | Needs births classified by age of mother |
+| Basis of TFR, GRR and NRR | Ignores marital status |
+
+::: {.formula data-latex=""}
+$$f_x = \frac{B_x}{W_x}\times1000,\qquad \text{GFR} = \frac{\sum W_xf_x}{\sum W_x},\qquad \text{expected births} = \frac{\sum W_x f_x}{1000}$$
+:::
+
+## Problem types
+
+### Type 1 — Five-year groups {-}
+
+**Worked example 16.1.** Find the ASFRs and GFR.
+
+| Age | Women $W_x$ | Births $B_x$ | ASFR $f_x$ |
+|:--|--:|--:|--:|
+| 15–19 | 40,000 | 1,200 | 30.0 |
+| 20–24 | 36,000 | 5,400 | 150.0 |
+| 25–29 | 34,000 | 5,100 | 150.0 |
+| 30–34 | 30,000 | 3,000 | 100.0 |
+| 35–39 | 28,000 | 1,400 | 50.0 |
+| 40–44 | 22,000 | 330 | 15.0 |
+| 45–49 | 20,000 | 40 | 2.0 |
+| Total | 2,10,000 | 16,470 | 497.0 |
+
+*Solution.* $f_x = B_x/W_x\times1000$ as shown. GFR $= 16{,}470/2{,}10{,}000\times1000 = 78.43$. The peak is at 20–29.
+
+### Exercises {-}
+
+1. 3,060 births occurred to 17,000 women aged 25–29. Find the ASFR. **[Ans: 180]**
+2. Draw the fertility curve for the data of Worked example 16.1 and comment on its shape.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define the age-specific fertility rate.
+
+    *Answer.* The age-specific fertility rate for women aged x to x+n is $f_x$ = ($B_x$ / $W_x$) × 1000, where $B_x$ is the number of live births to women of that age group and $W_x$ the mid-year number of such women.
+
+**Short essay**
+
+2. Women and births are: 15-19: 40,000, 1,200; 20-24: 36,000, 5,400; 25-29: 34,000, 5,100; 30-34: 30,000, 3,000; 35-39: 28,000, 1,400; 40-44: 22,000, 330; 45-49: 20,000, 40. Find the age-specific fertility rates and the GFR.
+
+    *Answer.* ASFR = births/women × 1000: 15-19: 30.0; 20-24: 150.0; 25-29: 150.0; 30-34: 100.0; 35-39: 50.0; 40-44: 15.0; 45-49: 2.0. Total women = 2,10,000; total births = 16,470. GFR = 16,470/2,10,000 × 1000 = 78.43 per 1,000 women. The ASFRs peak at ages 20-29.
+
+
+# Total Fertility Rate {#unit17}
+
+::: {.videos data-latex=""}
+* **Video 18: Age-Specific and Total Fertility Rates** (8 min) — [Watch video](https://drive.google.com/file/d/1IzRbI5QUa0XqmyJDku6yvMItNvKbpfJd/view) · [Slides](https://drive.google.com/file/d/1cj71kfCZi8lyJE5QFIEH7p47_uGnBEzv/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1IzRbI5QUa0XqmyJDku6yvMItNvKbpfJd/preview" allow="autoplay" allowfullscreen title="Video 18"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* compute the total fertility rate (TFR) from ASFRs;
+* interpret the TFR and the replacement level;
+:::
+
+## Definition
+
+The **total fertility rate** is the number of children a woman would bear in her lifetime if she experienced the current ASFRs at each age and survived to the end of the reproductive period. It is the **sum of the ASFRs**:
+
+$$\text{TFR} = \sum_{x=15}^{49} f_x \;\text{(single years)},\qquad \text{TFR} = 5\sum f_x \;\text{(five-year groups)}.$$
+
+With $f_x$ per 1,000 women, the TFR is per 1,000 women; divide by 1,000 for **children per woman**.
+
+**Assumptions.** A hypothetical cohort of women (1) experiences the present ASFRs throughout life, and (2) all survive to age 50 (mortality is ignored).
+
+**Replacement level.** A TFR of about **2.1** children per woman is the replacement level: it gives one daughter per woman after allowing for the sex ratio at birth and for girls who die before childbearing. Below 2.1 the population will eventually decline (without migration).
+
+| Merits | Demerits |
+|:--|:--|
+| Single index, free of the age structure | Hypothetical; describes a synthetic cohort |
+| Easy to interpret ("children per woman") | Ignores mortality (see NRR, Unit 18) |
+| Best measure for comparing fertility of regions | Needs births by age of mother |
+
+::: {.formula data-latex=""}
+$$\text{TFR} = 5\sum f_x \text{ per 1,000 women} = \frac{5\sum f_x}{1000} \text{ per woman},\qquad \text{expected births} = \frac{\sum W_x f_x}{1000}$$
+:::
+
+::: {.india data-latex=""}
+**SRS 2024:** TFR India **1.9** (rural 2.1, urban 1.5); Bihar **2.9** (highest), UP **2.6**; Kerala **1.3**, Tamil Nadu **1.3**; Delhi **1.2**. **NFHS-6 (2023–24):** India **2.0**, Kerala **1.8**, Bihar **2.7**, UP **2.2**, Tamil Nadu **1.7**. India as a whole is now **below replacement level**.
+:::
+
+## Problem types
+
+### Type 1 — TFR from ASFRs {-}
+
+**Worked example 17.1.** Using the ASFRs of Worked example 16.1 (sum 497), find the TFR.
+
+*Solution.* TFR $= 5\times497 = 2{,}485$ per 1,000 women $= 2.485$ children per woman — above the replacement level of 2.1.
+
+### Type 2 — A complete fertility problem {-}
+
+**Worked example 17.3.** A region has population 6,00,000, of whom 1,50,000 are women aged 15–49:
+
+| Age | Women | Births |
+|:--|--:|--:|
+| 15–19 | 30,000 | 900 |
+| 20–24 | 28,000 | 4,200 |
+| 25–29 | 26,000 | 3,900 |
+| 30–34 | 24,000 | 2,400 |
+| 35–39 | 20,000 | 1,000 |
+| 40–44 | 12,000 | 240 |
+| 45–49 | 10,000 | 10 |
+
+Find CBR, GFR, ASFRs and TFR.
+
+*Solution.* Total births $= 12{,}650$. CBR $= 21.08$; GFR $= 84.33$ (Worked example 15.1). ASFRs: 30, 150, 150, 100, 50, 20, 1 (sum 501). TFR $= 5\times501/1000 = 2.505$ children per woman.
+
+### Type 3 — Interpretation against replacement {-}
+
+**Worked example 17.4.** Compare the SRS 2024 TFRs of Bihar (2.9), India (1.9) and Kerala (1.3) with the replacement level.
+
+*Solution.* Bihar is 0.8 above replacement: its population will keep growing quickly. India is 0.2 below: growth will slow and stop in a few decades (it continues for some time because of the large young population — "population momentum"). Kerala is 0.8 below: its population will age quickly and start declining without migration.
+
+::: {.caution data-latex=""}
+* Forgetting to multiply by 5 for five-year groups.
+* Multiplying by 5 when single-year ASFRs are given.
+* Reporting "2,485 children per woman" — divide by 1,000.
+:::
+
+### Exercises {-}
+
+1. ASFRs (per 1,000) are 20, 110, 120, 80, 40, 10, 1. Find the TFR. **[Ans: 1.905]**
+2. ASFRs are 31, 155, 140, 70, 25, 8, 2. Find the TFR and comment. **[Ans: 2.155; above replacement]**
+3. Why is the TFR preferred to the CBR for comparing fertility?
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define the total fertility rate.
+
+    *Answer.* The total fertility rate is the number of children a woman would bear in her lifetime if she experienced the current age-specific fertility rates and survived to age 50. For five-year groups, TFR = 5 × (sum of ASFRs).
+
+2. What is replacement-level fertility?
+
+    *Answer.* Replacement-level fertility is a total fertility rate of about 2.1 children per woman. At this level each woman is replaced by one daughter, after allowing for the sex ratio at birth and for girls who die before childbearing.
+
+**Short essay**
+
+3. State the merits and demerits of the total fertility rate.
+
+    *Answer.* The total fertility rate is TFR = 5 x sum of ASFRs, the number of children per woman under current ASFRs. Merits: (1) a single index, free of the age structure; (2) easy to interpret as children per woman; (3) the best measure for comparing fertility of regions. Demerits: (1) it is hypothetical, describing a synthetic cohort; (2) it ignores mortality, which is allowed for in the NRR; (3) it needs births classified by age of mother. SRS 2024: TFR India 1.9, Bihar 2.9, Kerala 1.3.
+
+4. The age-specific fertility rates (per 1,000 women) for the seven five-year groups 15-19 to 45-49 are 20, 110, 120, 80, 40, 10 and 1. Find the TFR and interpret it.
+
+    *Answer.* Sum of ASFRs = 20 + 110 + 120 + 80 + 40 + 10 + 1 = 381. TFR = 5 × 381 = 1,905 per 1,000 women = 1.905 children per woman. Interpretation: under these rates a woman would bear about 1.9 children in her lifetime, close to India's SRS 2024 TFR of 1.9.
+
+5. A region has population 6,00,000, with 1,50,000 women aged 15-49. Women and births: 15-19: 30,000, 900; 20-24: 28,000, 4,200; 25-29: 26,000, 3,900; 30-34: 24,000, 2,400; 35-39: 20,000, 1,000; 40-44: 12,000, 240; 45-49: 10,000, 10. Find the CBR, GFR and TFR.
+
+    *Answer.* Total births = 12,650. CBR = 12,650/6,00,000 × 1000 = 21.08. GFR = 12,650/1,50,000 × 1000 = 84.33. ASFRs = births/women × 1000: 30, 150, 150, 100, 50, 20, 1; sum = 501. TFR = 5 × 501/1000 = 2.505 children per woman.
+
+6. Women and births are: 15-19: 35,000, 1,050; 20-24: 32,000, 4,480; 25-29: 30,000, 4,200; 30-34: 28,000, 2,240; 35-39: 25,000, 1,000; 40-44: 20,000, 300; 45-49: 18,000, 36. Find the ASFRs, GFR and TFR.
+
+    *Answer.* ASFR = births/women × 1000: 30, 140, 140, 80, 40, 15, 2; sum = 447. Total women = 1,88,000; total births = 13,306. GFR = 13,306/1,88,000 × 1000 = 70.78. TFR = 5 × 447/1000 = 2.235 children per woman.
+
+

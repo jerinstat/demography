@@ -1,0 +1,146 @@
+```{=latex}
+\clearpage
+```
+
+# (APPENDIX) Appendices {-}
+
+# List of Formulae {#formulae}
+
+Notation: $P$ = mid-year population; $B$ = live births; $D$ = deaths; $W$ = women aged 15–49; subscript $x$ = age group.
+
+## Module I {-}
+
+| Measure | Formula |
+|:--|:--|
+| Decadal growth rate (%) | $(P_{t+10}-P_t)/P_t\times100$ |
+| Density | Population / area (sq. km) |
+| Sex ratio (Indian) | Females / males $\times 1000$ |
+| Child sex ratio | Girls 0–6 / boys 0–6 $\times1000$ |
+| Dependency ratios | $P_{0-14}/P_{15-59}\times100$; $P_{60+}/P_{15-59}\times100$ |
+| Vital index | $B/D\times100$ |
+| Level of registration (%) | Registered events / estimated events $\times100$ |
+
+## Module II — Life tables {-}
+
+| Measure | Formula |
+|:--|:--|
+| Deaths, probabilities | $d_x = l_x - l_{x+1}$; $q_x = d_x/l_x$; $p_x = l_{x+1}/l_x$ |
+| Person-years | $L_x = \frac12(l_x+l_{x+1})$; $T_x = \sum_{t\ge x}L_t$ |
+| Expectation of life | $e_x^{0} = T_x/l_x$; $e_x^{0} \approx e_x + \frac12$ |
+| Central death rate | $m_x = d_x/L_x$; $q_x = 2m_x/(2+m_x)$ |
+| $n$-year probabilities | ${}_np_x = l_{x+n}/l_x$; ${}_{m\vert n}q_x = (l_{x+m}-l_{x+m+n})/l_x$ |
+| Force of mortality | $\mu_x = -\frac{1}{l_x}\frac{dl_x}{dx}$ |
+| Gompertz | $\mu_x = Bc^x$; $l_x = kg^{c^x}$ |
+| Makeham | $\mu_x = A + Bc^x$; $l_x = ks^xg^{c^x}$ |
+| Reed–Merrell | ${}_5q_x = 1-\exp(-5\,{}_5m_x - {}_5m_x^2)$ |
+| Greville | ${}_nq_x = {}_nm_x \big/ \left\{\frac1n + {}_nm_x\left[\frac12+\frac{n}{12}({}_nm_x-\log_e c)\right]\right\}$ |
+| Abridged $L$ | ${}_nL_x = \frac n2(l_x+l_{x+n})$; open group $L_{w+} = l_w/m_{w+}$ |
+| Stationary population | $P = B\,e_0^{0}$; CBR = CDR = $1/e_0^{0}$; aged $x+$ $= (B/l_0)T_x$ |
+
+## Module III — Mortality and fertility {-}
+
+| Measure | Formula |
+|:--|:--|
+| CDR | $D/P\times1000 = \sum w_xm_x$ |
+| ASDR | ${}_nD_x/{}_nP_x\times1000$ |
+| Direct SDR | $\sum P_x^sm_x/\sum P_x^s$ |
+| SMR; indirect SDR | $D/\sum P_xm_x^s$; SMR $\times$ CDR$_s$ |
+| IMR, NMR, PNMR | $D_0/B$, $D_{<28d}/B$, $D_{28d-1y}/B$ ($\times1000$) |
+| SBR, PMR | $S/(B+S)$, $(S+D_{<7d})/(B+S)$ ($\times1000$) |
+| MMR | Maternal deaths / $B\times10^5$ |
+| CSDR, PMR, CFR | $D_i/P\times10^5$; $D_i/D\times100$; $D_i/\text{cases}\times100$ |
+| CBR, RNI | $B/P\times1000$; CBR − CDR |
+| GFR | $B/W\times1000$; CBR = GFR $\times W/P$ |
+| ASFR | $B_x/W_x\times1000$ |
+| TFR | $5\sum f_x$ (per 1,000 women) |
+
+## Module IV — Reproduction and migration {-}
+
+| Measure | Formula |
+|:--|:--|
+| GRR | $5\sum f_x^f = k\cdot$TFR; $k = 100/(100+\text{SRB})$ |
+| NRR | $5\sum f_x^f\pi_x$; $\pi_x = {}_5L_x/(5l_0)$ |
+| Migration rates | $I/P$, $O/P$, $(I-O)/P$, $(I+O)/P$ ($\times1000$) |
+| MEI | $(I-O)/(I+O)\times100$ |
+| Gravity model | $M_{ij} = kP_iP_j/d_{ij}^{\,b}$ |
+| Balancing equation | $P_t = P_0 + B - D + I - O$; NM $= (P_t-P_0)-(B-D)$ |
+| Survival ratio NM | Forward $P'_{x+n} - SP_x$; reverse $P'_{x+n}/S - P_x$ |
+| Arithmetic interpolation | $P_t = P_0 + \frac tn(P_n-P_0)$ |
+
+# List of Abbreviations {#abbreviations}
+
+| Abbreviation | Full form |
+|:--|:--|
+| ASDR | Age-specific death rate |
+| ASFR | Age-specific fertility rate |
+| CBR | Crude birth rate |
+| CDR | Crude death rate |
+| CFR | Case fatality rate |
+| CRS | Civil Registration System |
+| CSDR | Cause-specific death rate |
+| CSR | Census survival ratio; also child sex ratio |
+| ECR | Emigration Check Required |
+| GCC | Gulf Cooperation Council |
+| GFR | General fertility rate |
+| GRR | Gross reproduction rate |
+| HMIS | Health Management Information System |
+| ICD | International Classification of Diseases |
+| IIMAD | International Institute of Migration and Development |
+| IIPS | International Institute for Population Sciences |
+| IMR | Infant mortality rate |
+| KMS | Kerala Migration Survey |
+| LOR | Level of registration |
+| LTSR | Life table survival ratio |
+| MCCD | Medical Certification of Cause of Death |
+| MEI | Migration effectiveness index |
+| MMR | Maternal mortality ratio |
+| NFHS | National Family Health Survey |
+| NMR | Neonatal mortality rate |
+| NPR | National Population Register |
+| NRR | Net reproduction rate |
+| NSO | National Statistics Office |
+| ORGI | Office of the Registrar General and Census Commissioner, India |
+| PCA | Primary Census Abstract |
+| PLFS | Periodic Labour Force Survey |
+| PMR | Perinatal mortality rate; also proportional mortality ratio |
+| PNMR | Post-neonatal mortality rate |
+| POB, POLR | Place of birth, place of last residence |
+| RBD Act | Registration of Births and Deaths Act |
+| RNI | Rate of natural increase |
+| SBR | Stillbirth rate |
+| SDR | Standardised death rate |
+| SMR | Standardised mortality ratio |
+| SRB | Sex ratio at birth |
+| SRS | Sample Registration System |
+| TFR | Total fertility rate |
+| U5MR | Under-five mortality rate |
+
+# Indian and Kerala Indicators at a Glance {#indicators}
+
+| Indicator | India | Kerala | Source |
+|:------------------------------|------:|-------------:|:-----------------|
+| Population (Census 2011) | 121.09 crore | 3.34 crore | Census 2011 |
+| Decadal growth 2001–11 (%) | 17.7 | 4.9 | Census 2011 |
+| Density (per sq. km) | 382 | 860 | Census 2011 |
+| Sex ratio (F per 1,000 M) | 943 | 1,084 | Census 2011 |
+| Child sex ratio (0–6) | 919 | 964 | Census 2011 |
+| Literacy rate (%) | 73.0 | 94.0 | Census 2011 |
+| Crude birth rate | 18.3 | 11.1 | SRS 2024 |
+| Crude death rate | 6.4 | 7.3 | SRS 2024 |
+| Natural growth rate | 11.9 | 3.8 | SRS 2024 |
+| Infant mortality rate | 24 | 8 | SRS 2024 |
+| Neonatal mortality rate | 18 | 6 | SRS 2024 |
+| Under-five mortality rate | 28 | 9 | SRS 2024 |
+| Total fertility rate | 1.9 | 1.3 | SRS 2024 |
+| Sex ratio at birth (F per 1,000 M) | 918 | 974 | SRS 2024 |
+| Population aged 60+ (%) | 9.7 | 15.1 | SRS 2024 |
+| Total fertility rate | 2.0 | 1.8 | NFHS-6 (2023–24) |
+| Population aged 60+ (%) | 12.9 | 20.7 | NFHS-6 (2023–24) |
+| Maternal mortality ratio (per lakh live births) | 97 | 19 | SRS bulletin 2018–20 |
+| Expectation of life at birth (years) | 70.0 | 75.0 | SRS abridged life tables 2016–20 |
+| Level of registration of births (%) | 99.1 | 86.4 | CRS 2024 |
+| Level of registration of deaths (%) | 99.4 | 100 | CRS 2024 |
+| Emigrants | — | 21.5 lakh | KMS 2023 |
+| Remittances | — | ₹ 2,16,893 crore (23.2 % of NSDP) | KMS 2023 |
+
+Other States (SRS 2024): Bihar — CBR 26.8, CDR 5.9, TFR 2.9; Uttar Pradesh — CBR 23.5, TFR 2.6; Tamil Nadu — CBR 11.6, TFR 1.3; Delhi — CDR 4.5, TFR 1.2; Chhattisgarh — CDR 8.4.

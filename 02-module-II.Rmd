@@ -1,0 +1,537 @@
+# (PART) Module II: Life Tables {-}
+
+# Complete Life Table and its Main Features {#unit5}
+
+::: {.videos data-latex=""}
+* **Video 7: The Life Table: Concepts** (6 min) — [Watch video](https://drive.google.com/file/d/1-5CKaerUMlla2aOek6FvPZyCwIj46DYK/view) · [Slides](https://drive.google.com/file/d/1ZdGfXNZS_ikb9Mv141PrWSfqReCwpaZy/view)
+* **Video 8: Life Table: Derivations** (10 min) — [Watch video](https://drive.google.com/file/d/11fyIstviuEAJpMXdg2tJyFXReP4En_YI/view) · [Slides](https://drive.google.com/file/d/1zPBa738PRnsEvLjeUOASWbLBNxbAu-RK/view)
+* **Video 9A: Life Table Problems: Part 1** (7 min) — [Watch video](https://drive.google.com/file/d/1_WrohhtSI20AEXwu-u1eevM2oJOiogqT/view) · [Slides](https://drive.google.com/file/d/1zweuGHZXt3_jfLR5707gis5eiC_uv7b2/view)
+* **Video 9B: Life Table Problems: Part 2** (14 min) — [Watch video](https://drive.google.com/file/d/1erSOOZExLuoYBJPA2ikHID3mJTokjlaK/view) · [Slides](https://drive.google.com/file/d/1Dpeo66l-vR5NvV15qdCiGnRpGV3if9VA/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1-5CKaerUMlla2aOek6FvPZyCwIj46DYK/preview" allow="autoplay" allowfullscreen title="Video 07"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/11fyIstviuEAJpMXdg2tJyFXReP4En_YI/preview" allow="autoplay" allowfullscreen title="Video 08"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1_WrohhtSI20AEXwu-u1eevM2oJOiogqT/preview" allow="autoplay" allowfullscreen title="Video 09A"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1erSOOZExLuoYBJPA2ikHID3mJTokjlaK/preview" allow="autoplay" allowfullscreen title="Video 09B"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* explain what a life table is and state its assumptions;
+* define every column of a complete life table and the relations between them;
+* construct a complete life table from $q_x$ or $l_x$;
+* compute survival and death probabilities from a life table.
+:::
+
+## What is a life table?
+
+A **life table** shows how a group of persons born at the same time (a **cohort**) dies out, year by year of age, under a fixed set of age-specific death rates. It starts with a convenient number of births, called the **radix**, usually $l_0 = 1{,}00{,}000$ (or 1,000), and follows them until the last one dies.
+
+A **complete life table** gives the functions for **every single year of age** $0, 1, 2, \ldots$. An **abridged life table** (Unit 8) gives them only for age groups such as 0–1, 1–5, 5–10, …
+
+### Assumptions
+
+1. The cohort is **closed**: there is no migration in or out; it decreases only by death.
+2. The cohort starts with $l_0$ births (the radix), all at the same moment.
+3. At each age, persons die according to a **fixed schedule** of mortality rates that does not change with time.
+4. Deaths are **uniformly distributed** within each year of age (except in the first year of life).
+5. The cohort contains persons of one sex, or a fixed mix of both sexes.
+
+## The columns of a complete life table
+
+| Column | Meaning |
+|:--|:--------------------------------------|
+| $x$ | Exact age $x$ (age in completed years) |
+| $l_x$ | Number of persons **alive at exact age** $x$ out of $l_0$ births |
+| $d_x$ | Number of persons **dying between ages** $x$ and $x+1$: $d_x = l_x - l_{x+1}$ |
+| $q_x$ | **Probability of dying** between $x$ and $x+1$ for a person aged $x$: $q_x = d_x / l_x$ |
+| $p_x$ | **Probability of surviving** from $x$ to $x+1$: $p_x = 1 - q_x = l_{x+1}/l_x$ |
+| $L_x$ | **Person-years lived** between ages $x$ and $x+1$ by the cohort; also the number of persons aged $x$ last birthday in the stationary population |
+| $T_x$ | **Total person-years lived** after age $x$: $T_x = L_x + L_{x+1} + \cdots$ |
+| $e_x^{0}$ | **Complete expectation of life** at age $x$: average number of years still to be lived by a person aged $x$; $e_x^{0} = T_x / l_x$ |
+
+::: {.formula data-latex=""}
+$$d_x = l_x - l_{x+1}, \qquad q_x = \frac{d_x}{l_x}, \qquad p_x = 1-q_x = \frac{l_{x+1}}{l_x}, \qquad l_{x+1} = l_x\,p_x$$
+$$L_x = \frac{l_x + l_{x+1}}{2} = l_x - \frac{d_x}{2}, \qquad T_x = \sum_{t\ge x} L_t = L_x + T_{x+1}, \qquad e_x^{0} = \frac{T_x}{l_x}$$
+**Curtate expectation:** $e_x = \dfrac{l_{x+1}+l_{x+2}+\cdots}{l_x}$, and $e_x^{0} \approx e_x + \tfrac12$.
+
+**Central death rate:** $m_x = \dfrac{d_x}{L_x}$, and $q_x = \dfrac{2m_x}{2+m_x}$, $\;m_x = \dfrac{2q_x}{2-q_x}$.
+
+**Probabilities over $n$ years:** ${}_np_x = \dfrac{l_{x+n}}{l_x}$, $\;{}_nq_x = \dfrac{l_x - l_{x+n}}{l_x}$, and the deferred probability of dying between $x+m$ and $x+m+n$: ${}_{m|n}q_x = \dfrac{l_{x+m}-l_{x+m+n}}{l_x}$.
+:::
+
+**Why is $q_x$ different from $m_x$?** $q_x$ divides the deaths by the number **alive at the start** of the year ($l_x$), while $m_x$ divides them by the **average** number alive during the year ($L_x$). Since $L_x < l_x$, $m_x > q_x$. The relation $q_x = 2m_x/(2+m_x)$ follows from $L_x = l_x - \tfrac12 d_x$:
+
+$$m_x = \frac{d_x}{l_x - \tfrac12 d_x} = \frac{q_x}{1-\tfrac12 q_x} \;\Longrightarrow\; q_x = \frac{2m_x}{2+m_x}.$$
+
+**Expectation of life at birth**, $e_0^{0} = T_0/l_0$, is the average length of life. It is the best single summary of the mortality of a population because it does not depend on the age structure.
+
+### Main features of a life table
+
+* $l_x$ falls steadily from $l_0$ to 0; it falls fast in infancy, slowly in childhood and youth, and fast again in old age.
+* $q_x$ is high at age 0, lowest around ages 10–12, then rises with age. Plotted against age, $q_x$ has a **J shape** (or "bath-tub" shape).
+* $d_x$ has a peak at age 0 and a second peak in old age.
+* $e_x^{0}$ can be **larger at age 1 than at age 0** when infant mortality is high: once the dangerous first year is survived, the expected remaining life increases.
+
+## Derivations
+
+**1. $p_x = l_{x+1}/l_x$.** Since $q_x = d_x/l_x$ and $d_x = l_x - l_{x+1}$,
+$$p_x = 1 - q_x = 1 - \frac{d_x}{l_x} = \frac{l_x - d_x}{l_x} = \frac{l_x - (l_x - l_{x+1})}{l_x} = \frac{l_{x+1}}{l_x}.$$
+
+**2. $L_x = \tfrac12(l_x + l_{x+1}) = l_x - \tfrac12 d_x$.** Using $l_{x+1}/l_x = p_x = 1 - q_x$,
+$$L_x = \frac{l_x + l_{x+1}}{2} = \frac{l_x}{2}\left(1 + \frac{l_{x+1}}{l_x}\right) = \frac{l_x}{2}\left(2 - q_x\right) = \frac{l_x}{2}\left(2 - \frac{d_x}{l_x}\right) = l_x - \frac{d_x}{2}.$$
+
+**3. $L_x$ as an integral.** $L_x$ is the total number of years lived by the cohort between ages $x$ and $x+1$, so $L_x = \int_0^1 l_{x+t}\,dt$. If deaths are **uniformly distributed** over the year, $l_{x+t} = l_x - t\,d_x$ for $0\le t\le 1$. Then
+$$L_x = \int_0^1 (l_x - t\,d_x)\,dt = l_x\Big[t\Big]_0^1 - d_x\left[\frac{t^2}{2}\right]_0^1 = l_x - \frac{d_x}{2} = \frac{l_x + l_{x+1}}{2}.$$
+So $L_x$ is the average number of persons alive in the age interval $(x, x+1)$.
+
+**4. $T_x = L_x + T_{x+1}$.** By definition $T_x = L_x + L_{x+1} + L_{x+2} + \cdots$ and $T_{x+1} = L_{x+1} + L_{x+2} + \cdots$. Subtracting, $T_x = L_x + T_{x+1}$.
+
+**5. Curtate expectation and its recurrence.** The **curtate expectation** $e_x$ is the average number of **complete years** still to be lived by a person aged $x$:
+$$e_x = \frac{l_{x+1} + l_{x+2} + l_{x+3} + \cdots}{l_x}.$$
+Similarly $e_{x+1} = \dfrac{l_{x+2} + l_{x+3} + \cdots}{l_{x+1}}$. Hence
+$$e_x\,l_x = l_{x+1} + e_{x+1}\,l_{x+1} = l_{x+1}(1 + e_{x+1}) \;\Longrightarrow\; e_x = \frac{l_{x+1}}{l_x}(1 + e_{x+1}) = p_x\,(1 + e_{x+1}).$$
+Equivalently, $\dfrac{e_x}{p_x} - e_{x+1} = 1$.
+
+**6. Complete expectation.** The **complete expectation** $e_x^{0}$ is the average number of years, **including fractions**, still to be lived by a person aged $x$: $e_x^{0} = T_x/l_x$. Using $L_t = \tfrac12(l_t + l_{t+1})$,
+$$T_x = \tfrac12 l_x + l_{x+1} + l_{x+2} + \cdots \;\Longrightarrow\; e_x^{0} = \frac{T_x}{l_x} = \frac12 + e_x .$$
+
+**7. Central mortality rate.** The **central mortality rate** $m_x = d_x/L_x$ is the death rate measured at the centre of the interval $(x, x+1)$. Using $L_x = l_x - \tfrac12 d_x$,
+$$m_x = \frac{d_x}{l_x - \tfrac12 d_x} = \frac{d_x/l_x}{1 - \tfrac12\,d_x/l_x} = \frac{q_x}{1 - \tfrac12 q_x} = \frac{2q_x}{2 - q_x}.$$
+Solving, $2m_x - q_x m_x = 2q_x$, so $q_x(2 + m_x) = 2m_x$ and $q_x = \dfrac{2m_x}{2 + m_x}$.
+
+## Problem types
+
+### Type 1 — Construct a life table from $q_x$ {-}
+
+**Worked example 5.1.** The probabilities of dying are $q_0=0.040$, $q_1=0.010$, $q_2=0.006$, $q_3=0.004$, $q_4=0.002$. With $l_0 = 1{,}00{,}000$ and $T_5 = 50{,}00{,}000$, construct the life table for ages 0 to 5. (Take $L_x = \tfrac12(l_x+l_{x+1})$.)
+
+*Solution.* Use $d_x = l_x q_x$, $l_{x+1} = l_x - d_x$, $L_x = \tfrac12(l_x+l_{x+1})$, $T_x = L_x + T_{x+1}$, $e_x^{0} = T_x/l_x$. Work **down** for $l_x$ and $d_x$, then **up** for $T_x$.
+
+| $x$ | $q_x$ | $l_x$ | $d_x$ | $L_x$ | $T_x$ | $e_x^{0}$ |
+|:-:|--:|--:|--:|--:|--:|--:|
+| 0 | 0.040 | 1,00,000 | 4,000 | 98,000.0 | 54,76,553.5 | 54.77 |
+| 1 | 0.010 | 96,000 | 960 | 95,520.0 | 53,78,553.5 | 56.03 |
+| 2 | 0.006 | 95,040 | 570.2 | 94,754.9 | 52,83,033.5 | 55.59 |
+| 3 | 0.004 | 94,469.8 | 377.9 | 94,280.8 | 51,88,278.6 | 54.92 |
+| 4 | 0.002 | 94,091.9 | 188.2 | 93,997.8 | 50,93,997.8 | 54.14 |
+| 5 | — | 93,903.7 | — | — | 50,00,000 | 53.25 |
+
+Note that $e_1^{0} = 56.03 > e_0^{0} = 54.77$: high infant mortality pulls down the expectation at birth.
+
+### Type 2 — Fill in a skeleton life table {-}
+
+**Worked example 5.2.** Complete the table: $l_{40}=85{,}000$, $q_{40}=0.0100$, $T_{40}=38{,}25{,}000$; $d_{41}=890$; $q_{42}=0.0110$.
+
+*Solution.*
+
+* $d_{40} = 85{,}000\times0.01 = 850$; $l_{41} = 84{,}150$; $p_{40}=0.99$.
+* $q_{41} = 890/84{,}150 = 0.01058$; $l_{42} = 84{,}150-890 = 83{,}260$.
+* $d_{42} = 83{,}260\times 0.011 = 915.86$; $l_{43} = 82{,}344.14$.
+* $L_{40} = \tfrac12(85{,}000+84{,}150) = 84{,}575$; $L_{41} = 83{,}705$; $L_{42} = 82{,}802.07$.
+* $e_{40}^{0} = 38{,}25{,}000/85{,}000 = 45.00$ years.
+* $T_{41} = T_{40}-L_{40} = 37{,}40{,}425$; $e_{41}^{0} = 37{,}40{,}425/84{,}150 = 44.45$.
+* $T_{42} = 37{,}40{,}425 - 83{,}705 = 36{,}56{,}720$; $e_{42}^{0} = 36{,}56{,}720/83{,}260 = 43.92$.
+
+### Type 3 — Probabilities from a life table {-}
+
+**Worked example 5.3.** From a life table, $l_{20}=95{,}000$, $l_{30}=91{,}800$, $l_{40}=86{,}500$. Find (a) the probability that a person aged 20 survives to 40; (b) the probability that a person aged 20 dies between 30 and 40; (c) the probability that a person aged 20 dies before 30.
+
+*Solution.*
+
+(a) ${}_{20}p_{20} = l_{40}/l_{20} = 86{,}500/95{,}000 = 0.9105$.
+
+(b) ${}_{10|10}q_{20} = (l_{30}-l_{40})/l_{20} = 5{,}300/95{,}000 = 0.0558$.
+
+(c) ${}_{10}q_{20} = (95{,}000-91{,}800)/95{,}000 = 0.0337$.
+
+### Type 4 — Central death rate and $q_x$ {-}
+
+**Worked example 5.4.** The central death rate at age 50 is $m_{50}=0.012$. Find $q_{50}$. If $l_{50}=80{,}000$, find $d_{50}$ and $L_{50}$.
+
+*Solution.* $q_{50} = \dfrac{2(0.012)}{2+0.012} = \dfrac{0.024}{2.012} = 0.011928$. Then $d_{50} = 80{,}000\times0.011928 = 954.3$ and $L_{50} = 80{,}000 - 477.1 = 79{,}522.9$. Check: $d_{50}/L_{50} = 0.0120$.
+
+::: {.caution data-latex=""}
+* Computing $T_x$ from the top. $T_x$ is built **from the bottom** of the table: $T_x = L_x + T_{x+1}$.
+* Using $e_x^{0} = T_x / l_0$. The divisor is $l_x$, the number alive at age $x$.
+* Writing $q_x = d_x/L_x$. That is $m_x$, not $q_x$.
+:::
+
+### Exercises {-}
+
+1. Given $l_{30}=90{,}000$ and $l_{31}=89{,}100$, find $d_{30}$, $q_{30}$, $p_{30}$ and $L_{30}$. **[Ans: 900; 0.01; 0.99; 89,550]**
+2. Given $l_{60} = 70{,}000$, $q_{60} = 0.02$, $q_{61} = 0.025$, $T_{62} = 11{,}50{,}000$, find $l_{61}$, $l_{62}$, $L_{60}$, $L_{61}$, $T_{60}$ and $e_{60}^{0}$. **[Ans: 68,600; 66,885; 69,300; 67,742.5; 12,87,042.5; 18.39]**
+3. If $m_{25}=0.025$, find $q_{25}$. **[Ans: 0.02469]**
+4. In a life table, $l_{20}=95{,}000$ and $l_{50}=78{,}000$. Find the probability that a person aged 20 (a) reaches 50, (b) dies before 50. **[Ans: 0.8211; 0.1789]**
+5. Using $L_x=\tfrac12(l_x+l_{x+1})$, show that $e_x^{0} = \tfrac12(1+p_x) + p_x\,e_{x+1}^{0}$.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define a life table.
+
+    *Answer.* A life table shows how a group of persons born at the same time (a cohort) dies out, year by year of age, under a fixed set of age-specific death rates. It starts with a convenient number of births, the radix (usually 1,00,000), and follows them until the last one dies.
+
+2. State any three assumptions of a life table.
+
+    *Answer.* (1) The cohort is closed: no migration, it decreases only by death. (2) The cohort starts with $l_0$ births at the same moment. (3) Persons die according to a fixed schedule of mortality rates. Also, deaths are uniformly distributed within each year of age.
+
+3. What is meant by the radix of a life table?
+
+    *Answer.* The radix is the number of births with which a life table starts, $l_0$. It is a convenient round number, usually 1,00,000 or 1,000. All other columns ($l_x$, $d_x$, $L_x$, $T_x$) are expressed in relation to this starting number.
+
+4. Distinguish between a complete life table and an abridged life table.
+
+    *Answer.* A complete life table gives the life-table functions for every single year of age 0, 1, 2, .... An abridged life table gives them only for age intervals such as 0-1, 1-5, 5-10, ..., with an open last group.
+
+5. Define $l_x$ and $d_x$ in a life table.
+
+    *Answer.* $l_x$ is the number of persons alive at exact age x out of the $l_0$ births. $d_x$ is the number of persons dying between ages x and x+1, so that $d_x$ = $l_x$ - $l_{x+1}$.
+
+6. State any three main features of a life table.
+
+    *Answer.* (1) $l_x$ falls steadily from $l_0$ to 0, fast in infancy and old age. (2) $q_x$ is high at age 0, lowest around ages 10-12 and then rises with age (J-shaped curve). (3) $d_x$ has a peak at age 0 and a second peak in old age.
+
+7. Why can the expectation of life at age 1 be greater than that at birth?
+
+    *Answer.* When infant mortality is high, many persons die in the first year and pull down the average at birth. A child who survives the dangerous first year has a higher expected remaining life, so the expectation at age 1 can exceed the expectation at age 0.
+
+**Short essay**
+
+8. Define the central mortality rate and show that $$ q_x = \frac{2m_x}{2+m_x} $$
+
+    *Answer.* The central mortality rate is the death rate measured at the centre of the interval $(x, x+1)$: $$ m_x = \frac{d_x}{L_x} $$ Assuming uniform distribution of deaths, $$ L_x = l_x - \frac{1}{2}d_x $$ Then, dividing numerator and denominator by $l_x$, $$ m_x = \frac{d_x}{l_x - \frac{1}{2}d_x} = \frac{q_x}{1-\frac{1}{2}q_x} = \frac{2q_x}{2-q_x} $$ Hence $2m_x - q_x m_x = 2q_x$, so $$ q_x(2+m_x) = 2m_x \quad\Rightarrow\quad q_x = \frac{2m_x}{2+m_x} $$ Since $L_x < l_x$, $m_x > q_x$.
+
+9. Show that $$ L_x = \frac{l_x + l_{x+1}}{2} $$ assuming that deaths are uniformly distributed over the year of age.
+
+    *Answer.* $L_x$ is the total number of years lived by the cohort between ages $x$ and $x+1$: $$ L_x = \int_0^1 l_{x+t}\,dt $$ If deaths are uniformly distributed over the year, the number dying by time $t$ is $t\,d_x$, so $$ l_{x+t} = l_x - t\,d_x, \qquad 0 \le t \le 1 $$ Then $$ L_x = \int_0^1 (l_x - t\,d_x)\,dt = l_x\Big[t\Big]_0^1 - d_x\left[\frac{t^2}{2}\right]_0^1 = l_x - \frac{d_x}{2} $$ Since $d_x = l_x - l_{x+1}$, $$ L_x = l_x - \frac{l_x - l_{x+1}}{2} = \frac{l_x + l_{x+1}}{2} $$ $L_x$ is the average number of persons alive in the interval $(x, x+1)$.
+
+10. Define the curtate expectation of life and show that $$ e_x = p_x(1 + e_{x+1}) $$
+
+    *Answer.* The curtate expectation $e_x$ is the average number of complete years still to be lived by a person aged $x$: $$ e_x = \frac{l_{x+1} + l_{x+2} + l_{x+3} + \cdots}{l_x} $$ Similarly $$ e_{x+1} = \frac{l_{x+2} + l_{x+3} + \cdots}{l_{x+1}} $$ Hence $$ e_x\,l_x = l_{x+1} + (l_{x+2} + l_{x+3} + \cdots) = l_{x+1} + e_{x+1}\,l_{x+1} = l_{x+1}(1 + e_{x+1}) $$ Dividing by $l_x$, $$ e_x = \frac{l_{x+1}}{l_x}(1 + e_{x+1}) = p_x(1 + e_{x+1}) $$ Equivalently $\dfrac{e_x}{p_x} - e_{x+1} = 1$.
+
+11. Define the complete expectation of life and show that $$ e_x^{0} = e_x + \frac{1}{2} $$
+
+    *Answer.* The complete expectation $e_x^{0}$ is the average number of years, including fractions, still to be lived by a person aged $x$: $$ e_x^{0} = \frac{T_x}{l_x}, \qquad T_x = L_x + L_{x+1} + \cdots $$ Using $L_t = \frac{1}{2}(l_t + l_{t+1})$, $$ T_x = \frac{l_x + l_{x+1}}{2} + \frac{l_{x+1} + l_{x+2}}{2} + \cdots = \frac{l_x}{2} + l_{x+1} + l_{x+2} + \cdots $$ Dividing by $l_x$, $$ e_x^{0} = \frac{1}{2} + \frac{l_{x+1} + l_{x+2} + \cdots}{l_x} = \frac{1}{2} + e_x $$ where $e_x$ is the curtate expectation. The extra half year is the average fraction of a year lived in the year of death.
+
+12. The central death rate at age 50 is $m_{50}$ = 0.012 and $l_{50}$ = 80,000. Find $q_{50}$, $d_{50}$ and $L_{50}$.
+
+    *Answer.* $q_{50}$ = 2$m_{50}$/(2 + $m_{50}$) = 2(0.012)/(2 + 0.012) = 0.024/2.012 = 0.011928. $d_{50}$ = $l_{50}$ × $q_{50}$ = 80,000 × 0.011928 = 954.3 (about 954). $L_{50}$ = $l_{50}$ - $d_{50}$/2 = 80,000 − 477.1 = 79,522.9. Check: $d_{50}$/$L_{50}$ = 954.3/79,522.9 = 0.0120 = $m_{50}$.
+
+13. From a life table, $l_{20}$ = 95,000, $l_{30}$ = 91,800 and $l_{40}$ = 86,500. Find the probability that a person aged 20 (a) survives to age 40, (b) dies between ages 30 and 40, (c) dies before age 30.
+
+    *Answer.* (a) ${}_{20}p_{20}$ = $l_{40}$/$l_{20}$ = 86,500/95,000 = 0.9105. (b) Probability of dying between 30 and 40 = ($l_{30}$ - $l_{40}$)/$l_{20}$ = (91,800 − 86,500)/95,000 = 5,300/95,000 = 0.0558. (c) ${}_{10}q_{20}$ = ($l_{20}$ - $l_{30}$)/$l_{20}$ = (95,000 − 91,800)/95,000 = 3,200/95,000 = 0.0337.
+
+14. In a life table, show that (a) $$ p_x = \frac{l_{x+1}}{l_x} $$ and (b) $$ T_x = L_x + T_{x+1} $$
+
+    *Answer.* (a) $q_x = \dfrac{d_x}{l_x}$ and $d_x = l_x - l_{x+1}$. So $$ p_x = 1 - q_x = 1 - \frac{d_x}{l_x} = \frac{l_x - d_x}{l_x} = \frac{l_x - (l_x - l_{x+1})}{l_x} = \frac{l_{x+1}}{l_x} $$ the probability that a person aged $x$ survives to age $x+1$. (b) $T_x$ is the total number of years lived after age $x$: $$ T_x = L_x + L_{x+1} + L_{x+2} + \cdots, \qquad T_{x+1} = L_{x+1} + L_{x+2} + \cdots $$ Subtracting, $$ T_x - T_{x+1} = L_x \quad\Rightarrow\quad T_x = L_x + T_{x+1} $$ This relation is used to build the $T_x$ column from the bottom of the table upwards.
+
+**Long essay**
+
+15. The probabilities of dying are $q_0$ = 0.040, $q_1$ = 0.010, $q_2$ = 0.006, $q_3$ = 0.004 and $q_4$ = 0.002. With $l_0$ = 1,00,000 and $T_5$ = 50,00,000, construct the life table for ages 0 to 5, taking $L_x$ = ($l_x$ + $l_{x+1}$)/2.
+
+    *Answer.* Formulae: $d_x$ = $l_x$.$q_x$; $l_{x+1}$ = $l_x$ - $d_x$; $L_x$ = ($l_x$ + $l_{x+1}$)/2; $T_x$ = $L_x$ + $T_{x+1}$ (built from the bottom); $e_x^{0}$ = $T_x$/$l_x$.
+
+    x = 0: $l_0$ = 1,00,000; $d_0$ = 4,000; $L_0$ = 98,000.0; $T_0$ = 54,76,553.5; $e_0^{0}$ = 54.77.
+
+    x = 1: $l_1$ = 96,000; $d_1$ = 960; $L_1$ = 95,520.0; $T_1$ = 53,78,553.5; $e_1^{0}$ = 56.03.
+
+    x = 2: $l_2$ = 95,040; $d_2$ = 570.2; $L_2$ = 94,754.9; $T_2$ = 52,83,033.5; $e_2^{0}$ = 55.59.
+
+    x = 3: $l_3$ = 94,469.8; $d_3$ = 377.9; $L_3$ = 94,280.8; $T_3$ = 51,88,278.6; $e_3^{0}$ = 54.92.
+
+    x = 4: $l_4$ = 94,091.9; $d_4$ = 188.2; $L_4$ = 93,997.8; $T_4$ = 50,93,997.8; $e_4^{0}$ = 54.14.
+
+    x = 5: $l_5$ = 93,903.7; $T_5$ = 50,00,000; $e_5^{0}$ = 53.25.
+
+    Working: $l_1$ = 1,00,000 × (1 − 0.04) = 96,000; $T_4$ = $L_4$ + $T_5$ = 93,997.8 + 50,00,000, and so on upwards. Note that $e_1^{0}$ = 56.03 is greater than $e_0^{0}$ = 54.77, because high infant mortality pulls down the expectation at birth.
+
+16. The probabilities of dying are $q_0$ = 0.050, $q_1$ = 0.012, $q_2$ = 0.008, $q_3$ = 0.005 and $q_4$ = 0.003. With $l_0$ = 1,00,000 and $T_5$ = 50,00,000, construct the life table for ages 0 to 5, taking $L_x$ = ($l_x$ + $l_{x+1}$)/2.
+
+    *Answer.* Formulae: $d_x$ = $l_x$.$q_x$; $l_{x+1}$ = $l_x$ - $d_x$; $L_x$ = ($l_x$ + $l_{x+1}$)/2; $T_x$ = $L_x$ + $T_{x+1}$ (built from the bottom); $e_x^{0}$ = $T_x$/$l_x$.
+
+    x = 0: $l_0$ = 1,00,000; $d_0$ = 5,000; $L_0$ = 97,500.0; $T_0$ = 54,70,795.5; $e_0^{0}$ = 54.71.
+
+    x = 1: $l_1$ = 95,000; $d_1$ = 1,140; $L_1$ = 94,430.0; $T_1$ = 53,73,295.5; $e_1^{0}$ = 56.56.
+
+    x = 2: $l_2$ = 93,860; $d_2$ = 750.9; $L_2$ = 93,484.6; $T_2$ = 52,78,865.5; $e_2^{0}$ = 56.24.
+
+    x = 3: $l_3$ = 93,109.1; $d_3$ = 465.5; $L_3$ = 92,876.3; $T_3$ = 51,85,381.0; $e_3^{0}$ = 55.69.
+
+    x = 4: $l_4$ = 92,643.6; $d_4$ = 277.9; $L_4$ = 92,504.6; $T_4$ = 50,92,504.6; $e_4^{0}$ = 54.97.
+
+    x = 5: $l_5$ = 92,365.6; $T_5$ = 50,00,000; $e_5^{0}$ = 54.13.
+
+    Working: $d_0$ = 1,00,000 × 0.05 = 5,000; $l_1$ = 95,000; $L_0$ = (1,00,000 + 95,000)/2 = 97,500; $T_4$ = $L_4$ + $T_5$, $T_3$ = $L_3$ + $T_4$, and so on. $e_1^{0}$ exceeds $e_0^{0}$ because of the high mortality in the first year of life.
+
+
+# Uses of Life Tables; Gompertz and Makeham Curves {#unit6}
+
+::: {.videos data-latex=""}
+* **Video 7: The Life Table: Concepts** (6 min) — [Watch video](https://drive.google.com/file/d/1-5CKaerUMlla2aOek6FvPZyCwIj46DYK/view) · [Slides](https://drive.google.com/file/d/1ZdGfXNZS_ikb9Mv141PrWSfqReCwpaZy/view)
+* **Video 10: Gompertz and Makeham Laws** (7 min) — [Watch video](https://drive.google.com/file/d/16lzRNiDvcWt6NNdzhXgoUzLOUvPjkVRz/view) · [Slides](https://drive.google.com/file/d/1TuCZxnXsbdOZozXcyHv5tFCj7yhU1Qa4/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1-5CKaerUMlla2aOek6FvPZyCwIj46DYK/preview" allow="autoplay" allowfullscreen title="Video 07"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/16lzRNiDvcWt6NNdzhXgoUzLOUvPjkVRz/preview" allow="autoplay" allowfullscreen title="Video 10"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* list the uses of life tables;
+* define the force of mortality;
+* state Gompertz's and Makeham's laws and derive the form of $l_x$.
+:::
+
+## Uses of life tables
+
+1. **Insurance.** Premiums for life insurance and annuities are computed from $l_x$ and $q_x$.
+2. **Pensions and provident funds.** The number of pensioners expected to survive each year is found from the life table.
+3. **Measuring mortality.** $e_0^{0}$ is the best index for comparing the mortality of countries, States, or men and women, because it is free of the effect of age structure.
+4. **Population projection.** Survival ratios $L_{x+5}/L_x$ are used to "age" a population forward (Unit 21) and to estimate net migration.
+5. **Public health.** Life tables show the gain in life expectancy if a disease is controlled, and help in planning health programmes.
+6. **Manpower and family planning.** Working-life tables, and the survival of women to child-bearing ages (used in the net reproduction rate, Unit 18).
+7. **Stationary population.** $L_x$ and $T_x$ describe the age structure of a stationary population (Unit 8).
+
+## Force of mortality
+
+The **force of mortality** $\mu_x$ is the instantaneous rate of death at exact age $x$:
+
+$$\mu_x = -\frac{1}{l_x}\frac{dl_x}{dx} = -\frac{d}{dx}\log_e l_x .$$
+
+Integrating, $l_x = l_0 \exp\left(-\int_0^x \mu_t\,dt\right)$. So if we have a formula for $\mu_x$, we get a formula for $l_x$. Such formulae are called **laws of mortality**; they are used to **graduate** (smooth) observed life-table values.
+
+## Gompertz's law (1825)
+
+Gompertz assumed that a person's **power to resist death** decreases with age at a constant rate. Measure this resistance by $R_x = 1/\mu_x$. Then
+$$\frac{dR_x}{dx} = -h\,R_x \;(h>0) \;\Longrightarrow\; \log_e R_x = -hx + \text{constant} \;\Longrightarrow\; R_x = R_0\,e^{-hx}.$$
+Hence $\mu_x = \dfrac{1}{R_0}e^{hx}$. Writing $B = 1/R_0$ and $c = e^h$, the force of mortality increases in geometric progression:
+
+$$\mu_x = B\,c^x \qquad (B>0,\; c>1).$$
+
+**Form of $l_x$.** $-\dfrac{d}{dx}\log_e l_x = Bc^x$. Integrating, and using $\displaystyle\int c^x\,dx = \frac{c^x}{\log_e c}$,
+
+$$\log_e l_x = -\frac{B}{\log_e c}\,c^x + \text{constant} \;\Longrightarrow\; l_x = k\,g^{c^x},$$
+
+where $\log_e g = -B/\log_e c$ (so $0<g<1$) and $k$ is a constant.
+
+## Makeham's law (1860)
+
+Makeham added a constant $A$ for deaths from **chance causes** (accidents, infections) that do not depend on age:
+
+$$\mu_x = A + B\,c^x .$$
+
+Here $A$ is the **age-independent** part and $Bc^x$ the **senescent** (ageing) part. Integrating as before,
+
+$$\log_e l_x = -Ax - \frac{B}{\log_e c}c^x + \text{constant} \;\Longrightarrow\; l_x = k\,s^x\,g^{c^x},$$
+
+with $\log_e s = -A$. Gompertz's law is the special case $A=0$ (i.e. $s=1$).
+
+| Law | Force of mortality | Survivors |
+|:--|:--|:--|
+| Gompertz | $\mu_x = Bc^x$ | $l_x = k\,g^{c^x}$ |
+| Makeham | $\mu_x = A + Bc^x$ | $l_x = k\,s^x g^{c^x}$ |
+
+## Worked example
+
+**Worked example 6.1.** Under Gompertz's law with $B = 0.0001$ and $c = 1.08$, find $\mu_{50}$.
+
+*Solution.* $\mu_{50} = 0.0001\times 1.08^{50} = 0.0001\times 46.90 = 0.00469$.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. State any three uses of life tables.
+
+    *Answer.* Life tables are used (1) in insurance, to compute premiums and annuities; (2) for pensions, to find the expected number of survivors; (3) to measure and compare mortality through the expectation of life; also for population projection and public health planning.
+
+**Long essay**
+
+2. State Gompertz's hypothesis and derive the force of mortality and the form of $l_x$ under Gompertz's law. Derive the form of $l_x$ under Makeham's law and show that Gompertz's law is a special case.
+
+    *Answer.* Force of mortality: $$ \mu_x = -\frac{1}{l_x}\frac{dl_x}{dx} = -\frac{d}{dx}\log_e l_x $$ Gompertz's hypothesis (1825): a person's power to resist death decreases with age at a rate proportional to itself. Let $R_x = 1/\mu_x$. Then $$ \frac{dR_x}{dx} = -hR_x \;(h>0) \;\Rightarrow\; \log_e R_x = -hx + \text{const} \;\Rightarrow\; R_x = R_0e^{-hx} $$ Hence $$ \mu_x = \frac{1}{R_0}e^{hx} = Bc^x, \qquad B = \frac{1}{R_0},\; c = e^h > 1 $$ The force of mortality increases in geometric progression with age. Form of $l_x$: $-\dfrac{d}{dx}\log_e l_x = Bc^x$. Integrating, using $\displaystyle\int c^x\,dx = \frac{c^x}{\log_e c}$, $$ \log_e l_x = -\frac{B}{\log_e c}\,c^x + C \;\Rightarrow\; l_x = k\,g^{c^x} $$ where $k = e^C$ and $\log_e g = -\dfrac{B}{\log_e c} < 0$, so $0 < g < 1$. Makeham's law (1860) adds a constant $A$ for deaths from chance causes: $$ \mu_x = A + Bc^x $$ Integrating, $$ \log_e l_x = -Ax - \frac{B}{\log_e c}\,c^x + C \;\Rightarrow\; l_x = k\,s^x g^{c^x}, \qquad \log_e s = -A $$ Special case: if $A = 0$, then $s = 1$ and $l_x = k\,g^{c^x}$, which is Gompertz's law. Gompertz's law fits adult and old ages; Makeham's law is better because it allows for accidental deaths.
+
+
+# National Life Tables and UN Model Life Tables {#unit7}
+
+::: {.videos data-latex=""}
+* **Video 11: Abridged and Model Life Tables** (6 min) — [Watch video](https://drive.google.com/file/d/13mdNiMH-IT8i8nA5SNUWpsklQ9nMR_Ve/view) · [Slides](https://drive.google.com/file/d/1Bbx8gYSOj1pK_abq2kjpyNtvZcR6XZWR/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/13mdNiMH-IT8i8nA5SNUWpsklQ9nMR_Ve/preview" allow="autoplay" allowfullscreen title="Video 11"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* describe the national life tables of India;
+* explain what model life tables are and why they are needed.
+:::
+
+## National life tables of India
+
+A **national life table** describes the mortality of the whole population of a country (or a State) for a given period. In India there are two series.
+
+1. **Census actuarial life tables.** From the 1872 and 1881 censuses onwards, life tables were prepared by actuaries (the Actuary to the Government of India, and later the Registrar General) from the census age distribution and the deaths recorded in the decade. They were **complete** life tables for males and females, prepared about once in ten years. Their weakness was poor death registration and age misreporting, which needed heavy graduation.
+2. **SRS-based abridged life tables.** Since the 1970s the Registrar General has published **abridged life tables** from SRS data, now for overlapping **five-year periods** (for example 2016–20), for India, rural and urban areas, and the bigger States, separately for males and females.
+
+::: {.india data-latex=""}
+**SRS Abridged Life Tables 2016–20 — expectation of life at birth (years)**
+
+* India: **70.0** (males 68.6, females 71.4).
+* Kerala: **75.0** (males 71.9, females 78.0) — the highest among the bigger States.
+
+Women live longer than men in India and in almost every State.
+:::
+
+## Model life tables
+
+In many developing countries death registration is incomplete, so a reliable life table cannot be built from the data. Demographers therefore use **model life tables** — sets of life tables built from countries with good data, arranged by **level of mortality** (usually by $e_0^{0}$).
+
+**The idea.** In real populations the mortality at different ages is closely related: if infant mortality is high, mortality at other ages is usually high too. So if **one or two** reliable indicators are known (say the infant mortality rate, or the proportion of children surviving), the **whole** life table can be read off the model table of matching level.
+
+The main sets are:
+
+1. **United Nations model life tables (1955).** The first set, built from 158 national life tables. Each level was linked to the next by a chain of regression equations of $q_x$ on $q_{x-5}$. Mortality is given by a single parameter (the level).
+2. **Coale–Demeny regional model life tables (1966; 2nd ed. 1983).** Four "families" called **West, North, East and South**, from groups of mainly European countries with different age patterns of mortality; each family has 25 levels for each sex. The West family is the most general and the most widely used.
+3. **UN model life tables for developing countries (1982).** Five patterns — **Latin American, Chilean, South Asian, Far Eastern and General** — built from data of developing countries, including India. They are more suitable for India than the European-based tables.
+
+**Uses of model life tables**
+
+* Estimating a full life table when only a few indicators are known (indirect estimation).
+* Checking the quality of reported data.
+* Population projections for countries without reliable life tables.
+* Teaching and research.
+
+::: {.note data-latex=""}
+A **national life table** is built from a country's own deaths and population. A **model life table** is a ready-made table, selected by **level** and **pattern**, used when a country's own data are not good enough.
+:::
+
+### Review questions {-}
+
+1. Distinguish between census actuarial life tables and SRS abridged life tables.
+2. What is a model life table? Name the four families of the Coale–Demeny tables.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. What is a model life table?
+
+    *Answer.* A model life table is a ready-made life table, built from countries with good data and arranged by level of mortality. If one or two reliable indicators are known, the whole life table of a country with poor data can be read from the model table of matching level.
+
+2. Name the two series of national life tables of India.
+
+    *Answer.* (1) Census actuarial life tables, complete life tables prepared from census age data and recorded deaths about once in ten years. (2) SRS-based abridged life tables, published by the Registrar General for five-year periods for India and the bigger States.
+
+
+# Abridged Life Tables; Stable and Stationary Populations {#unit8}
+
+::: {.videos data-latex=""}
+* **Video 11: Abridged and Model Life Tables** (6 min) — [Watch video](https://drive.google.com/file/d/13mdNiMH-IT8i8nA5SNUWpsklQ9nMR_Ve/view) · [Slides](https://drive.google.com/file/d/1Bbx8gYSOj1pK_abq2kjpyNtvZcR6XZWR/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/13mdNiMH-IT8i8nA5SNUWpsklQ9nMR_Ve/preview" allow="autoplay" allowfullscreen title="Video 11"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* explain the need for abridged life tables;
+* describe the Reed–Merrell, Greville and King's methods;
+* define stationary and stable populations and state their properties.
+:::
+
+## Abridged life tables
+
+An **abridged life table** gives life-table functions for **age intervals** $(x, x+n)$ — usually 0–1, 1–5, 5–10, 10–15, …, and an open last group such as 85+ — instead of single years. It is preferred because
+
+* single-year data are affected by age heaping, while grouped data are more reliable;
+* it is quicker to compute and is enough for most practical purposes;
+* the SRS publishes data in five-year age groups.
+
+The columns are written with a left subscript for the interval length: ${}_nq_x$, ${}_nd_x$, ${}_nL_x$, ${}_nm_x$.
+
+::: {.formula data-latex=""}
+$${}_nd_x = l_x - l_{x+n}, \qquad {}_nq_x = \frac{{}_nd_x}{l_x}, \qquad {}_nL_x \approx \frac{n}{2}\,(l_x + l_{x+n}), \qquad {}_nm_x = \frac{{}_nd_x}{{}_nL_x}$$
+$$T_x = \sum {}_nL_x \text{ (from the bottom)}, \qquad e_x^{0} = \frac{T_x}{l_x}, \qquad \text{last open group: } L_{w+} = \frac{l_w}{m_{w+}}$$
+**Reed–Merrell:** ${}_nq_x = 1 - \exp\left(-n\,{}_nm_x - a\,n^3\,{}_nm_x^2\right)$, $a = 0.008$; for $n=5$: ${}_5q_x = 1 - e^{-5m - m^2}$.
+
+**Greville:** ${}_nq_x = \dfrac{{}_nm_x}{\dfrac1n + {}_nm_x\left[\dfrac12 + \dfrac{n}{12}\left({}_nm_x - \log_e c\right)\right]}$, with $\log_e c \approx 0.095$.
+:::
+
+### Methods of construction
+
+1. **Reed and Merrell (1939).** From the observed central death rates ${}_nm_x$ (deaths in the age group ÷ mid-year population of the group), they derived the empirical formula above, using a large number of US life tables. Then $l_x$ is built down from the radix, and ${}_nL_x$ is found from ${}_nL_x = {}_nd_x/{}_nm_x$ or by the trapezium approximation.
+2. **Greville (1943).** Derived the formula above from the assumption that mortality follows Gompertz's law within the interval; $\log_e c$ is the Gompertz constant (about 0.08–0.10).
+3. **King's method.** Uses **pivotal ages** (such as 12, 17, 22, …) and the population and deaths in five-year groups, with an osculatory interpolation formula, to find $q_x$ at the pivotal ages; values for other ages are then interpolated.
+
+## Stationary population
+
+A **stationary population** is one whose **size and age distribution do not change** with time. It arises when
+
+* the number of births is the same every year, $B$;
+* the age-specific death rates are fixed (one life table);
+* there is no migration.
+
+Then births = deaths every year, the growth rate is zero, and the number of persons aged $x$ to $x+1$ is proportional to $L_x$. The life table **is** the stationary population with $l_0 = B$.
+
+::: {.formula data-latex=""}
+With $B$ births a year and radix $l_0$:
+$$P = \frac{B}{l_0}T_0 = B\,e_0^{0}, \qquad \text{persons aged } x \text{ and over } = \frac{B}{l_0}T_x,$$
+$$\text{persons aged } x \text{ to } x+n = \frac{B}{l_0}\,{}_nL_x,$$
+$$\text{CBR} = \text{CDR} = \frac{B}{P} = \frac{1}{e_0^{0}} \;(\times 1000 \text{ per thousand}).$$
+:::
+
+## Stable population
+
+A **stable population** (Lotka) is one with **constant age-specific fertility and mortality rates** over a long time and no migration. Lotka showed that such a population eventually has
+
+* a **fixed age distribution** (the proportion in each age group does not change), and
+* a **constant rate of growth** $r$, called the **intrinsic rate of natural increase**, with constant birth rate $b$ and death rate $d$: $r = b - d$.
+
+The population grows as $P_t = P_0 e^{rt}$, so it **doubles** in
+
+$$T_d = \frac{\log_e 2}{r} = \frac{0.6931}{r}.$$
+
+A **stationary population is a stable population with $r = 0$.**
+
+| | Stationary | Stable |
+|:--|:--|:--|
+| Size | Constant | Grows (or falls) at constant rate $r$ |
+| Age distribution | Fixed, proportional to $L_x$ | Fixed, proportional to $e^{-rx}L_x$ |
+| Births and deaths | Equal; CBR = CDR | Constant rates; $b - d = r$ |
+| Birth rate | $1/e_0^{0}$ | $b$ |
+
+### Review questions {-}
+
+1. Why are abridged life tables preferred to complete life tables?
+2. Describe the Reed–Merrell, Greville and King's methods of constructing abridged life tables.
+3. Define a stationary population and state its properties.
+4. Distinguish between a stationary and a stable population.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. What is an abridged life table? Why is it preferred?
+
+    *Answer.* An abridged life table gives life-table functions for age intervals (0-1, 1-5, 5-10, ...) instead of single years. It is preferred because grouped data are less affected by age heaping, it is quicker to compute, and SRS data are published in five-year age groups.
+
+2. State Reed-Merrell's formula for an abridged life table.
+
+    *Answer.* Reed-Merrell: ${}_nq_x$ = 1 - exp(-n.${}_nm_x$ - a.$n^{3}$.${}_nm_x$^2), with a = 0.008. For five-year groups (n = 5) this becomes ${}_5q_x$ = 1 - exp(-5m - $m^{2}$), where m is the central death rate of the age group.
+
+3. Define a stationary population.
+
+    *Answer.* A stationary population is one whose size and age distribution do not change with time. It arises when the same number of births occurs every year, age-specific death rates are fixed and there is no migration; births equal deaths every year.
+
+4. Define a stable population.
+
+    *Answer.* A stable population (Lotka) has constant age-specific fertility and mortality rates over a long time and no migration. It eventually has a fixed age distribution and a constant rate of growth r, the intrinsic rate of natural increase.
+
+

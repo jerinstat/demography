@@ -1,0 +1,130 @@
+---
+title: "Demography"
+subtitle: "STA6EJ304 · Major Elective · Semester VI BSc Statistics"
+author: "Dr Jerin Paul, Assistant Professor, Department of Statistics, Vimala College (Autonomous), Thrissur"
+date: "2026 edition"
+site: bookdown::bookdown_site
+documentclass: book
+classoption: oneside
+fontsize: 11pt
+geometry: "a4paper, top=2.6cm, bottom=2.6cm, left=2.4cm, right=2.4cm, headheight=14pt"
+linestretch: 1.12
+colorlinks: true
+linkcolor: "brand"
+urlcolor: "accent"
+cover-image: "images/cover.png"
+github-repo: "jerinstat/demography"
+url: "https://jerinstat.github.io/demography/"
+description: "Student textbook for STA6EJ304 Demography (BSc Statistics, Semester VI), Vimala College (Autonomous), Thrissur."
+---
+
+```{=latex}
+\clearpage
+```
+
+# Course Syllabus {-}
+
+```{=html}
+<img src="images/cover.png" class="cover-web" alt="Cover of the book"/>
+```
+
+| | |
+|:--|:--|
+| **Course code and title** | STA6EJ304 — Demography |
+| **Programme** | B.Sc. Statistics (FYUGP), Semester VI |
+| **Course type** | Major Elective, level 300–399 |
+| **Credits** | 4 |
+| **Hours** | 60 (48 lecture/tutorial + 12 open-ended) |
+
+**Course objective.** On completion of the course, the students shall be able to understand the basics of statistical techniques used in population data analysis.
+
+## Course outcomes {-}
+
+| CO | Expected outcome | Domain |
+|:--|:----------------------------------------------|:--:|
+| CO1 | Understand various sources of demographic data | U |
+| CO2 | Understand life tables and their main features | Ap |
+| CO3 | Calculate and interpret mortality and fertility measures | Ap |
+| CO4 | Analyse internal migration and its measurement, exploring migration models | U |
+| CO5 | Apply demographic concepts and measures practically using R or Excel | Ap |
+
+## Detailed syllabus {-}
+
+| Module | Unit | Content | Hours | Marks |
+|:-:|:-:|:----------------------------------------|:-:|:-:|
+| **I** | | **Sources of Demographic Data** | **10** | **15** |
+| | 1 | Sources of demographic data | | |
+| | 2 | Census and Registration | | |
+| | 3 | Ad-hoc surveys, Hospital records | | |
+| | 4 | Demographic profiles of the Indian Census | | |
+| **II** | | **Life Tables** | **10** | **15** |
+| | 5 | Complete life table and its main features | | |
+| | 6 | Uses of life table. Makeham's and Gompertz curves | | |
+| | 7 | National life tables. UN model life tables | | |
+| | 8 | Abridged life tables. Stable and stationary populations | | |
+| **III** | | **Measurement of Mortality and Fertility** | **16** | **20** |
+| | 9 | Measurement of mortality: Crude death rate | | |
+| | 10 | Standardized death rates | | |
+| | 11 | Age-specific death rates | | |
+| | 12 | Infant mortality rate | | |
+| | 13 | Death rate by cause | | |
+| | 14 | Measurement of fertility: Crude birth rate | | |
+| | 15 | General fertility rate | | |
+| | 16 | Age specific birth rate | | |
+| | 17 | Total fertility rate | | |
+| **IV** | | **Reproduction Rates and Migration** | **12** | **20** |
+| | 18 | Gross reproduction rate, Net reproduction rate | | |
+| | 19 | Internal migration and its measurement, migration models | | |
+| | 20 | Concept of international migration | | |
+| | 21 | Net migration. International (intercensal) and postcensal estimates | | |
+| | 22 | Decennial population census in India | | |
+| **V** | | **Open-ended Module** | **12** | **—** |
+| | 1 | Hands-on in R or Excel: mortality and fertility measures | | |
+
+**References**
+
+1. S. C. Gupta and V. K. Kapoor. *Fundamentals of Applied Statistics*. Sultan Chand and Sons, New Delhi.
+2. B. Benjamin. *Health and Vital Statistics*. Allen and Unwin, London.
+
+**Additional reference**
+
+3. V. C. Sinha and E. Zacharia. *Elements of Demography*. Allied Publishers, New Delhi.
+
+# Preface {-}
+
+Demography is the statistics of people: how many we are, how we are born, how we die and where we move. It is one of the most useful branches of applied statistics, because almost every plan made by a government — schools, hospitals, pensions, jobs, housing — begins with a population figure.
+
+This book is written for the students of **STA6EJ304 Demography**, the Major Elective in the sixth semester of the BSc Statistics programme. It follows the syllabus unit by unit and **does not go beyond it**. Every unit in the syllabus is a unit of this book, and the unit numbers in the book are the unit numbers in the syllabus.
+
+**How the book is organised**
+
+* **Module I** is theory. It explains where demographic data come from — the census, registration, surveys and hospital records — and describes India and Kerala with the latest official figures (Census 2011, SRS 2024, CRS 2024, NFHS-6, the Kerala Migration Survey 2023 and the plan for Census 2027).
+* **Modules II, III and IV** are problem-oriented. Each unit gives a short theory section, a box of **key formulae**, then the **problem types** that appear in examinations. Every problem type has at least one fully worked example, followed by exercises with answers so that you can check yourself.
+* **Module V** is the open-ended practical module. It shows how each measure can be computed in **Excel** and in **R**, step by step.
+* Each unit of Modules I to IV opens with its **video lessons** (short narrated videos with downloadable slides) and closes with **practice questions** — short-answer, short-essay and long-essay questions with full answers.
+* The appendices collect all formulae on a few pages, list the abbreviations used, and give a table of current Indian and Kerala indicators.
+
+**How to use the book**
+
+1. Read the theory once, then read the key-formulae box again before you start problems.
+2. Work every worked example yourself with a calculator before reading the solution.
+3. Try the exercises; the answers are given in brackets.
+4. Watch the video lessons of a unit before or after the class, and keep the slides for revision.
+5. Before the examination, revise with the practice questions at the end of each unit and Appendix A.
+
+Indian and Kerala figures have been checked against the official reports, and the source of each figure is named in the text.
+
+The book is published as an online book and as a PDF. Suggestions and corrections from students and teachers are welcome, and the book will be revised regularly.
+
+**Dr Jerin Paul**
+Assistant Professor, Department of Statistics
+Vimala College (Autonomous), Thrissur
+
+## Symbols used in this book {-}
+
+| Box | Meaning |
+|:--|:--|
+| **Key formulae** | The formulae of the unit, to be learnt by heart |
+| **Remember** | An important point, a definition or an exam tip |
+| **India and Kerala today** | Current official figures |
+| **Common mistakes** | Errors students often make in examinations |

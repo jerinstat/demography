@@ -1,0 +1,663 @@
+```{=latex}
+\realmainmatter
+```
+
+# (PART) Module I: Sources of Demographic Data {-}
+
+# Sources of Demographic Data {#unit1}
+
+::: {.videos data-latex=""}
+* **Video 1: Sources of Demographic Data** (7 min) — [Watch video](https://drive.google.com/file/d/1jUdJVOa1gRx_GHyC9PD5KX8psWRzZXMt/view) · [Slides](https://drive.google.com/file/d/1vIjLa7vjNrGrl-krnLdCmnNx-5-jHuIh/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1jUdJVOa1gRx_GHyC9PD5KX8psWRzZXMt/preview" allow="autoplay" allowfullscreen title="Video 01"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* define demography and vital statistics;
+* distinguish stock data from flow data;
+* name the main sources of demographic data and the agency in India responsible for each;
+* list the common errors in demographic data.
+:::
+
+## What is demography?
+
+**Demography** is the scientific study of human populations: their **size**, their **composition** (by age, sex, marital status, education, occupation and so on), their **distribution** over space, and the **changes** in all of these. A population changes through only three processes:
+
+$$\text{births (fertility)}, \qquad \text{deaths (mortality)}, \qquad \text{movement (migration)}.$$
+
+**Vital statistics** is the collection, presentation, analysis and interpretation of numerical data relating to **vital events** — the events connected with a person's entry into or exit from life and with changes in civil status. The United Nations lists the vital events as:
+
+> live birth, death, foetal death (stillbirth), marriage, divorce, annulment, judicial separation, adoption, legitimation and recognition.
+
+In an introductory course, and in this book, the most important vital events are **births** and **deaths**; migration is treated in Module IV.
+
+### Uses of demographic data
+
+1. **Planning.** Schools, hospitals, housing, jobs, pensions and food supply are all planned from population size and age structure.
+2. **Public health.** Death rates, infant mortality and cause-of-death data show where health services are weak.
+3. **Policy evaluation.** Fertility measures show whether family-welfare programmes are working.
+4. **Administration and law.** A birth certificate proves age and citizenship; a death certificate is needed for inheritance and insurance.
+5. **Insurance and pensions.** Life tables (Module II) are the basis of premiums and pension funds.
+6. **Research and elections.** Seats in Parliament and Assemblies, and finance to the States, depend on census population.
+
+## Stock data and flow data
+
+| | Stock data | Flow data |
+|:--|:--|:--|
+| Meaning | The state of a population **at a moment** of time | **Events** occurring **during a period** of time |
+| Example | Population by age and sex on 1 March 2027 | Births and deaths during the year 2024 |
+| Main source | Population census | Civil registration |
+| Analogy | A photograph | A film |
+
+Most demographic rates need both: a **flow** (number of events) in the numerator and a **stock** (population exposed to the event) in the denominator. For example,
+
+$$\text{Crude death rate} = \frac{\text{deaths during the year (flow)}}{\text{mid-year population (stock)}}\times 1000.$$
+
+## The main sources of demographic data
+
+There are four methods of obtaining vital statistics. They are the four sources studied in this module.
+
+1. **Census enumeration** — a complete count of the population at one point of time, normally every ten years (Unit 2).
+2. **Registration** — continuous, legally compulsory recording of births, deaths and other vital events as they occur (Unit 2).
+3. **Ad-hoc (sample) surveys** — surveys conducted on a sample of households for a special purpose (Unit 3).
+4. **Hospital and administrative records** — records kept by hospitals, health centres and other offices (Unit 3).
+
+In practice the sources complement each other: the census gives the stock, registration gives the flow, and surveys fill the gaps in both.
+
+### Who collects what in India
+
+| Source | Agency | How often | Main output |
+|:--|:--|:--|:--|
+| Population Census | Office of the Registrar General and Census Commissioner, India (ORGI), Ministry of Home Affairs | Every 10 years (next: 2027) | Population by age, sex, literacy, work, migration, housing |
+| Civil Registration System (CRS) | Registrar General of India with State Chief Registrars | Continuous; annual report | Registered births, deaths, stillbirths |
+| Sample Registration System (SRS) | ORGI | Continuous; annual report | Birth rate, death rate, IMR, TFR for India and States |
+| Medical Certification of Cause of Death (MCCD) | ORGI with States | Annual report | Causes of registered deaths |
+| National Family Health Survey (NFHS) | Ministry of Health and Family Welfare; nodal agency IIPS, Mumbai | About every 4–5 years (NFHS-6: 2023–24) | Fertility, child health, nutrition, family planning |
+| National Sample Survey / PLFS | National Statistics Office (NSO), Ministry of Statistics and Programme Implementation | Rounds on chosen subjects | Migration, employment, consumption |
+| Health Management Information System (HMIS) | Ministry of Health and Family Welfare | Monthly | Service data from public health facilities |
+| Kerala Migration Survey (KMS) | Kerala Government with the International Institute of Migration and Development (IIMAD) | About every 5 years (latest: 2023) | Emigration, return migration, remittances |
+
+## Errors in demographic data
+
+No source is perfect. Errors are of two kinds.
+
+* **Coverage errors** — persons or events are **missed** (under-enumeration, unregistered births) or **counted twice**. Example: a birth in a hospital in the town and again in the home village.
+* **Content errors** — the person is counted but a characteristic is **wrongly reported**. The commonest is **age misreporting**: people round their age to a figure ending in 0 or 5 ("age heaping"), or do not know their exact age.
+
+Errors are reduced by trained enumerators, clear instructions, a post-enumeration check, and by comparing one source with another.
+
+::: {.note data-latex=""}
+Demography studies **size, composition, distribution and change** of population. Change happens only through **births, deaths and migration**. The four sources of data are **census, registration, ad-hoc surveys and hospital records**.
+:::
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define demography.
+
+    *Answer.* Demography is the scientific study of human populations: their size, their composition by age, sex and other characteristics, their distribution over space, and the changes in these. A population changes only through births, deaths and migration.
+
+2. Define vital statistics and list any four vital events.
+
+    *Answer.* Vital statistics is the collection, presentation, analysis and interpretation of numerical data relating to vital events. Vital events include live birth, death, foetal death (stillbirth), marriage, divorce, adoption, legitimation and annulment.
+
+3. Distinguish between stock data and flow data, with one example each.
+
+    *Answer.* Stock data describe the population at a moment of time, e.g. population by age and sex on the census date; the main source is the census. Flow data are events occurring during a period, e.g. births and deaths during 2024; the main source is registration.
+
+4. Name the four main sources of demographic data.
+
+    *Answer.* The four main sources are: (1) census enumeration, a complete count of the population at one time; (2) registration of vital events as they occur; (3) ad-hoc (sample) surveys; and (4) hospital and administrative records.
+
+5. Distinguish between coverage errors and content errors in demographic data.
+
+    *Answer.* Coverage errors occur when persons or events are missed (under-enumeration, unregistered births) or counted twice. Content errors occur when a person is counted but a characteristic is wrongly reported, the commonest being misreporting of age.
+
+6. What is age heaping?
+
+    *Answer.* Age heaping is a content error in which people report their age rounded to figures ending in 0 or 5 instead of their exact age, often because they do not know it. It causes too many persons to be recorded at ages such as 30, 35, 40.
+
+7. State any three uses of demographic data.
+
+    *Answer.* Demographic data are used (1) for planning schools, hospitals, housing, jobs and pensions; (2) in public health, as death rates show where health services are weak; (3) for policy evaluation, e.g. of family-welfare programmes; also for insurance, administration, research and delimitation of constituencies.
+
+
+# Census and Registration {#unit2}
+
+::: {.videos data-latex=""}
+* **Video 2: The Population Census** (6 min) — [Watch video](https://drive.google.com/file/d/1PyHbvxfUhY1nc3-tDM5qijsh-PTNKjVR/view) · [Slides](https://drive.google.com/file/d/1i94IadhxBdZvdicuLiClYpAiukYeSi0i/view)
+* **Video 3: Civil Registration and the SRS** (6 min) — [Watch video](https://drive.google.com/file/d/1lj2VAI791B5ojlITNvVDoUEIdq0IOwEb/view) · [Slides](https://drive.google.com/file/d/10P6wTYSsNR4Dhf6Ke-4LmrdxwYdNDicz/view)
+* **Video 6: Module I: Problems** (7 min) — [Watch video](https://drive.google.com/file/d/1xDKeELb6zNfBhLlSOTGVpLc_fULF3oKW/view) · [Slides](https://drive.google.com/file/d/19WdBsF-yHW0VuOOtv6ChYf3iLzvh8FDA/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1PyHbvxfUhY1nc3-tDM5qijsh-PTNKjVR/preview" allow="autoplay" allowfullscreen title="Video 02"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1lj2VAI791B5ojlITNvVDoUEIdq0IOwEb/preview" allow="autoplay" allowfullscreen title="Video 03"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1xDKeELb6zNfBhLlSOTGVpLc_fULF3oKW/preview" allow="autoplay" allowfullscreen title="Video 06"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* define a population census and state its essential features;
+* distinguish de facto and de jure enumeration and describe the Indian method;
+* explain civil registration in India and the Registration of Births and Deaths Act;
+* describe the Sample Registration System and its dual record method;
+* compute and interpret the level of registration.
+:::
+
+## Population census
+
+The **United Nations** defines a population census as
+
+> the total process of collecting, compiling, evaluating, analysing and publishing (or otherwise disseminating) demographic, economic and social data pertaining, at a specified time, to all persons in a country or in a well-delimited part of a country.
+
+### Essential features of a census
+
+1. **Individual enumeration** — each person is counted separately with his or her characteristics.
+2. **Universality** — every person within the defined territory is covered.
+3. **Simultaneity** — the count refers to one well-defined point of time, the **reference date**.
+4. **Defined periodicity** — it is repeated at regular intervals, usually every ten years.
+5. **Government sponsorship** — it is conducted by the government under a law, so that answers are compulsory and confidential.
+
+### De facto and de jure methods
+
+| De facto method | De jure method |
+|:--|:--|
+| A person is counted **where he or she is found** on the census night. | A person is counted at his or her **usual place of residence**, wherever he or she is on the census day. |
+| Simple; no judgement about "usual residence" is needed. | Gives the permanent population of an area, useful for planning. |
+| A place with many visitors (pilgrim centre, port) is over-counted. | Some persons may be missed or counted twice; "usual residence" must be defined. |
+| Needs a very large staff on one night. | The count can be spread over a period. |
+
+**The Indian method.** India uses the **extended de facto canvasser method**. Enumerators visit every household over a period of about three weeks before the reference date and record every person who **normally resides** there and is present, or is expected to be present, during the enumeration period. A short **revisional round** in the first days after the reference date then records births and deaths that took place in the meantime and counts visitors and houseless persons, so that the final count refers to the **reference moment**. In the **canvasser method** the enumerator fills in the schedule by interview; in the **householder method** (used in the USA and UK) the household fills it in.
+
+::: {.note data-latex=""}
+Some older books describe the Indian census as **de jure**. The Office of the Registrar General describes its own method as the **extended de facto canvasser method**, with a reference date and a revisional round. Use the official name in examinations, and mention that the "normal resident" rule gives it a de jure flavour.
+:::
+
+### Census schedules and topics
+
+The Indian census is done in **two phases**:
+
+1. **Houselisting and Housing Census** — every building and household is listed; housing conditions, amenities and assets are recorded.
+2. **Population Enumeration** — a schedule is filled for every person: name, relationship to head, sex, date of birth and age, marital status, religion, scheduled caste/tribe, disability, mother tongue, literacy, education, work, birthplace and migration, and fertility questions for women.
+
+### Merits and limitations of the census
+
+| Merits | Limitations |
+|:--|:--|
+| Complete coverage; data for every village and ward | Very costly; needs lakhs of enumerators |
+| Gives the population **stock** needed as denominator for all rates | Only once in ten years; data become old |
+| Basis for sampling frames of all surveys | Few questions can be asked; limited depth |
+| Legal and confidential; high response | Age misreporting, under-count in some groups |
+| Used for delimitation of constituencies and finance | Results take years to be published fully |
+
+## Civil registration
+
+**Registration** is the continuous, permanent and compulsory recording of vital events as they occur, under a law. It gives the **flow** of events.
+
+### The law in India
+
+* The **Registration of Births and Deaths (RBD) Act, 1969** made registration of births, deaths and stillbirths **compulsory** throughout India. The **Registrar General of India** coordinates; each State has a **Chief Registrar**; registration is done by local registrars (in Kerala, at the panchayat or municipality).
+* An event must be reported within **21 days**. Late registration is possible with a fee (and, after one year, an order of the District Magistrate or Sub-Divisional Magistrate).
+* The **RBD (Amendment) Act, 2023**, in force from **1 October 2023**, requires registration to be done **digitally** through a central portal, creates **national and State databases** of births and deaths, and makes the **birth certificate a single document** to prove date and place of birth for admission to schools, driving licences, voter lists, marriage registration, government jobs and passports. Hospitals must give the nearest relative a copy of the certificate of the cause of death free of cost.
+* In Kerala, registration is done online through **K-SMART** of the Local Self Government Department.
+
+### Level of registration
+
+The completeness of registration is measured by the **level of registration (LOR)**:
+
+$$\text{LOR (\%)} = \frac{\text{number of events registered}}{\text{estimated number of events}} \times 100,$$
+
+where the estimated number of events is obtained from the SRS birth or death rate applied to the estimated population.
+
+::: {.india data-latex=""}
+**CRS 2024 (Vital Statistics of India based on the Civil Registration System, 2024)**
+
+* Level of registration, India: **births 99.1 %**, **deaths 99.4 %**.
+* Kerala: level of registration of births **86.4 %**, of deaths **100 %**. Of the events registered in Kerala, **96.3 %** of births and **87.7 %** of deaths were registered **within 21 days**.
+* Sex ratio at birth among registered births, Kerala: **970** females per 1,000 males.
+:::
+
+### Merits and defects of registration
+
+| Merits | Defects (especially in the past) |
+|:--|:--|
+| Continuous; gives annual and even monthly data | Under-registration, especially of infant deaths and of events at home |
+| Legal document for the individual | Delay in reporting; late registration |
+| Gives data for small areas | Cause of death often not certified by a doctor |
+| Cheap once the system is running | Population (denominator) must come from the census |
+
+## Sample Registration System (SRS)
+
+Because civil registration was incomplete, the Registrar General started the **Sample Registration System** in **1964–65** (pilot) and on a full scale in **1969–70**. It is a **large-scale demographic survey** that gives **reliable annual estimates** of the birth rate, death rate, infant mortality, fertility and other indicators for India and the bigger States.
+
+**The dual record system.** In each sample unit (a village or an urban block):
+
+1. a resident **part-time enumerator** (often a local teacher) records births and deaths **continuously**;
+2. a full-time **supervisor** conducts an independent **retrospective half-yearly survey** of the same events;
+3. the two lists are **matched**;
+4. unmatched and partially matched events are **re-verified in the field**.
+
+Because an event missed by one record is likely to be caught by the other, the final count is nearly complete.
+
+::: {.india data-latex=""}
+**SRS 2024** covers a sample population of about **89 lakh** persons. Main results (per 1,000 population unless stated): India — crude birth rate **18.3**, crude death rate **6.4**, infant mortality rate **24** per 1,000 live births, total fertility rate **1.9**. Kerala — birth rate **11.1**, death rate **7.3**, IMR **8**, TFR **1.3**. (Full table in Unit 4.)
+:::
+
+## Census and registration compared
+
+| Point | Census | Civil registration |
+|:--|:--|:--|
+| Type of data | Stock, at one moment | Flow, continuous |
+| Frequency | Every 10 years | Continuous |
+| Law in India | Census Act, 1948 | RBD Act, 1969 (amended 2023) |
+| Agency | Registrar General and Census Commissioner | Registrar General of India; State Chief Registrars; local registrars |
+| Method | House-to-house enumeration | Reporting of each event by family or institution |
+| Main use | Size and composition; denominator of rates | Numerator of rates; legal proof of birth and death |
+| Main weakness | Data become old; costly | Incomplete registration in the past |
+
+::: {.caution data-latex=""}
+* Writing that India uses the "de jure method". The official method is the **extended de facto canvasser method**.
+* Confusing **SRS** (a sample survey that gives rates) with **CRS** (registration of all events, which gives certificates).
+* Forgetting that the LOR denominator is the **estimated** number of events, not the registered number.
+:::
+
+### Worked example 2.1 {-}
+
+In a district the estimated population is 25,00,000 and the SRS birth rate for the State is 14.0 per 1,000. During the year 31,500 births were registered. Find the level of registration of births.
+
+*Solution.* Estimated births $= 2{,}500{,}000 \times 14.0/1000 = 35{,}000$.
+
+$$\text{LOR} = \frac{31{,}500}{35{,}000}\times 100 = 90.0\%.$$
+
+So one birth in ten was not registered.
+
+### Exercises {-}
+
+1. A municipality registered 4,560 deaths in a year. Its estimated population is 6,00,000 and the State death rate is 8.0 per 1,000. Find the level of registration of deaths. **[Ans: 95.0 %]**
+2. If the level of registration of births in a State is 86.4 % and 4,32,000 births were registered, estimate the actual number of births. **[Ans: 5,00,000]**
+
+## Practice questions {-}
+
+**Short answer**
+
+1. State the United Nations definition of a population census.
+
+    *Answer.* According to the UN, a population census is the total process of collecting, compiling, evaluating, analysing and publishing demographic, economic and social data pertaining, at a specified time, to all persons in a country or in a well-delimited part of a country.
+
+2. State any three essential features of a population census.
+
+    *Answer.* Essential features are: (1) individual enumeration, each person counted separately; (2) universality, every person in the territory covered; (3) simultaneity, the count refers to one reference date; also defined periodicity (every ten years) and government sponsorship under a law.
+
+3. What is the de facto method of census enumeration?
+
+    *Answer.* In the de facto method a person is counted at the place where he or she is found on the census night, whatever the usual residence. It is simple, but places with many visitors, such as pilgrim centres and ports, get over-counted.
+
+4. What is the de jure method of census enumeration?
+
+    *Answer.* In the de jure method a person is counted at his or her usual place of residence, wherever he or she is on the census day. It gives the permanent population of an area, but usual residence must be defined and some persons may be missed or counted twice.
+
+5. Name the method of enumeration used in the Indian census and explain the revisional round.
+
+    *Answer.* India uses the extended de facto canvasser method. Enumerators visit households for about three weeks before the reference date. In the revisional round, just after the reference date, births, deaths and visitors since the visit are recorded so that the count refers to the reference moment.
+
+6. Distinguish between the canvasser method and the householder method of census enumeration.
+
+    *Answer.* In the canvasser method the enumerator visits each household and fills in the schedule by interviewing its members; India uses this method. In the householder method the schedule is left with the household, which fills it in itself, as in the USA and UK.
+
+7. Give the reference date and the two phases of Census 2027.
+
+    *Answer.* The reference date of Census 2027 is 00:00 hours on 1 March 2027 (1 October 2026 for snow-bound areas). Phase 1 is the Houselisting and Housing Census from April 2026; Phase 2 is Population Enumeration in February 2027.
+
+8. What is the level of registration? Give its formula.
+
+    *Answer.* The level of registration measures the completeness of civil registration: LOR (%) = (number of events registered / estimated number of events) × 100, where the estimated number of events is obtained from the SRS rate applied to the estimated population.
+
+9. State the main provisions of the Registration of Births and Deaths Act, 1969.
+
+    *Answer.* The RBD Act, 1969 made registration of births, deaths and stillbirths compulsory throughout India. The Registrar General of India coordinates, each State has a Chief Registrar, and events must be reported within 21 days; late registration is allowed with a fee.
+
+10. State any two changes made by the Registration of Births and Deaths (Amendment) Act, 2023.
+
+    *Answer.* The 2023 Amendment, in force from 1 October 2023: (1) requires digital registration through a central portal with national and State databases; (2) makes the birth certificate a single document to prove date and place of birth for school admission, licences, voter lists and jobs.
+
+**Short essay**
+
+11. Explain the merits and limitations of the population census.
+
+    *Answer.* Merits: (1) complete coverage, giving data for every village and ward; (2) it gives the population stock needed as the denominator of all rates; (3) it provides the sampling frame for all surveys; (4) it is legal and confidential, so response is high; (5) it is used for delimitation of constituencies and allocation of finance. Limitations: (1) it is very costly and needs lakhs of enumerators; (2) it is held only once in ten years, so data become old; (3) only a limited number of questions can be asked; (4) age misreporting and under-count of some groups occur; (5) full results take years to be published.
+
+12. Compare the population census and civil registration in India.
+
+    *Answer.* Type of data: the census gives stock data at one moment; registration gives flow data continuously. Frequency: census every 10 years; registration continuous. Law: Census Act, 1948; RBD Act, 1969 (amended 2023). Agency: Registrar General and Census Commissioner; Registrar General of India with State Chief Registrars and local registrars. Method: house-to-house enumeration; reporting of each event by the family or institution. Main use: size and composition of the population and the denominator of rates; numerator of rates and legal proof of birth and death. Weakness: census data become old and it is costly; registration was incomplete in the past.
+
+13. Explain the merits and defects of civil registration.
+
+    *Answer.* Civil registration is the continuous, permanent and compulsory recording of vital events under a law. Merits: (1) it is continuous and gives annual and even monthly data; (2) the certificate is a legal document for the individual; (3) it gives data for small areas; (4) it is cheap once the system is running. Defects: (1) under-registration, especially of infant deaths and events at home; (2) delay in reporting and late registration; (3) the cause of death is often not certified by a doctor; (4) the population (denominator) must still come from the census.
+
+14. Describe the Sample Registration System and its dual record method.
+
+    *Answer.* The Sample Registration System was started by the Registrar General of India in 1964-65 (pilot) and on a full scale in 1969-70, because civil registration was incomplete. It is a large-scale demographic survey that gives reliable annual estimates of birth rate, death rate, IMR and TFR for India and the bigger States. Dual record method: (1) a resident part-time enumerator records births and deaths continuously in each sample unit; (2) a full-time supervisor conducts an independent half-yearly retrospective survey; (3) the two lists are matched; (4) unmatched and partly matched events are re-verified in the field. An event missed by one record is usually caught by the other.
+
+15. (a) A district has an estimated population of 25,00,000 and a State birth rate of 14.0 per 1,000; 31,500 births were registered. (b) A municipality has an estimated population of 6,00,000 and a death rate of 8.0 per 1,000; 4,560 deaths were registered. Find the level of registration in each case.
+
+    *Answer.* LOR = registered events / estimated events × 100. (a) Estimated births = 25,00,000 × 14.0/1000 = 35,000. LOR of births = 31,500/35,000 × 100 = 90.0 %, so one birth in ten was not registered. (b) Estimated deaths = 6,00,000 × 8.0/1000 = 4,800. LOR of deaths = 4,560/4,800 × 100 = 95.0 %. Registration of deaths is more complete than that of births in these areas.
+
+
+# Ad-hoc Surveys and Hospital Records {#unit3}
+
+::: {.videos data-latex=""}
+* **Video 4: Ad-hoc Surveys and Hospital Records** (5 min) — [Watch video](https://drive.google.com/file/d/1ZdYMk6Trh9Xf7rJvnqWPbPrvs-UcarZe/view) · [Slides](https://drive.google.com/file/d/1kQYk32CvKWzpbjVmaWF4VpqXofBl3b1d/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1ZdYMk6Trh9Xf7rJvnqWPbPrvs-UcarZe/preview" allow="autoplay" allowfullscreen title="Video 04"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* explain why sample surveys are needed besides the census and registration;
+* describe the NFHS, NSS/PLFS and the Kerala Migration Survey;
+* explain the use and limitations of hospital records, HMIS and MCCD.
+:::
+
+## Ad-hoc (sample) surveys
+
+An **ad-hoc survey** is a survey conducted for a **specific purpose**, usually on a **sample** of households. It is needed because
+
+* the census is only once in ten years and asks few questions;
+* registration records only the event, not its background (education of the mother, use of contraception, cause, income and so on);
+* some subjects, such as fertility history, nutrition, migration and remittances, need detailed questioning by trained investigators.
+
+| Merits | Limitations |
+|:--|:--|
+| Cheaper and quicker than a census | Sampling error; estimates only for large areas |
+| Many detailed questions can be asked | Recall error in retrospective questions |
+| Trained investigators give better quality | Results depend on a good sampling frame (from the census) |
+| Can be repeated to show trends | Not a legal record of the event |
+
+### National Family Health Survey (NFHS)
+
+The NFHS is India's version of the international **Demographic and Health Survey**. It is conducted by the **Ministry of Health and Family Welfare** with the **International Institute for Population Sciences (IIPS), Mumbai** as the nodal agency. It gives estimates for India, every State and every district.
+
+::: {.india data-latex=""}
+**NFHS-6 (2023–24)** interviewed **6,79,238 households**, **7,16,397 women** and **1,00,977 men**.
+
+* Total fertility rate: India **2.0**, Kerala **1.8**, Bihar **2.7**, Uttar Pradesh **2.2**, Tamil Nadu **1.7**.
+* Population under 15 years: India **25.5 %**, Kerala **20.3 %**.
+* Population aged 60 and above: India **12.9 %**, Kerala **20.7 %**.
+:::
+
+### National Sample Survey and PLFS
+
+The **National Statistics Office (NSO)**, Ministry of Statistics and Programme Implementation, conducts the **National Sample Survey** in rounds, each on a chosen subject. The **64th round (2007–08)** was a major survey on **migration**, and the **Periodic Labour Force Survey (PLFS)** gives employment data and, for 2020–21, migration data.
+
+### Kerala Migration Survey (KMS)
+
+The KMS is a household survey of Kerala's migration that has been repeated roughly every five years since 1998. **KMS 2023** surveyed **20,000 households**.
+
+::: {.india data-latex=""}
+**KMS 2023 — main findings**
+
+* Estimated population of Kerala: **3,54,87,611**; sex ratio **1,104** females per 1,000 males; median age **39** years; age shares 0–14: **16.0 %**, 15–59: **62.2 %**, 60+: **21.8 %**.
+* Emigrants from Kerala: **21,54,275** (about 22 lakh), of whom **2,50,002** are **students** — a sharp rise.
+* Return emigrants: **17,90,758**.
+* Remittances: **₹ 2,16,893 crore** in the year, **23.2 %** of Kerala's net State domestic product (about **₹ 61,118** per person).
+:::
+
+## Hospital records
+
+Hospitals, primary health centres and clinics keep records of births, deaths, diseases treated and causes of death. These records are a fourth source of vital data.
+
+* **Health Management Information System (HMIS)** — a web portal of the Ministry of Health and Family Welfare to which every public health facility reports **monthly** service data: institutional deliveries, immunisation, antenatal care, deaths in the facility and so on. It is used for **monitoring and planning** health programmes.
+* **Medical Certification of Cause of Death (MCCD)** — under the RBD Act, a hospital doctor certifies the cause of death on a standard form based on the WHO's **International Classification of Diseases (ICD-10)**. The form records the **immediate cause**, the **antecedent cause(s)** and the **underlying cause** — the disease that started the chain of events leading to death. The underlying cause is used for statistics (Unit 13).
+
+| Merits of hospital records | Limitations |
+|:--|:--|
+| Medically accurate diagnosis and cause of death | Cover only people who come to hospitals; not representative |
+| Available quickly and continuously | Population at risk (denominator) is not known |
+| Useful for disease surveillance and planning of health services | Private hospitals may not report fully |
+| Basis of MCCD and cause-of-death statistics | Same patient may be counted at several facilities |
+
+::: {.india data-latex=""}
+According to SRS 2024, **45.5 %** of deaths in India occurred **without any medical attention or with only untrained attention**. Hospital-based cause-of-death data therefore cover only part of all deaths.
+:::
+
+## How the sources fit together
+
+* The **census** gives the stock and the sampling frame.
+* **Registration (CRS)** gives the flow and legal certificates.
+* **SRS** gives reliable annual rates while registration is incomplete.
+* **Surveys (NFHS, NSS, KMS)** give depth: the reasons and the background of events.
+* **Hospital records (HMIS, MCCD)** give medical detail and quick monitoring.
+
+::: {.note data-latex=""}
+For a question on "sources of demographic data", always write the **four sources**, give **one Indian example** of each, and state **one merit and one limitation** of each.
+:::
+
+## Practice questions {-}
+
+**Short essay**
+
+1. Describe the National Family Health Survey, with its main findings for India and Kerala.
+
+    *Answer.* The NFHS is India's Demographic and Health Survey, conducted by the Ministry of Health and Family Welfare with IIPS, Mumbai as the nodal agency. It gives estimates for India, every State and every district on fertility, child health, nutrition and family planning. NFHS-6 (2023-24) interviewed 6,79,238 households, 7,16,397 women and 1,00,977 men. Findings: TFR India 2.0, Kerala 1.8, Bihar 2.7, Uttar Pradesh 2.2, Tamil Nadu 1.7. Population under 15 years: India 25.5 %, Kerala 20.3 %. Population aged 60 and above: India 12.9 %, Kerala 20.7 %.
+
+2. Why are ad-hoc surveys needed? State their merits and limitations.
+
+    *Answer.* Ad-hoc surveys are conducted for a specific purpose on a sample of households. They are needed because the census is only once in ten years and asks few questions, and registration records only the event, not its background; subjects such as fertility history, nutrition and migration need detailed questioning. Merits: cheaper and quicker than a census; many detailed questions can be asked; trained investigators give better quality; they can be repeated to show trends. Limitations: sampling error, so estimates only for large areas; recall error in retrospective questions; they depend on a good sampling frame from the census; they are not a legal record of the event.
+
+3. Explain hospital records as a source of demographic data. What are their merits and limitations?
+
+    *Answer.* Hospitals, primary health centres and clinics keep records of births, deaths, diseases treated and causes of death. The Health Management Information System (HMIS) is a portal to which every public health facility reports monthly service data such as institutional deliveries, immunisation and deaths, used for monitoring and planning. Merits: medically accurate diagnosis and cause of death; data available quickly and continuously; useful for disease surveillance and planning of health services. Limitations: they cover only people who come to hospitals and are not representative; the population at risk is not known; private hospitals may not report fully; the same patient may be counted at several facilities.
+
+
+# Demographic Profile of India from the Census {#unit4}
+
+::: {.videos data-latex=""}
+* **Video 5: Demographic Profile of India** (7 min) — [Watch video](https://drive.google.com/file/d/1tc3hfn2qcJUqdQj2sO4N1-DoxQXfuhWD/view) · [Slides](https://drive.google.com/file/d/1qIlX3bGyrp0vd-hSE8-2MHzumu9iQr-K/view)
+* **Video 6: Module I: Problems** (7 min) — [Watch video](https://drive.google.com/file/d/1xDKeELb6zNfBhLlSOTGVpLc_fULF3oKW/view) · [Slides](https://drive.google.com/file/d/19WdBsF-yHW0VuOOtv6ChYf3iLzvh8FDA/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1tc3hfn2qcJUqdQj2sO4N1-DoxQXfuhWD/preview" allow="autoplay" allowfullscreen title="Video 05"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1xDKeELb6zNfBhLlSOTGVpLc_fULF3oKW/preview" allow="autoplay" allowfullscreen title="Video 06"></iframe></div>
+```
+
+
+::: {.objectives data-latex=""}
+* describe the growth of India's population from 1901 to 2011;
+* define sex ratio, child sex ratio, density, literacy rate and dependency ratios, and compute them;
+* compare India and Kerala using Census 2011 and recent SRS, NFHS-6 and KMS figures;
+* compute the vital index and the rate of natural increase;
+* state the plan of Census 2027.
+:::
+
+## Growth of India's population, 1901–2011
+
+India's population grew from **23.8 crore in 1901** to **121.09 crore in 2011**. The growth falls into four phases.
+
+| Period | Phase | Feature |
+|:--|:--|:--|
+| 1901–1921 | Stagnant population | Famines and epidemics (influenza 1918); 1911–21 showed a **decline** |
+| 1921–1951 | Steady growth | Death rate begins to fall. **1921 is called the "year of the great divide"**: after 1921 the population never declined again |
+| 1951–1981 | Rapid high growth ("population explosion") | Death rate falls fast; birth rate stays high |
+| 1981–2011 | High growth with definite signs of slowing | Birth rate falls; decadal growth falls from 24.7 % (1971–81) to 17.7 % (2001–11) |
+
+**Decadal growth rate** between two censuses:
+
+$$\text{Decadal growth rate (\%)} = \frac{P_{t+10}-P_t}{P_t}\times 100 .$$
+
+## Basic census indicators
+
+::: {.formula data-latex=""}
+* **Density** $= \dfrac{\text{population}}{\text{area in sq. km}}$ persons per sq. km.
+* **Sex ratio** (Indian census) $= \dfrac{\text{number of females}}{\text{number of males}}\times 1000$ — females per 1,000 males.
+* **Child sex ratio** $= \dfrac{\text{girls aged 0–6}}{\text{boys aged 0–6}}\times 1000$.
+* **Literacy rate** $= \dfrac{\text{literates aged 7 and above}}{\text{population aged 7 and above}}\times 100$.
+* **Young dependency ratio** $= \dfrac{P_{0-14}}{P_{15-59}}\times 100$; **old-age dependency ratio** $= \dfrac{P_{60+}}{P_{15-59}}\times 100$; **total dependency ratio** = their sum.
+* **Vital index** (Pearl) $= \dfrac{\text{births}}{\text{deaths}}\times 100$.
+* **Crude rate of natural increase** $= \text{CBR}-\text{CDR}$ per 1,000.
+:::
+
+::: {.note data-latex=""}
+The Indian census gives sex ratio as **females per 1,000 males**. The United Nations and most countries give it as **males per 100 females**. A sex ratio of 943 (India) means 943 females per 1,000 males, i.e. about 106 males per 100 females.
+:::
+
+## India and Kerala in Census 2011
+
+| Indicator (Census 2011) | India | Kerala |
+|:--|--:|--:|
+| Population | 121.09 crore | 3.34 crore |
+| Decadal growth 2001–11 (%) | 17.7 | 4.9 |
+| Density (persons per sq. km) | 382 | 860 |
+| Sex ratio (females per 1,000 males) | 943 | 1,084 |
+| Child sex ratio (0–6) | 919 | 964 |
+| Literacy rate (%) | 73.0 | 94.0 |
+| Urban population (%) | 31.16 | 47.7 |
+
+Kerala is the only major State with more women than men, the highest literacy rate, and the lowest growth among the major States.
+
+## India and Kerala today
+
+The 2021 census was postponed, so the latest picture comes from the SRS, NFHS-6 and KMS.
+
+| Indicator (SRS 2024) | India | Kerala | Bihar |
+|:--|--:|--:|--:|
+| Crude birth rate (per 1,000) | 18.3 | 11.1 | 26.8 |
+| Crude death rate (per 1,000) | 6.4 | 7.3 | 5.9 |
+| Natural growth rate (per 1,000) | 11.9 | 3.8 | 20.9 |
+| Infant mortality rate (per 1,000 live births) | 24 | 8 | — |
+| Total fertility rate | 1.9 | 1.3 | 2.9 |
+| Sex ratio at birth (females per 1,000 males) | 918 | 974 | — |
+| Population aged 60+ (%) | 9.7 | 15.1 | — |
+
+India rural/urban (SRS 2024): CBR 20.2 / 14.7, CDR 6.8 / 5.6, IMR 27 / 17, TFR 2.1 / 1.5. Age structure, India: 0–14 years **24.0 %**, 15–59 years **66.4 %**, 60+ **9.7 %**.
+
+**Why does Kerala have a higher death rate than Bihar?** Not because Kerala is less healthy — Kerala's IMR (8) is the lowest in India — but because Kerala has a much **older population**. More elderly people means more deaths per 1,000 population. This is why crude rates can mislead; Unit 10 shows how to correct for age.
+
+::: {.india data-latex=""}
+**Different sources, different numbers.** The share of Kerala's population aged 60+ is **15.1 %** in SRS 2024, **20.7 %** in NFHS-6 and **21.8 %** in KMS 2023. Kerala's TFR is **1.3** in SRS 2024 but **1.8** in NFHS-6 (India: 1.9 and 2.0). The surveys use different samples, reference periods and methods (SRS counts births in the last year; NFHS uses the three years before the survey; KMS has its own household sample). When you quote a figure, always **name the source and year**.
+:::
+
+## Census 2027
+
+India's **16th census** (the 8th since independence) will be held in two phases:
+
+1. **Houselisting and Housing Census** — from **April 2026**, in a 30-day period chosen by each State.
+2. **Population Enumeration** — in **February 2027**.
+
+The **reference date** is **00:00 hours on 1 March 2027**; for the snow-bound areas of Ladakh, Jammu and Kashmir, Himachal Pradesh and Uttarakhand it is **00:00 hours on 1 October 2026**.
+
+New features:
+
+* the **first digital census** — data are collected on mobile applications instead of paper schedules;
+* **self-enumeration** — households can fill in their own details online before the enumerator's visit;
+* **caste enumeration** for all communities, for the first time since 1931.
+
+## Worked examples
+
+### Worked example 4.1 — decadal growth rate {-}
+
+The population of Kerala was 3,18,41,374 in 2001 and 3,34,06,061 in 2011. Find the absolute increase and the decadal growth rate.
+
+*Solution.*
+
+Absolute increase $= 3{,}34{,}06{,}061 - 3{,}18{,}41{,}374 = 15{,}64{,}687$.
+
+Decadal growth $= \dfrac{15{,}64{,}687}{3{,}18{,}41{,}374}\times100 = 4.91\%$.
+
+Kerala's population grew by less than 5 % in ten years, the lowest growth among the major States.
+
+### Worked example 4.2 — sex ratio and child sex ratio {-}
+
+A town has 72,000 males and 78,000 females. Among children aged 0–6 there are 7,500 boys and 7,125 girls. Find the sex ratio and the child sex ratio.
+
+*Solution.* Sex ratio $= \dfrac{78{,}000}{72{,}000}\times 1000 = 1{,}083$ females per 1,000 males.
+Child sex ratio $= \dfrac{7{,}125}{7{,}500}\times 1000 = 950$.
+
+The overall ratio favours women (as in Kerala, because women live longer and many men work abroad), but the child sex ratio of 950 is below the natural level of about 950–955, so it needs watching.
+
+### Worked example 4.3 — dependency ratios {-}
+
+Using the SRS 2024 age structure of India (0–14: 24.0 %, 15–59: 66.4 %, 60+: 9.7 %), find the dependency ratios.
+
+*Solution.*
+
+$$\text{Young DR} = \frac{24.0}{66.4}\times100 = 36.1, \qquad \text{Old-age DR} = \frac{9.7}{66.4}\times100 = 14.6,$$
+$$\text{Total DR} = 36.1+14.6 = 50.8 .$$
+
+About 51 dependants are supported by every 100 persons of working age. For Kerala (KMS 2023: 16.0, 62.2, 21.8) the old-age ratio is $21.8/62.2\times100 = 35.0$, more than twice India's.
+
+### Worked example 4.4 — vital index and natural increase {-}
+
+Using SRS 2024, compare the vital index and natural increase of Kerala (CBR 11.1, CDR 7.3) and Bihar (CBR 26.8, CDR 5.9).
+
+*Solution.*
+
+| | Kerala | Bihar |
+|:--|--:|--:|
+| Vital index $=\text{CBR}/\text{CDR}\times100$ | $11.1/7.3\times100 = 152.05$ | $26.8/5.9\times100=454.24$ |
+| Rate of natural increase $=\text{CBR}-\text{CDR}$ | 3.8 per 1,000 | 20.9 per 1,000 |
+
+In Bihar there are about 4.5 births for every death; in Kerala only about 1.5. A vital index above 100 means the population grows by natural increase; below 100 means it declines.
+
+### Exercises {-}
+
+1. India's population was 102.87 crore in 2001 and 121.09 crore in 2011. Find the absolute increase and the decadal growth rate. **[Ans: 18.22 crore; 17.71 %]**
+2. A village has 1,200 births and 480 deaths in a year. Find the vital index. **[Ans: 250]**
+3. A sample block has 36,000 persons aged 0–14, 90,000 aged 15–59 and 18,000 aged 60+. Find the young, old-age and total dependency ratios. **[Ans: 40, 20, 60]**
+4. Kerala's area is 38,863 sq. km. Using the Census 2011 population 3,34,06,061, find its density. **[Ans: 860 per sq. km]**
+5. Explain why the crude death rate of Kerala (7.3) is higher than that of India (6.4) even though Kerala's IMR is only 8.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define the sex ratio as used in the Indian census.
+
+    *Answer.* In the Indian census, sex ratio = (number of females / number of males) × 1000, i.e. the number of females per 1,000 males. Internationally it is usually given as males per 100 females.
+
+2. Define the child sex ratio.
+
+    *Answer.* Child sex ratio = (number of girls aged 0-6 / number of boys aged 0-6) × 1000, i.e. girls per 1,000 boys in the age group 0-6.
+
+3. Define the young, old-age and total dependency ratios.
+
+    *Answer.* Young dependency ratio = P(0-14)/P(15-59) × 100; old-age dependency ratio = P(60+)/P(15-59) × 100; total dependency ratio = young + old-age ratio. They show how many dependants each 100 persons of working age support.
+
+4. Define density of population and literacy rate as used in the census.
+
+    *Answer.* Density = population / area in sq. km, i.e. persons per sq. km. Literacy rate = (literates aged 7 and above / population aged 7 and above) × 100.
+
+**Short essay**
+
+5. A town has 36,000 persons aged 0-14, 1,20,000 aged 15-59 and 24,000 aged 60 and above. Find the young, old-age and total dependency ratios and interpret them.
+
+    *Answer.* Young DR = P(0-14)/P(15-59) × 100 = 36,000/1,20,000 × 100 = 30. Old-age DR = P(60+)/P(15-59) × 100 = 24,000/1,20,000 × 100 = 20. Total DR = 30 + 20 = 50. Interpretation: every 100 persons of working age support 50 dependants, 30 children and 20 elderly persons. The old-age ratio of 20 shows an ageing population, as in Kerala.
+
+6. The SRS 2024 birth and death rates are 11.1 and 7.3 for Kerala and 26.8 and 5.9 for Bihar. Compute the vital index and the rate of natural increase for each and comment.
+
+    *Answer.* Vital index = CBR/CDR × 100. Kerala: 11.1/7.3 × 100 = 152.05; Bihar: 26.8/5.9 × 100 = 454.24. Rate of natural increase = CBR - CDR. Kerala: 11.1 − 7.3 = 3.8 per 1,000; Bihar: 26.8 − 5.9 = 20.9 per 1,000. Comment: in Bihar there are about 4.5 births for every death, in Kerala only about 1.5. Both populations grow by natural increase (vital index above 100), but Bihar grows more than five times as fast as Kerala.
+
+7. A town has 72,000 males and 78,000 females. Among children aged 0-6 there are 7,500 boys and 7,125 girls. Find the sex ratio and the child sex ratio and comment.
+
+    *Answer.* Sex ratio = females/males × 1000 = 78,000/72,000 × 1000 = 1,083 females per 1,000 males. Child sex ratio = girls(0-6)/boys(0-6) × 1000 = 7,125/7,500 × 1000 = 950. Comment: the overall ratio favours women, as in Kerala, because women live longer and many men work outside. The child sex ratio of 950 is lower than the overall ratio, which needs watching.
+
+8. The population of Kerala was 3,18,41,374 in 2001 and 3,34,06,061 in 2011. Its area is 38,863 sq. km. Find the absolute increase, the decadal growth rate and the density in 2011.
+
+    *Answer.* Absolute increase = 3,34,06,061 − 3,18,41,374 = 15,64,687. Decadal growth rate = 15,64,687/3,18,41,374 × 100 = 4.91 %. Density in 2011 = population/area = 3,34,06,061/38,863 = 860 persons per sq. km (to the nearest whole number). Kerala had the lowest growth among the major States and a density more than twice India's (382).
+
+9. Describe the growth of India's population from 1901 to 2011, naming its four phases.
+
+    *Answer.* India's population grew from 23.8 crore in 1901 to 121.09 crore in 2011. (1) 1901-1921, stagnant population: famines and epidemics such as influenza (1918); 1911-21 showed a decline. (2) 1921-1951, steady growth: the death rate began to fall; 1921 is called the year of the great divide, as the population never declined after it. (3) 1951-1981, rapid high growth or population explosion: the death rate fell fast while the birth rate stayed high. (4) 1981-2011, high growth with definite signs of slowing: the birth rate fell and decadal growth fell from 24.7 % (1971-81) to 17.7 % (2001-11).
+
+10. Compare the demographic profile of India and Kerala using Census 2011 and SRS 2024.
+
+    *Answer.* Census 2011: population India 121.09 crore, Kerala 3.34 crore; decadal growth 17.7 % and 4.9 %; density 382 and 860 per sq. km; sex ratio 943 and 1,084; child sex ratio 919 and 964; literacy 73.0 % and 94.0 %. SRS 2024: CBR India 18.3, Kerala 11.1; CDR 6.4 and 7.3; IMR 24 and 8; TFR 1.9 and 1.3; sex ratio at birth 918 and 974; population aged 60+ 9.7 % and 15.1 %. Kerala has low growth, high literacy, more women than men and the lowest IMR, but an older population, which is why its CDR is higher than India's.
+
+

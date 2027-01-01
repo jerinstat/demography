@@ -1,0 +1,19 @@
+book_filename: "STA6EJ304_Demography"
+output_dir: "docs"
+delete_merged_file: true
+new_session: false
+rmd_files:
+  - "index.Rmd"
+  - "01-module-I.Rmd"
+  - "02-module-II.Rmd"
+  - "03-module-III.Rmd"
+  - "04-module-IV.Rmd"
+  - "05-module-V.Rmd"
+  - "06-appendices.Rmd"
+  - "07-references.Rmd"
+language:
+  label:
+    fig: "Figure "
+    tab: "Table "
+  ui:
+    chapter_name: "Unit "

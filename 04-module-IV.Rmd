@@ -1,0 +1,641 @@
+# (PART) Module IV: Reproduction Rates and Migration {-}
+
+# Gross and Net Reproduction Rates {#unit18}
+
+
+::: {.objectives data-latex=""}
+* define and compute the gross reproduction rate (GRR) and the net reproduction rate (NRR);
+* relate TFR, GRR and NRR;
+* interpret NRR = 1 as replacement.
+:::
+
+## Why reproduction rates?
+
+A population replaces itself if each generation of **mothers** is replaced by an equal generation of **daughters**. The TFR counts **all** children and ignores mortality. Reproduction rates count only **daughters**:
+
+* the **GRR** counts the daughters a woman would bear if **no woman died** before age 50;
+* the **NRR** also allows for **mortality** of women before and during the childbearing ages.
+
+## Gross reproduction rate
+
+$$\text{GRR} = 5\sum f_x^{f} \quad\text{(per 1,000 women)},$$
+
+where $f_x^f$ = female live births to women aged $x$ to $x+5$ per 1,000 such women. If only total ASFRs are known and the **proportion of female births** is $k$,
+
+$$\text{GRR} = k\times\text{TFR}, \qquad k = \frac{\text{female births}}{\text{total births}} = \frac{100}{100 + \text{SRB}},$$
+
+where SRB = male births per 100 female births (about 105, so $k \approx 0.488$).
+
+## Net reproduction rate
+
+Let $\pi_x$ be the probability that a newborn girl survives to the age group $x$ to $x+5$, taken from a **female** life table as
+
+$$\pi_x = \frac{{}_5L_x}{5\,l_0}.$$
+
+Then
+
+$$\text{NRR} = 5\sum f_x^f\,\pi_x = \sum f_x^f\,\frac{{}_5L_x}{l_0} \quad\text{(per 1,000 women)}.$$
+
+If only an average survival probability $\bar p$ up to the mean age of childbearing is known, $\text{NRR} \approx \text{GRR}\times\bar p$.
+
+::: {.formula data-latex=""}
+$$\text{TFR} = 5\sum f_x,\qquad \text{GRR} = 5\sum f_x^f = k\cdot\text{TFR},\qquad \text{NRR} = 5\sum f_x^f\pi_x,\quad \pi_x = \frac{{}_5L_x}{5l_0}$$
+$$\text{NRR} < \text{GRR} < \text{TFR}$$
+(All divided by 1,000 when rates are per 1,000 women, to give values per woman.)
+:::
+
+### Interpretation of the NRR
+
+* **NRR = 1** — each woman is replaced by exactly one daughter: the population will eventually be **stationary** (replacement level).
+* **NRR > 1** — the population will **grow**; an NRR of 1.2 means 20 % growth per generation (about 27–30 years).
+* **NRR < 1** — the population will eventually **decline**.
+
+The GRR is always greater than the NRR because some women die before completing childbearing; GRR = NRR only if there is **no female mortality** up to age 50.
+
+| | TFR | GRR | NRR |
+|:--|:--|:--|:--|
+| Counts | All children | Daughters | Daughters who survive |
+| Mortality | Ignored | Ignored | Included |
+| Replacement value | about 2.1 | about 1.03 | exactly 1 |
+
+::: {.india data-latex=""}
+Taking India's SRS 2024 TFR of **1.9** and sex ratio at birth of **918** females per 1,000 males, $k = 918/1918 = 0.479$ and GRR $\approx 0.91$. With about 95 % of girls surviving to the mean age of childbearing, NRR $\approx 0.86$. For Kerala (TFR 1.3, SRB 974, $k = 0.493$), GRR $\approx 0.64$ and NRR $\approx 0.63$. Both are below 1: the next generation of mothers will be smaller than the present one. (These are rough illustrations; official NRRs are computed from full fertility and life tables.)
+:::
+
+## Problem types
+
+### Type 1 — GRR from total ASFRs and the sex ratio at birth {-}
+
+**Worked example 18.1.** The sum of five-year ASFRs is 497 per 1,000 women and the sex ratio at birth is 105 males per 100 females. Find TFR and GRR.
+
+*Solution.* TFR $= 5\times497/1000 = 2.485$. $k = 100/205 = 0.48780$. GRR $= 0.48780\times2.485 = 1.212$ daughters per woman.
+
+### Type 2 — GRR and NRR from female ASFRs and survival {-}
+
+**Worked example 18.2.** Find GRR and NRR, and the loss due to mortality.
+
+| Age | $f_x^f$ (per 1,000) | $\pi_x$ | $f_x^f\pi_x$ |
+|:--|--:|--:|--:|
+| 15–19 | 15.0 | 0.950 | 14.250 |
+| 20–24 | 75.0 | 0.940 | 70.500 |
+| 25–29 | 75.0 | 0.930 | 69.750 |
+| 30–34 | 50.0 | 0.920 | 46.000 |
+| 35–39 | 25.0 | 0.900 | 22.500 |
+| 40–44 | 8.0 | 0.880 | 7.040 |
+| 45–49 | 1.0 | 0.850 | 0.850 |
+| Total | 249.0 | | 230.890 |
+
+*Solution.* GRR $= 5\times249/1000 = 1.245$; NRR $= 5\times230.89/1000 = 1.154$. Mortality reduces reproduction by $(1.245-1.154)/1.245 = 7.3\%$. As NRR > 1, the population is growing (about 15 % per generation).
+
+### Type 3 — A complete reproduction problem {-}
+
+**Worked example 18.3.** A region had 9,375 births (4,566 female). Find TFR, GRR and NRR.
+
+| Age | Women | Births | $\pi_x$ |
+|:--|--:|--:|--:|
+| 15–19 | 25,000 | 750 | 0.95 |
+| 20–24 | 22,000 | 3,300 | 0.94 |
+| 25–29 | 20,000 | 3,000 | 0.93 |
+| 30–34 | 18,000 | 1,800 | 0.92 |
+| 35–39 | 16,000 | 800 | 0.90 |
+| 40–44 | 12,000 | 180 | 0.88 |
+| 45–49 | 12,000 | 24 | 0.85 |
+
+*Solution.* $k = 4{,}566/9{,}375 = 0.48704$. ASFRs: 30, 150, 150, 100, 50, 15, 2 (sum 497); female ASFRs $= k f_x$: 14.611, 73.056, 73.056, 48.704, 24.352, 7.306, 0.974 (sum 242.059). Products $f_x^f\pi_x$: 13.880, 68.673, 67.942, 44.808, 21.917, 6.429, 0.828 (sum 224.477).
+
+TFR $= 2.485$; GRR $= 5\times242.059/1000 = 1.210$; NRR $= 5\times224.477/1000 = 1.122$.
+
+### Exercises {-}
+
+1. Sum of ASFRs = 446 per 1,000 and $k = 0.485$. Find TFR and GRR. **[Ans: 2.23; 1.082]**
+2. TFR = 2.4. Find GRR when SRB is (a) 105, (b) 120. Comment. **[Ans: 1.171; 1.091 — a skewed sex ratio lowers reproduction]**
+3. Female ASFRs: 12, 70, 70, 42, 18, 5, 1; survival: 0.96, 0.95, 0.94, 0.92, 0.90, 0.88, 0.85. Find GRR and NRR. **[Ans: 1.090; 1.020]**
+4. Women and female births: 15–19: 30,000, 450; 20–24: 28,000, 2,100; 25–29: 26,000, 1,950; 30–34: 24,000, 1,200; 35–39: 20,000, 500; 40–44: 12,000, 120; 45–49: 10,000, 5. Survival: 0.92, 0.90, 0.88, 0.86, 0.84, 0.80, 0.75. Find GRR and NRR. **[Ans: 1.253; 1.098]**
+5. Life table ${}_5L_x$ ($l_0 = 1{,}00{,}000$): 4,75,000; 4,70,000; 4,65,000; 4,60,000; 4,50,000; 4,40,000; 4,25,000; female ASFRs: 12, 70, 70, 45, 18, 5, 1. Find $\pi_x$ and NRR. **[Ans: 0.95, …, 0.85; NRR = 1.026]**
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define the gross reproduction rate.
+
+    *Answer.* The gross reproduction rate is the average number of daughters a woman would bear in her lifetime if no woman died before age 50: GRR = 5 × (sum of female ASFRs), divided by 1,000 to give daughters per woman.
+
+2. Define the net reproduction rate.
+
+    *Answer.* The net reproduction rate is the average number of daughters a woman would bear allowing for female mortality: NRR = 5 x sum of (female ASFR x survival probability), where the survival probability is ${}_5L_x$/(5 $l_0$) from a female life table.
+
+3. Interpret NRR = 1, NRR > 1 and NRR < 1.
+
+    *Answer.* NRR = 1: each woman is replaced by one daughter and the population will eventually be stationary (replacement level). NRR > 1: the population will grow. NRR < 1: the population will eventually decline.
+
+4. Why is the GRR always greater than the NRR? When are they equal?
+
+    *Answer.* The NRR allows for women who die before completing childbearing, while the GRR ignores mortality, so GRR > NRR. They are equal only if there is no female mortality up to age 50.
+
+5. Give the relation between the GRR and the TFR.
+
+    *Answer.* GRR = k x TFR, where k is the proportion of female births, k = female births / total births = 100/(100 + SRB), SRB being male births per 100 female births. With SRB = 105, k is about 0.488.
+
+6. What is the survival probability used in the NRR?
+
+    *Answer.* It is the probability that a newborn girl survives to the age group x to x+5, taken from a female life table as $\pi_x$ = ${}_5L_x$ / (5 $l_0$). It reduces the female ASFRs to allow for mortality in the NRR.
+
+7. How is the proportion of female births k obtained? Give its value when the sex ratio at birth is 105.
+
+    *Answer.* k = female births / total births. If the sex ratio at birth (SRB) is given as male births per 100 female births, k = 100/(100 + SRB). With SRB = 105, k = 100/205 = 0.4878.
+
+**Long essay**
+
+8. A region had 9,375 births, of which 4,566 were female. Women, births and female survival probabilities are: 15-19: 25,000, 750, 0.95; 20-24: 22,000, 3,300, 0.94; 25-29: 20,000, 3,000, 0.93; 30-34: 18,000, 1,800, 0.92; 35-39: 16,000, 800, 0.90; 40-44: 12,000, 180, 0.88; 45-49: 12,000, 24, 0.85. Find the ASFRs, TFR, GRR and NRR, and interpret.
+
+    *Answer.* Proportion of female births k = 4,566/9,375 = 0.48704.
+
+    ASFR $f_x$ = births/women × 1000: 30, 150, 150, 100, 50, 15, 2; sum = 497.
+
+    Female ASFRs k.$f_x$: 14.611, 73.056, 73.056, 48.704, 24.352, 7.306, 0.974; sum = 242.059.
+
+    Products k.$f_x$.$\pi_x$: 13.881, 68.673, 67.942, 44.808, 21.917, 6.429, 0.828; sum = 224.478.
+
+    TFR = 5 × 497/1000 = 2.485 children per woman.
+
+    GRR = 5 × 242.059/1000 = 1.210 daughters per woman.
+
+    NRR = 5 × 224.478/1000 = 1.122.
+
+    Interpretation: each woman would bear about 2.5 children, of whom about 1.21 daughters; allowing for female mortality, about 1.12 daughters would survive to replace her. Since NRR > 1, the population is growing, by about 12 % per generation. Mortality reduces reproduction from 1.210 to 1.122.
+
+9. A region had 12,510 births, of which 6,067 were female. Women, births and female survival probabilities are: 15-19: 30,000, 600, 0.95; 20-24: 28,000, 3,360, 0.93; 25-29: 26,000, 4,680, 0.91; 30-34: 24,000, 2,640, 0.89; 35-39: 20,000, 1,000, 0.86; 40-44: 12,000, 180, 0.80; 45-49: 10,000, 50, 0.70. Find the ASFRs, TFR, GRR and NRR, and interpret.
+
+    *Answer.* Proportion of female births k = 6,067/12,510 = 0.48497.
+
+    ASFR $f_x$ = births/women × 1000: 20, 120, 180, 110, 50, 15, 5; sum = 500.
+
+    Female ASFRs k.$f_x$: 9.699, 58.197, 87.295, 53.347, 24.249, 7.275, 2.425; sum = 242.487.
+
+    Products k.$f_x$.$\pi_x$: 9.214, 54.123, 79.438, 47.479, 20.854, 5.820, 1.697; sum = 218.625.
+
+    TFR = 5 × 500/1000 = 2.500 children per woman.
+
+    GRR = 5 × 242.487/1000 = 1.212 daughters per woman.
+
+    NRR = 5 × 218.625/1000 = 1.093.
+
+    Interpretation: a woman would bear 2.5 children, about 1.21 of them daughters; after allowing for female mortality, 1.09 daughters would replace her. As NRR > 1, the population will grow, by about 9 % per generation. Mortality reduces reproduction from 1.212 to 1.093.
+
+10. Women and female live births are: 15-19: 30,000, 450; 20-24: 28,000, 2,100; 25-29: 26,000, 1,950; 30-34: 24,000, 1,200; 35-39: 20,000, 500; 40-44: 12,000, 120; 45-49: 10,000, 5. The female survival probabilities are 0.92, 0.90, 0.88, 0.86, 0.84, 0.80 and 0.75. Find the female ASFRs, GRR and NRR, and interpret.
+
+    *Answer.* Female ASFR = female births/women × 1000: 15.0, 75.0, 75.0, 50.0, 25.0, 10.0, 0.5; sum = 250.5.
+
+    GRR = 5 × 250.5/1000 = 1.2525 daughters per woman.
+
+    Products (female ASFR x survival): 15.0 × 0.92 = 13.800; 75.0 × 0.90 = 67.500; 75.0 × 0.88 = 66.000; 50.0 × 0.86 = 43.000; 25.0 × 0.84 = 21.000; 10.0 × 0.80 = 8.000; 0.5 × 0.75 = 0.375. Sum = 219.675.
+
+    NRR = 5 × 219.675/1000 = 1.098.
+
+    Interpretation: if no woman died before age 50, each woman would be replaced by 1.25 daughters. Allowing for mortality, she is replaced by about 1.10 daughters. Since NRR > 1, the population is growing, by about 10 % per generation. The GRR is greater than the NRR because some women die before completing their childbearing.
+
+11. Female age-specific fertility rates (per 1,000 women) for the groups 15-19 to 45-49 are 15, 75, 75, 50, 25, 8 and 1, and the survival probabilities are 0.95, 0.94, 0.93, 0.92, 0.90, 0.88 and 0.85. Find the GRR and NRR and the loss due to mortality. If the sex ratio at birth is 105 males per 100 females, find the TFR.
+
+    *Answer.* Sum of female ASFRs = 15 + 75 + 75 + 50 + 25 + 8 + 1 = 249. GRR = 5 × 249/1000 = 1.245.
+
+    Products (female ASFR x survival): 15 × 0.95 = 14.25; 75 × 0.94 = 70.50; 75 × 0.93 = 69.75; 50 × 0.92 = 46.00; 25 × 0.90 = 22.50; 8 × 0.88 = 7.04; 1 × 0.85 = 0.85. Sum = 230.89.
+
+    NRR = 5 × 230.89/1000 = 1.154.
+
+    Loss due to mortality = (1.245 − 1.154)/1.245 × 100 = 7.3 %.
+
+    Proportion of female births k = 100/(100 + 105) = 0.4878. Since GRR = k x TFR, TFR = 1.245/0.4878 = 2.552 children per woman.
+
+    Interpretation: NRR > 1, so the population is growing, by about 15 % per generation. NRR < GRR < TFR, as expected.
+
+
+# Internal Migration and Migration Models {#unit19}
+
+
+::: {.objectives data-latex=""}
+* define migration and its types;
+* describe the streams of internal migration in India and the sources of migration data;
+* compute migration rates and the migration effectiveness index;
+* analyse a place-of-birth matrix;
+* explain Ravenstein's laws, Lee's push–pull model, Todaro's model and the gravity model.
+:::
+
+## Concepts
+
+**Migration** is the movement of people from one geographical unit to another involving a **change of usual residence**. Daily commuting, tourism and seasonal visits are not migration.
+
+* **Internal migration** — within a country (between villages, districts or States). **International migration** — across national boundaries (Unit 20).
+* **In-migration** — movement **into** an area from elsewhere in the country; **out-migration** — movement **out of** it. (For international moves the words are immigration and emigration.)
+* **Gross migration (turnover)** = in-migrants + out-migrants; **net migration** = in-migrants − out-migrants.
+* **Migration stream** — the body of migrants moving between a common origin and destination in a period; the movement in the opposite direction is the **counter-stream**.
+* **Lifetime migrant** — a person enumerated at a place other than the **place of birth (POB)**. **Migrant by last residence** — a person whose **place of last residence (POLR)** differs from the place of enumeration.
+
+### Streams and causes in India
+
+The four streams are **rural→rural, rural→urban, urban→rural and urban→urban**. Rural→rural is the largest stream and is dominated by **women moving on marriage**; marriage is the most common reason for female migration. Men migrate mainly for **work and employment**; rural→urban migration of men is the main source of urban growth. Other reasons are education, business, moving with the household, and displacement.
+
+### Sources of migration data in India
+
+1. **Census** — questions on place of birth and place of last residence, duration of residence and reason for migration (the **D-series** migration tables).
+2. **National Sample Survey** — special rounds on migration (64th round, 2007–08) and the **PLFS 2020–21**.
+3. **Kerala Migration Survey** — for emigration and return migration from Kerala.
+
+## Measures of migration
+
+With in-migrants $I$, out-migrants $O$ and mid-year population $P$ in a year:
+
+::: {.formula data-latex=""}
+$$\text{In-migration rate} = \frac{I}{P}\times 1000,\qquad \text{Out-migration rate} = \frac{O}{P}\times1000$$
+$$\text{Net migration rate} = \frac{I-O}{P}\times1000,\qquad \text{Gross migration rate} = \frac{I+O}{P}\times1000$$
+$$\text{Migration effectiveness index (MEI)} = \frac{I-O}{I+O}\times100$$
+**Gravity model:** $M_{ij} = k\,\dfrac{P_i\,P_j}{d_{ij}^{\,b}}$ (Zipf: $b=1$; the "inverse-square" form uses $b = 2$).
+:::
+
+The **MEI** lies between −100 and +100. A value near ±100 means migration is almost one-way and very effective in redistributing population; a value near 0 means in- and out-flows nearly cancel.
+
+## Migration models
+
+**Ravenstein's laws of migration (1885–89).** From British census data Ravenstein stated that:
+
+1. most migrants move only a **short distance**;
+2. migration proceeds **step by step**;
+3. long-distance migrants go mainly to **great centres of commerce and industry**;
+4. each stream produces a **counter-stream**;
+5. **town dwellers** migrate less than rural people;
+6. **women** migrate more than men over short distances;
+7. the **economic motive** is the main cause of migration;
+8. migration increases with the development of **transport and industry**.
+
+**Lee's push–pull model (1966).** Every migration decision depends on four groups of factors:
+
+1. factors at the **origin** (push factors such as poverty, unemployment, low wages, conflict; and some pull factors that hold people back);
+2. factors at the **destination** (pull factors such as jobs, higher wages, education, amenities);
+3. **intervening obstacles** — distance, cost, laws, language;
+4. **personal factors** — age, education, family, personality.
+
+Lee also said that migration is selective (young adults, the better educated move more), and that streams create counter-streams.
+
+**Todaro's model (1969).** Rural–urban migration depends on the **expected** urban income, not the actual wage:
+
+$$\text{expected urban income} = \text{urban wage}\times\text{probability of getting an urban job}.$$
+
+People continue to migrate as long as the expected urban income exceeds the rural income — even when there is **high urban unemployment**. This explains the growth of the urban informal sector and slums in developing countries like India.
+
+**Gravity model (Zipf, 1946).** Migration between two places is directly proportional to the product of their populations and inversely proportional to the distance between them, as in the box above.
+
+## Problem types
+
+### Type 1 — Migration rates and MEI {-}
+
+**Worked example 19.1.** A region of 2,00,000 had 6,000 in-migrants and 2,000 out-migrants in a year. Find the rates and MEI.
+
+*Solution.* In-rate $= 30$, out-rate $= 10$, gross rate $= 40$, net rate $= +20$ per 1,000. MEI $= (6{,}000-2{,}000)/(6{,}000+2{,}000)\times100 = 50$: half of all the movement results in a net gain.
+
+### Type 2 — Place-of-birth matrix {-}
+
+**Worked example 19.2.** The table shows persons by place of birth (rows) and place of enumeration (columns). Find lifetime in-, out- and net migrants for each region.
+
+| Born in \\ Enumerated in | A | B | C |
+|:--|--:|--:|--:|
+| A | 8,00,000 | 50,000 | 30,000 |
+| B | 20,000 | 6,00,000 | 40,000 |
+| C | 10,000 | 60,000 | 5,00,000 |
+
+*Solution.* In-migrants = column total minus the diagonal; out-migrants = row total minus the diagonal.
+
+| Region | In-migrants | Out-migrants | Net |
+|:--|--:|--:|--:|
+| A | 30,000 | 80,000 | −50,000 |
+| B | 1,10,000 | 60,000 | +50,000 |
+| C | 70,000 | 70,000 | 0 |
+
+Net lifetime migration sums to zero for the whole country. B gains, A loses, C has equal in- and out-flows.
+
+### Type 3 — Gravity model {-}
+
+**Worked example 19.3.** City A (5 lakh) is 100 km from B (4 lakh) and 200 km from C (3 lakh). With $M = k P_iP_j/d^2$ and $k = 0.0001$, find $M_{AB}$, $M_{AC}$ and their ratio.
+
+*Solution.* $M_{AB} = 0.0001\times5{,}00{,}000\times4{,}00{,}000/100^2 = 2{,}000$. $M_{AC} = 0.0001\times5{,}00{,}000\times3{,}00{,}000/200^2 = 375$. Ratio $= 5.33$: doubling the distance cuts migration to a quarter, partly offset by C's smaller size.
+
+### Exercises {-}
+
+1. A district of 5 lakh had 12,000 in-migrants and 18,000 out-migrants. Find the net rate, gross rate and MEI. **[Ans: −12; 60; −20]**
+2. Net migration rate is +15 and gross rate 45 per 1,000, $P = 2$ lakh. Find $I$, $O$ and MEI. **[Ans: 6,000; 3,000; 33.3]**
+3. Using Zipf's form ($b=1$) with $k = 0.001$, find the migration between towns of 2 lakh and 1.5 lakh that are 300 km apart. **[Ans: 1,00,000]**
+4. Explain why rural–urban migration continues in spite of urban unemployment.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Define migration.
+
+    *Answer.* Migration is the movement of people from one geographical unit to another involving a change of usual residence. Daily commuting, tourism and seasonal visits are not migration. It is internal within a country and international across national boundaries.
+
+2. Distinguish between in-migration and out-migration.
+
+    *Answer.* In-migration is the movement into an area from elsewhere in the country; out-migration is the movement out of an area to elsewhere in the country. For movements across national boundaries the terms immigration and emigration are used.
+
+3. Define the net migration rate and the gross migration rate.
+
+    *Answer.* Net migration rate = (I - O)/P × 1000, and gross migration rate (turnover) = (I + O)/P × 1000, where I and O are in-migrants and out-migrants in the year and P is the mid-year population.
+
+4. Define the migration effectiveness index.
+
+    *Answer.* MEI = (I - O)/(I + O) × 100, where I and O are in- and out-migrants. It lies between -100 and +100; a value near +-100 means migration is almost one-way, near 0 means in- and out-flows nearly cancel.
+
+5. Distinguish between a lifetime migrant and a migrant by last residence.
+
+    *Answer.* A lifetime migrant is a person enumerated at a place other than the place of birth. A migrant by last residence is a person whose place of last residence differs from the place of enumeration.
+
+**Short essay**
+
+6. State Ravenstein's laws of migration.
+
+    *Answer.* From British census data, Ravenstein (1885-89) stated that: (1) most migrants move only a short distance; (2) migration proceeds step by step; (3) long-distance migrants go mainly to great centres of commerce and industry; (4) each stream produces a counter-stream; (5) town dwellers migrate less than rural people; (6) women migrate more than men over short distances; (7) the economic motive is the main cause of migration; (8) migration increases with the development of transport and industry.
+
+7. Explain Lee's push-pull model of migration.
+
+    *Answer.* Lee (1966) said every migration decision depends on four groups of factors: (1) factors at the origin, the push factors such as poverty, unemployment, low wages and conflict, and some factors that hold people back; (2) factors at the destination, the pull factors such as jobs, higher wages, education and amenities; (3) intervening obstacles such as distance, cost, laws and language; (4) personal factors such as age, education, family and personality. Lee also said that migration is selective, young adults and the better educated moving more, and that streams create counter-streams.
+
+8. Describe Todaro's model of rural-urban migration.
+
+    *Answer.* Todaro (1969) said that rural-urban migration depends on the expected urban income, not the actual urban wage. Expected urban income = urban wage x probability of getting an urban job. People continue to migrate as long as the expected urban income exceeds the rural income, even when there is high urban unemployment. The model explains why migration to cities continues in spite of unemployment, and the growth of the urban informal sector and slums in developing countries such as India.
+
+9. Describe the streams of internal migration in India and their causes.
+
+    *Answer.* The four streams are rural to rural, rural to urban, urban to rural and urban to urban. Rural to rural is the largest stream and is dominated by women moving on marriage; marriage is the most common reason for female migration. Men migrate mainly for work and employment; rural to urban migration of men is the main source of urban growth. Other causes are education, business, moving with the household, and displacement. A migration stream between an origin and a destination is usually accompanied by a counter-stream in the opposite direction.
+
+10. Describe the sources of internal migration data in India.
+
+    *Answer.* (1) Census: questions on place of birth and place of last residence, duration of residence and reason for migration; the results are published as the D-series migration tables. From place of birth we get lifetime migrants; from place of last residence we get migrants by last residence. (2) National Sample Survey: special rounds on migration, such as the 64th round (2007-08). (3) Periodic Labour Force Survey 2020-21, which also collected migration data. Limitations: the census gives migration only once in ten years, and sample surveys give estimates only for large areas.
+
+11. Explain the push and pull factors of migration with examples.
+
+    *Answer.* Push factors are conditions at the place of origin that force people to leave: poverty, unemployment, low wages, lack of land, lack of schools and hospitals, droughts and floods, and conflict. Pull factors are conditions at the destination that attract people: jobs, higher wages, better education and health facilities, amenities of city life, and the presence of relatives and friends. Intervening obstacles such as distance, cost of travel and language reduce migration. Migration takes place when the pull of the destination and the push of the origin together are strong enough to overcome these obstacles, as in rural to urban migration in India.
+
+12. A region of 2,00,000 had 6,000 in-migrants and 2,000 out-migrants in a year. Find the in-migration, out-migration, net and gross migration rates and the migration effectiveness index.
+
+    *Answer.* In-migration rate = 6,000/2,00,000 × 1000 = 30 per 1,000. Out-migration rate = 2,000/2,00,000 × 1000 = 10. Net migration rate = (6,000 − 2,000)/2,00,000 × 1000 = +20. Gross migration rate = (6,000 + 2,000)/2,00,000 × 1000 = 40. MEI = (6,000 − 2,000)/(6,000 + 2,000) × 100 = 50: half of all movement results in a net gain.
+
+13. A district of 5 lakh had 12,000 in-migrants and 18,000 out-migrants in a year. Find the in-migration, out-migration, net and gross migration rates and the migration effectiveness index.
+
+    *Answer.* In-migration rate = 12,000/5,00,000 × 1000 = 24 per 1,000. Out-migration rate = 18,000/5,00,000 × 1000 = 36. Net migration rate = (12,000 − 18,000)/5,00,000 × 1000 = -12. Gross migration rate = 30,000/5,00,000 × 1000 = 60. MEI = (12,000 − 18,000)/30,000 × 100 = -20. The district loses population through migration.
+
+14. Persons by place of birth (rows) and place of enumeration (columns): born in A: 8,00,000 in A, 50,000 in B, 30,000 in C; born in B: 20,000 in A, 6,00,000 in B, 40,000 in C; born in C: 10,000 in A, 60,000 in B, 5,00,000 in C. Find the lifetime in-migrants, out-migrants and net migrants of each region.
+
+    *Answer.* In-migrants = column total minus diagonal; out-migrants = row total minus diagonal. A: in = 20,000 + 10,000 = 30,000; out = 50,000 + 30,000 = 80,000; net = -50,000. B: in = 50,000 + 60,000 = 1,10,000; out = 20,000 + 40,000 = 60,000; net = +50,000. C: in = 30,000 + 40,000 = 70,000; out = 10,000 + 60,000 = 70,000; net = 0. Net lifetime migration sums to zero for the whole country.
+
+15. Persons by place of birth (rows) and place of enumeration (columns): born in P: 5,00,000 in P, 40,000 in Q, 20,000 in R; born in Q: 30,000 in P, 4,00,000 in Q, 50,000 in R; born in R: 10,000 in P, 20,000 in Q, 3,00,000 in R. Find the lifetime in-migrants, out-migrants and net migrants of each region.
+
+    *Answer.* In-migrants = column total minus diagonal; out-migrants = row total minus diagonal. P: in = 30,000 + 10,000 = 40,000; out = 40,000 + 20,000 = 60,000; net = -20,000. Q: in = 40,000 + 20,000 = 60,000; out = 30,000 + 50,000 = 80,000; net = -20,000. R: in = 20,000 + 50,000 = 70,000; out = 10,000 + 20,000 = 30,000; net = +40,000. The net figures add to zero.
+
+16. City A (population 5 lakh) is 100 km from city B (4 lakh) and 200 km from city C (3 lakh). Using the gravity model M = k.$P_{i}$.$P_{j}$/$d^{2}$ with k = 0.0001, find the migration between A and B and between A and C, and their ratio.
+
+    *Answer.* M(AB) = 0.0001 × 5,00,000 × 4,00,000/$100^{2}$ = 0.0001 × 2 × $10^{11}$/10,000 = 2,000. M(AC) = 0.0001 × 5,00,000 × 3,00,000/$200^{2}$ = 0.0001 × 1.5 × $10^{11}$/40,000 = 375. Ratio M(AB)/M(AC) = 2,000/375 = 5.33. Doubling the distance cuts migration to a quarter, and C is also smaller than B.
+
+17. Two towns have populations 2 lakh and 1.5 lakh and are 300 km apart. Using Zipf's gravity model M = k.$P_{i}$.$P_{j}$/d with k = 0.0001, find the expected migration between them. What happens if the distance were 150 km?
+
+    *Answer.* M = 0.0001 × 2,00,000 × 1,50,000/300 = 0.0001 × 3 × $10^{10}$/300 = 3 × $10^{6}$/300 = 10,000. If the distance were 150 km, M = 3 × $10^{6}$/150 = 20,000. In Zipf's form (b = 1), halving the distance doubles the migration.
+
+
+# International Migration {#unit20}
+
+
+::: {.objectives data-latex=""}
+* define emigration, immigration and return migration;
+* describe the causes and consequences of international migration;
+* name the sources of international migration data in India;
+* describe Kerala's international migration from KMS 2023.
+:::
+
+## Concepts
+
+* **International migration** — a change of usual residence across a national boundary. The UN treats a person as a **long-term migrant** after one year in the new country.
+* **Emigration** — leaving one's own country to live in another; the person is an **emigrant**. **Immigration** — entering a country to live there; the person is an **immigrant**.
+* **Net international migration** = immigrants − emigrants.
+* **Return migration** — emigrants coming back to settle in the home country (**return emigrants**).
+* **Remittances** — money sent home by emigrants.
+
+### Types
+
+Labour (contract) migration, permanent settlement, **student migration**, family reunification, and forced migration (refugees and asylum seekers). Migration from India to the **Gulf (GCC) countries** is mostly temporary labour migration; migration to the UK, USA, Canada and Australia is increasingly of students and skilled professionals.
+
+### Causes (push–pull)
+
+* **Push:** unemployment, low wages, lack of higher-education seats, conflict.
+* **Pull:** higher wages, jobs, education, better living conditions, family networks.
+
+### Consequences
+
+| For the origin (Kerala, India) | For the destination |
+|:--|:--|
+| Remittances raise income, savings and consumption | Labour shortages filled |
+| Less unemployment; better housing and education | Cultural diversity |
+| Loss of skilled people ("brain drain") | Pressure on services; integration issues |
+| Women-headed households; elderly left alone | |
+| Return migrants bring skills — but also need jobs | |
+
+### Sources of data in India
+
+* **Bureau of Immigration** (Ministry of Home Affairs) — arrivals and departures at ports.
+* **eMigrate** (Ministry of External Affairs) — emigration clearance for workers with **Emigration Check Required (ECR)** passports going to ECR countries; workers also get insurance under the **Pravasi Bharatiya Bima Yojana**.
+* **Passport records** and Indian missions abroad (estimates of Indians abroad).
+* **Census** — place of birth/last residence outside India (immigrants only; emigrants are not counted).
+* **Kerala Migration Survey** — household survey of emigrants and return emigrants.
+
+India is the world's **largest country of origin** of international migrants and the **largest recipient of remittances**.
+
+::: {.india data-latex=""}
+**KMS 2023 — Kerala:** emigrants **21,54,275**; student emigrants **2,50,002** (11.6 % of emigrants); return emigrants **17,90,758**; remittances **₹ 2,16,893 crore**, equal to **23.2 %** of the net State domestic product. The Gulf still hosts most Kerala emigrants, but the share going to Europe, North America and Australia — especially students — is rising quickly.
+:::
+
+## Measures
+
+::: {.formula data-latex=""}
+$$\text{Emigration rate} = \frac{E}{P}\times1000,\qquad \text{Immigration rate} = \frac{I}{P}\times 1000,$$
+$$\text{Net international migration rate} = \frac{I-E}{P}\times1000$$
+:::
+
+### Worked example 20.1 {-}
+
+Using KMS 2023 (population 3,54,87,611; emigrants 21,54,275; students 2,50,002; remittances ₹ 2,16,893 crore), find emigrants per 1,000 population, the share of students, and remittances per person.
+
+*Solution.* Emigrants per 1,000 $= 21{,}54{,}275/3{,}54{,}87{,}611\times1000 = 60.7$. Students $= 2{,}50{,}002/21{,}54{,}275 = 11.6\%$. Remittance per person $= 2{,}16{,}893\times10^7/3{,}54{,}87{,}611 \approx$ **₹ 61,118**.
+
+### Worked example 20.2 {-}
+
+A country of 5 crore had 2,40,000 immigrants and 3,90,000 emigrants in a year. Find the net international migration rate.
+
+*Solution.* $(2{,}40{,}000 - 3{,}90{,}000)/5{,}00{,}00{,}000\times 1000 = -3.0$ per 1,000 (a net loss).
+
+### Exercises {-}
+
+1. A district of 40 lakh has 2,60,000 emigrants. Find emigrants per 1,000 population. **[Ans: 65]**
+2. Distinguish between emigration, immigration and return migration.
+3. Discuss the economic effects of remittances on Kerala.
+
+## Practice questions {-}
+
+**Short answer**
+
+1. Distinguish between emigration and immigration.
+
+    *Answer.* Emigration is leaving one's own country to live in another; the person is an emigrant. Immigration is entering a country to live there; the person is an immigrant. Net international migration = immigrants - emigrants.
+
+2. What is return migration?
+
+    *Answer.* Return migration is the movement of emigrants back to settle in their home country; such persons are called return emigrants. Return emigrants bring back skills and savings but also need jobs at home.
+
+**Short essay**
+
+3. Describe the sources of international migration data in India.
+
+    *Answer.* (1) Bureau of Immigration (Ministry of Home Affairs): arrivals and departures at ports. (2) eMigrate (Ministry of External Affairs): emigration clearance for workers with Emigration Check Required (ECR) passports going to ECR countries; such workers also get insurance under the Pravasi Bharatiya Bima Yojana. (3) Passport records and Indian missions abroad, which estimate the number of Indians abroad. (4) Census: place of birth or last residence outside India, which counts immigrants only; emigrants are not counted. (5) Household surveys such as the Kerala Migration Survey.
+
+4. A country of 5 crore had 2,40,000 immigrants and 3,90,000 emigrants in a year. Find the immigration rate, emigration rate and net international migration rate.
+
+    *Answer.* Immigration rate = 2,40,000/5,00,00,000 × 1000 = 4.8 per 1,000. Emigration rate = 3,90,000/5,00,00,000 × 1000 = 7.8 per 1,000. Net international migration rate = (2,40,000 − 3,90,000)/5,00,00,000 × 1000 = -3.0 per 1,000. The country has a net loss of population through international migration.
+
+**Long essay**
+
+5. Discuss international migration from Kerala, with its causes and consequences, using the findings of the Kerala Migration Survey 2023.
+
+    *Answer.* The Kerala Migration Survey, conducted about every five years since 1998 with the International Institute of Migration and Development, surveyed 20,000 households in 2023.
+
+    Findings (KMS 2023): estimated population of Kerala 3,54,87,611; emigrants 21,54,275 (about 22 lakh); student emigrants 2,50,002, about 11.6 % of emigrants and rising sharply; return emigrants 17,90,758; remittances Rs 2,16,893 crore, equal to 23.2 % of Kerala's net State domestic product, about Rs 61,118 per person. The Gulf still hosts most Kerala emigrants, but the share going to Europe, North America and Australia, especially of students, is rising.
+
+    Causes: push factors such as unemployment among the educated, low wages and lack of higher-education seats; pull factors such as higher wages, jobs, education abroad and family networks.
+
+    Consequences for Kerala: remittances raise income, savings, consumption, housing and education; unemployment falls; but there is loss of skilled people (brain drain), many households are headed by women, elderly parents are left alone, and return migrants need jobs and support. Kerala's population is ageing (60+ share 21.8 % in KMS 2023), partly because young people emigrate.
+
+
+# Net Migration; Intercensal and Postcensal Estimates {#unit21}
+
+
+::: {.objectives data-latex=""}
+* state the balancing equation and explain how net migration is estimated;
+* explain the survival ratio methods;
+* distinguish intercensal and postcensal estimates and describe their methods.
+:::
+
+## The balancing equation
+
+The population at time $t$ is
+
+$$P_t = P_0 + (B - D) + (I - O),$$
+
+where $B, D$ = births and deaths, and $I, O$ = in- and out-migrants during the period. Hence the **net migration** by the **vital statistics method** is
+
+$$\text{NM} = (P_t - P_0) - (B - D).$$
+
+## Survival ratio methods
+
+When births and deaths are not registered accurately, net migration of a **cohort** is estimated from two censuses $n$ years apart. Let $P_x$ be the population aged $x$ at the first census, $P'_{x+n}$ the same cohort at the next census, and $S$ the $n$-year **survival ratio**.
+
+* **Life table survival ratio (LTSR):** $S = L_{x+n}/L_x$ from a life table.
+* **Census survival ratio (CSR):** $S = P^{\text{nat}}_{x+n}(t+n)/P^{\text{nat}}_{x}(t)$ from two censuses of a **larger closed population** (the country), where migration is negligible.
+
+::: {.formula data-latex=""}
+$$\text{NM} = (P_t - P_0) - (B - D)$$
+$$\text{Forward survival: } \text{NM} = P'_{x+n} - S\,P_x \qquad \text{Reverse survival: } \text{NM} = \frac{P'_{x+n}}{S} - P_x$$
+$$\text{Arithmetic (linear) interpolation: } P_t = P_0 + \frac{t}{n}(P_n - P_0)$$
+$$\text{Component method: } P_t = P_0 + B - D + I - O$$
+:::
+
+## Intercensal and postcensal estimates
+
+* An **intercensal estimate** is an estimate for a date **between** two censuses; it is obtained by **interpolation**, using both census counts.
+* A **postcensal estimate** is an estimate for a date **after** the last census; it is obtained by **extrapolation** (projection), or by the **component method**: last census population + births − deaths + net migration since the census.
+
+The **arithmetic** method assumes a constant absolute increase every year between the two censuses. The **component method** builds the estimate from the registered births and deaths and the estimated migration since the last census.
+
+### Review questions {-}
+
+1. State the balancing equation and explain how it gives net migration.
+2. Explain the forward and reverse survival ratio methods of estimating net migration.
+3. Distinguish between the life table survival ratio and the census survival ratio.
+4. Distinguish between intercensal and postcensal estimates.
+
+## Practice questions {-}
+
+**Long essay**
+
+1. Explain the balancing equation and the survival ratio methods of estimating net migration. Distinguish between intercensal and postcensal estimates of population.
+
+    *Answer.* Balancing equation: $P_t$ = $P_0$ + (B - D) + (I - O), where $P_0$ and $P_t$ are the populations at the two dates, B and D the births and deaths, and I and O the in- and out-migrants in the period. Hence net migration by the vital statistics method is NM = ($P_t$ - $P_0$) − (B - D). It needs complete registration of births and deaths.
+
+    Survival ratio methods: when registration is incomplete, net migration of a cohort is estimated from two censuses n years apart. Let $P_x$ be the population aged x at the first census, P'x+n the same cohort at the next census, and S the n-year survival ratio. Forward survival: NM = P'x+n - S.$P_x$. Reverse survival: NM = P'x+n/S - $P_x$. The survival ratio may be the life table survival ratio, $L_{x+n}$/$L_x$, or the census survival ratio, the ratio of the same cohort in two censuses of a larger closed population such as the whole country.
+
+    Intercensal estimate: an estimate of population for a date between two censuses, obtained by interpolation using both census counts; e.g. the arithmetic method $P_t$ = $P_0$ + (t/n)($P_n$ - $P_0$), which assumes a constant absolute increase per year.
+
+    Postcensal estimate: an estimate for a date after the last census, obtained by extrapolation or by the component method, $P_t$ = $P_0$ + B - D + I - O, using the last census count and the births, deaths and migration since then.
+
+
+# Decennial Population Census in India {#unit22}
+
+
+::: {.objectives data-latex=""}
+* trace the history of the Indian census;
+* explain its legal basis, organisation and method;
+* describe the data products and uses of the census.
+:::
+
+## History
+
+| Year | Event |
+|:--|:--|
+| 1872 | First census, taken at different times in different regions (non-synchronous), under Lord Mayo |
+| 1881 | First **synchronous** census of British India, under W. C. Plowden; since then every ten years |
+| 1921 | Last census showing a decline in population — the "year of the great divide" |
+| 1931 | Last census to enumerate all castes |
+| 1951 | First census of independent India, under the **Census Act, 1948** |
+| 2011 | 15th census; the first to prepare a **National Population Register** |
+| 2021 | Postponed (COVID-19 pandemic) |
+| 2027 | 16th census: first digital census, with self-enumeration and caste enumeration |
+
+## Legal basis and organisation
+
+* The **Census Act, 1948** and the **Census Rules, 1990** give the legal basis. The Act makes it **compulsory** to answer census questions truthfully, and keeps individual information **confidential**: it cannot be used as evidence in any court.
+* The census is the responsibility of the **Union Government** (Seventh Schedule, Union List). It is conducted by the **Office of the Registrar General and Census Commissioner, India**, under the **Ministry of Home Affairs**.
+* Each State has a **Directorate of Census Operations**. District Collectors act as principal census officers. Lakhs of **enumerators**, mostly school teachers, and supervisors do the fieldwork after training.
+
+## Method
+
+* **Extended de facto canvasser method** — the enumerator interviews each household over about three weeks before the **reference date** (00:00 hours of 1 March), counting persons usually resident; a **revisional round** after the reference date updates births, deaths and visitors (Unit 2).
+* **Two phases** — houselisting and housing census, then population enumeration.
+* The **houseless population** is enumerated on the night before the reference date.
+* A **post-enumeration survey** on a sample checks coverage and content errors.
+
+## Data products
+
+* **Primary Census Abstract (PCA)** — basic data for every village and town: population, SC/ST, literates, workers.
+* **Tables:** A-series (general population, urban agglomerations), B-series (economic, workers), C-series (social and cultural: religion, language, education, disability), D-series (migration), F-series (fertility), H-series (houses and amenities).
+* **Village and Town Directories**, **District Census Handbooks**, maps and census atlases.
+
+## Uses of census data
+
+Delimitation of Lok Sabha and Assembly constituencies and reservation of seats for SC/ST; allocation of funds by the Finance Commission; planning of schools, health centres and housing; sampling frames for all national surveys; research.
+
+### Review questions {-}
+
+1. Trace the history of the Indian census.
+2. Write a short note on the Census Act, 1948.
+3. List the data products of the Indian census.
+
+## Practice questions {-}
+
+**Long essay**
+
+1. Describe the history, legal basis, organisation and data products of the decennial population census in India.
+
+    *Answer.* History: the first census was taken in 1872 under Lord Mayo, at different times in different regions (non-synchronous). The first synchronous census was in 1881 under W. C. Plowden, and censuses have been held every ten years since. 1931 was the last census to enumerate all castes. 1951 was the first census of independent India. 2011 was the 15th census and the first to prepare a National Population Register. The 2021 census was postponed; Census 2027 is the 16th, the first digital census.
+
+    Legal basis: the Census Act, 1948 and the Census Rules, 1990. Answering is compulsory and individual information is confidential; it cannot be used as evidence in any court. The census is a Union subject.
+
+    Organisation: the Office of the Registrar General and Census Commissioner, India, under the Ministry of Home Affairs, with a Directorate of Census Operations in each State. District Collectors act as principal census officers, and lakhs of enumerators, mostly school teachers, do the fieldwork after training.
+
+    Data products: the Primary Census Abstract for every village and town; tables in the A-series (general population), B-series (economic), C-series (social and cultural), D-series (migration), F-series (fertility) and H-series (houses and amenities); Village and Town Directories, District Census Handbooks and census atlases.
+
+

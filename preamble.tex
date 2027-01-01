@@ -1,0 +1,128 @@
+% ---------------------------------------------------------------
+%  STA6EJ304 Demography  --  LaTeX preamble for the PDF edition
+% ---------------------------------------------------------------
+\usepackage{xcolor}
+\definecolor{brand}{HTML}{0B4F6C}     % deep teal-blue
+\definecolor{accent}{HTML}{C8553D}    % terracotta
+\definecolor{dgray}{HTML}{555555}
+\definecolor{lgray}{HTML}{F4F6F7}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{etoolbox}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[most]{tcolorbox}
+\setlist{itemsep=2pt,topsep=4pt}
+
+% ---- Paragraph spacing --------------------------------------
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\parindent}{0pt}
+
+% ---- Units instead of chapters ------------------------------
+\renewcommand{\chaptername}{Unit}
+\renewcommand{\appendixname}{Appendix}
+
+% ---- Part (= Module) pages ----------------------------------
+\titleformat{\part}[display]
+  {\centering\sffamily\color{brand}}
+  {}{0pt}
+  {\rule{0.5\textwidth}{1.5pt}\\[14pt]\Huge\bfseries}
+  [\vspace{10pt}\rule{0.5\textwidth}{1.5pt}]
+\renewcommand{\thepart}{}
+
+% ---- Chapter (= Unit) headings ------------------------------
+% Units do not start a new page; only Modules (parts) do.
+\titleclass{\chapter}{straight}
+\newcommand{\chapnumless}[1]{#1\markboth{#1}{#1}}
+\titleformat{\chapter}[display]
+  {\sffamily\bfseries\color{brand}}
+  {\large\color{accent}\MakeUppercase{\chaptertitlename}\ \thechapter}
+  {4pt}
+  {\LARGE}
+  [\vspace{2pt}{\color{brand}\titlerule[1pt]}]
+\titleformat{name=\chapter,numberless}[display]
+  {\sffamily\bfseries\color{brand}}
+  {}{0pt}
+  {\LARGE\chapnumless}
+  [\vspace{2pt}{\color{brand}\titlerule[1pt]}]
+\titlespacing*{\chapter}{0pt}{22pt}{14pt}
+\titleformat{\section}{\sffamily\Large\bfseries\color{brand}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{brand!85!black}}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{accent}}{}{0em}{}
+\setcounter{secnumdepth}{2}
+
+% ---- Header and footer --------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\chaptermark}[1]{\markboth{\chaptertitlename\ \thechapter.\ #1}{}}
+\fancyhead[L]{\small\sffamily\color{dgray}STA6EJ304 \textbullet{} Demography}
+\fancyhead[R]{\small\sffamily\color{dgray}\nouppercase{\leftmark}}
+\fancyfoot[L]{\footnotesize\sffamily\color{dgray}Department of Statistics, Vimala College (Autonomous), Thrissur}
+\fancyfoot[R]{\small\sffamily\bfseries\color{brand}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyhead[L]{\small\sffamily\color{dgray}STA6EJ304 \textbullet{} Demography}%
+  \fancyfoot[L]{\footnotesize\sffamily\color{dgray}Department of Statistics, Vimala College (Autonomous), Thrissur}%
+  \fancyfoot[R]{\small\sffamily\bfseries\color{brand}\thepage}%
+  \renewcommand{\headrulewidth}{0.4pt}\renewcommand{\footrulewidth}{0.4pt}}
+
+% ---- Coloured boxes (used through fenced divs) --------------
+\tcbset{boxbase/.style={enhanced,breakable,boxrule=0pt,leftrule=3pt,arc=1pt,
+  left=8pt,right=8pt,top=5pt,bottom=5pt,fonttitle=\sffamily\bfseries\small,
+  coltitle=white,attach boxed title to top left={yshift=-2mm,xshift=4mm},
+  boxed title style={arc=1pt,boxrule=0pt},before skip=8pt,after skip=8pt}}
+\newtcolorbox{formula}{boxbase,colback=brand!5,colframe=brand,
+  title={Key formulae},boxed title style={colback=brand}}
+\newtcolorbox{note}{boxbase,colback=lgray,colframe=dgray,
+  title={Remember},boxed title style={colback=dgray}}
+\newtcolorbox{india}{boxbase,colback=green!4,colframe=green!45!black,
+  title={India and Kerala today},boxed title style={colback=green!45!black}}
+\newtcolorbox{caution}{boxbase,colback=accent!6,colframe=accent,
+  title={Common mistakes},boxed title style={colback=accent}}
+\newtcolorbox{objectives}{boxbase,colback=brand!3,colframe=brand!60,
+  title={After this unit you will be able to},boxed title style={colback=brand!60}}
+
+\newtcolorbox{videos}{boxbase,colback=violet!4,colframe=violet!70!black,
+  title={Video lessons},boxed title style={colback=violet!70!black}}
+
+% ---- Tables a little tighter --------------------------------
+\renewcommand{\arraystretch}{1.15}
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}
+
+% ---- Cover page (replaces \maketitle) -----------------------
+\renewcommand{\maketitle}{%
+\begin{titlepage}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[brand] (current page.north west) rectangle ([yshift=-11cm]current page.north east);
+  \fill[accent] ([yshift=-11cm]current page.north west) rectangle ([yshift=-11.35cm]current page.north east);
+  \fill[brand] (current page.south west) rectangle ([yshift=2.2cm]current page.south east);
+  \node[anchor=north west,text=white,font=\sffamily\large] at ([xshift=2.2cm,yshift=-2.4cm]current page.north west)
+     {STA6EJ304 \textbullet{} Major Elective \textbullet{} Semester VI BSc Statistics};
+  \node[anchor=north west,text=white,font=\sffamily\bfseries\fontsize{58}{60}\selectfont] at ([xshift=2.1cm,yshift=-3.6cm]current page.north west)
+     {Demography};
+  \node[anchor=north west,text=white!85!brand,font=\sffamily\Large,text width=15cm] at ([xshift=2.2cm,yshift=-6.4cm]current page.north west)
+     {Sources of data, life tables, mortality, fertility,\\ reproduction and migration \textendash{} with worked\\ examples, exercises and hands-on labs};
+  \node[anchor=north west,text=brand,font=\sffamily,text width=15cm] at ([xshift=2.2cm,yshift=-13.2cm]current page.north west)
+     {\begin{minipage}{15cm}\large
+       \textbf{4 credits \textbullet{} 48 + 12 hours \textbullet{} 5 modules \textbullet{} 22 units}\\[6pt]
+       {\normalsize\color{dgray} Written for students: short theory, one worked example for every\\ problem type, graded exercises with answers, and a question bank\\ at the end of each module.}
+     \end{minipage}};
+  \node[anchor=south west,text=brand,font=\sffamily,text width=15cm] at ([xshift=2.2cm,yshift=3.4cm]current page.south west)
+     {\begin{minipage}{15cm}
+       {\LARGE\bfseries Dr Jerin Paul}\\[4pt]
+       {\large Assistant Professor, Department of Statistics}\\[2pt]
+       {\large Vimala College (Autonomous), Thrissur, Kerala}
+     \end{minipage}};
+  \node[anchor=west,text=white,font=\sffamily] at ([xshift=2.2cm,yshift=1.1cm]current page.south west)
+     {Department of Statistics \textbullet{} Vimala College (Autonomous), Thrissur \textbullet{} 2026 edition};
+\end{tikzpicture}
+\end{titlepage}}
+
+% ---- Front matter / main matter control ---------------------
+% The default template calls \mainmatter right after the contents.
+% We delay it until Module I so that the syllabus and preface keep
+% roman page numbers.
+\AtBeginDocument{\let\realmainmatter\mainmatter\let\mainmatter\relax}
