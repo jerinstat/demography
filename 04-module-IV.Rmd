@@ -2,6 +2,18 @@
 
 # Gross and Net Reproduction Rates {#unit18}
 
+::: {.videos data-latex=""}
+* **Video 19: Gross and Net Reproduction Rates** (4 min) — [Watch video](https://drive.google.com/file/d/1VA9dg5IIpOaFOQspscHiyKGYMVq0ndPy/view) · [Slides](https://drive.google.com/file/d/1jXab2Upy4KpHEG0vAv8xP04CX5kWbPOQ/view)
+* **Video 20A: GRR and NRR Problems: Part 1** (10 min) — [Watch video](https://drive.google.com/file/d/1I0vEqjt82ja3bdNju8YsWz5Rcu-pwrud/view) · [Slides](https://drive.google.com/file/d/1p5nyDOaR0SA34376MlVFRvM8JhVTK-4o/view)
+* **Video 20B: GRR and NRR Problems: Part 2** (6 min) — [Watch video](https://drive.google.com/file/d/1HgHzuk-0SsrabeqYMgp46iroZcKvcJvF/view) · [Slides](https://drive.google.com/file/d/1iDqUlHdXCp8_MrHUPbmvZkthAug52AA9/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1VA9dg5IIpOaFOQspscHiyKGYMVq0ndPy/preview" allow="autoplay" allowfullscreen title="Video 19"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1I0vEqjt82ja3bdNju8YsWz5Rcu-pwrud/preview" allow="autoplay" allowfullscreen title="Video 20A"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1HgHzuk-0SsrabeqYMgp46iroZcKvcJvF/preview" allow="autoplay" allowfullscreen title="Video 20B"></iframe></div>
+```
+
 
 ::: {.objectives data-latex=""}
 * define and compute the gross reproduction rate (GRR) and the net reproduction rate (NRR);
@@ -212,6 +224,20 @@ TFR $= 2.485$; GRR $= 5\times242.059/1000 = 1.210$; NRR $= 5\times224.477/1000 =
 
 # Internal Migration and Migration Models {#unit19}
 
+::: {.videos data-latex=""}
+* **Video 21: Migration: Concepts and Measures** (6 min) — [Watch video](https://drive.google.com/file/d/1jLrQ8K-QeOeosyvMXU6GCbr56krhzm-0/view) · [Slides](https://drive.google.com/file/d/1TSB7dxBIiSAj2dGO11SqpCdiZN4ZdaI8/view)
+* **Video 22: Theories of Migration** (4 min) — [Watch video](https://drive.google.com/file/d/172vKUtudzw_-1G-Nr-2aWa-Itg_aaW9m/view) · [Slides](https://drive.google.com/file/d/1SoI5RYpYJJHfjZBlWRICc3VauzshXiHg/view)
+* **Video 23: Migration Problems** (6 min) — [Watch video](https://drive.google.com/file/d/1lkr1uQOab04f9LiKTq0VHjPtfHTyyqlH/view) · [Slides](https://drive.google.com/file/d/1364vCBQp4D474PXfR_s0LWx_6pOJ0o1K/view)
+* **Video 24: Migration in India and Kerala** (5 min) — [Watch video](https://drive.google.com/file/d/1PBf2Yi4b00Iq5IaUO10rcXdy0tXMNqO5/view) · [Slides](https://drive.google.com/file/d/1GOAEcy9tFmRBeaJutLrjPy308OVDhcNO/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1jLrQ8K-QeOeosyvMXU6GCbr56krhzm-0/preview" allow="autoplay" allowfullscreen title="Video 21"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/172vKUtudzw_-1G-Nr-2aWa-Itg_aaW9m/preview" allow="autoplay" allowfullscreen title="Video 22"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1lkr1uQOab04f9LiKTq0VHjPtfHTyyqlH/preview" allow="autoplay" allowfullscreen title="Video 23"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1PBf2Yi4b00Iq5IaUO10rcXdy0tXMNqO5/preview" allow="autoplay" allowfullscreen title="Video 24"></iframe></div>
+```
+
 
 ::: {.objectives data-latex=""}
 * define migration and its types;
@@ -402,6 +428,16 @@ Net lifetime migration sums to zero for the whole country. B gains, A loses, C h
 
 # International Migration {#unit20}
 
+::: {.videos data-latex=""}
+* **Video 21: Migration: Concepts and Measures** (6 min) — [Watch video](https://drive.google.com/file/d/1jLrQ8K-QeOeosyvMXU6GCbr56krhzm-0/view) · [Slides](https://drive.google.com/file/d/1TSB7dxBIiSAj2dGO11SqpCdiZN4ZdaI8/view)
+* **Video 24: Migration in India and Kerala** (5 min) — [Watch video](https://drive.google.com/file/d/1PBf2Yi4b00Iq5IaUO10rcXdy0tXMNqO5/view) · [Slides](https://drive.google.com/file/d/1GOAEcy9tFmRBeaJutLrjPy308OVDhcNO/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1jLrQ8K-QeOeosyvMXU6GCbr56krhzm-0/preview" allow="autoplay" allowfullscreen title="Video 21"></iframe></div>
+<div class="vid"><iframe src="https://drive.google.com/file/d/1PBf2Yi4b00Iq5IaUO10rcXdy0tXMNqO5/preview" allow="autoplay" allowfullscreen title="Video 24"></iframe></div>
+```
+
 
 ::: {.objectives data-latex=""}
 * define emigration, immigration and return migration;
@@ -513,6 +549,14 @@ A country of 5 crore had 2,40,000 immigrants and 3,90,000 emigrants in a year. F
 
 # Net Migration; Intercensal and Postcensal Estimates {#unit21}
 
+::: {.videos data-latex=""}
+* **Video 25: Net Migration and Population Estimates** (3 min) — [Watch video](https://drive.google.com/file/d/14AD_BNSSSHC1e-mX-RScrEX-fRXELynD/view) · [Slides](https://drive.google.com/file/d/1FcgSRQ0O0Ai4b7E651kYk_H5xPDJrTcH/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/14AD_BNSSSHC1e-mX-RScrEX-fRXELynD/preview" allow="autoplay" allowfullscreen title="Video 25"></iframe></div>
+```
+
 
 ::: {.objectives data-latex=""}
 * state the balancing equation and explain how net migration is estimated;
@@ -574,6 +618,14 @@ The **arithmetic** method assumes a constant absolute increase every year betwee
 
 
 # Decennial Population Census in India {#unit22}
+
+::: {.videos data-latex=""}
+* **Video 26: The Decennial Census of India** (4 min) — [Watch video](https://drive.google.com/file/d/1Uojo6RQlJ05LiB6rtFXJc4H4SDK7xnBn/view) · [Slides](https://drive.google.com/file/d/1z1NqH4--R5_EuzXdK8Ia7EBxo7qg8UU6/view)
+:::
+
+```{=html}
+<div class="vid"><iframe src="https://drive.google.com/file/d/1Uojo6RQlJ05LiB6rtFXJc4H4SDK7xnBn/preview" allow="autoplay" allowfullscreen title="Video 26"></iframe></div>
+```
 
 
 ::: {.objectives data-latex=""}

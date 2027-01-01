@@ -7,5 +7,3 @@ _bookdown_files/
 *.aux
 *.tex
 !preamble.tex
-docs/
-_build/
