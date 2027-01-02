@@ -27,7 +27,7 @@ jobs:
       - name: Build the website
         run: Rscript -e 'bookdown::render_book("index.Rmd", "bookdown::gitbook")'
       - name: Build the PDF
-        run: python3 tools/build_pdf.py
+        run: python3 tools/build_pdf.py && touch docs/.nojekyll
       - name: Publish to gh-pages
         uses: JamesIves/github-pages-deploy-action@v4
         with:
